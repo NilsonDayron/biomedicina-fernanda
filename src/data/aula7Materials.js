@@ -12,7 +12,6 @@ import rawBiofisicaAula03 from '../../biofisica_aula_03.json' with { type: 'json
 import rawBiofisicaAula04 from '../../biofisica_aula_04.json' with { type: 'json' }
 import rawBiofisicaAula05 from '../../biofisica_aula_05.json' with { type: 'json' }
 import rawBiofisicaAula06 from '../../biofisica_aula_06.json' with { type: 'json' }
-import rawBiofisicaEstudoDirigido from '../../biofisica_estudo_dirigido_2026_2.json' with { type: 'json' }
 import rawBromatologiaAula02 from '../../bromatologia_aula_02.json' with { type: 'json' }
 import rawBromatologiaAula03 from '../../bromatologia_aula_03.json' with { type: 'json' }
 import rawBromatologiaAula04 from '../../bromatologia_aula_04.json' with { type: 'json' }
@@ -254,18 +253,6 @@ const JSON_MATERIAL_DEFINITIONS = [
     rawData: rawBiofisicaAula06,
     esperado: 40,
     ordem: 60,
-  },
-  {
-    file: 'biofisica_estudo_dirigido_2026_2.json',
-    arquivoOrigem: 'ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf',
-    slide_id: 'biofisica_estudo_dirigido_2026_2',
-    nome: 'Estudo Dirigido - Biofísica 2026.2',
-    disciplineId: 'biofisica',
-    disciplineNome: 'Biofísica',
-    blurb: 'Roteiro integrado de Biofísica 2026.2: fundamentos, bioenergética e leis da termodinâmica (ΔG, sistemas abertos), termorregulação, termoterapia vs. crioterapia, hemodinâmica cardiovascular, fenômenos ondulatórios, biofísica do ultrassom (efeito piezoelétrico, impedância, Doppler) e princípio ALARA.',
-    rawData: rawBiofisicaEstudoDirigido,
-    esperado: 40,
-    ordem: 90,
   },
   {
     file: 'bromatologia_aula_02.json',
