@@ -1,0 +1,1348 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_aula_04_q001",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 1,
+      "tema": "Princípios Fundamentais da Hemodinâmica",
+      "subtema": "As Três Forças que Movem o Sangue",
+      "enunciado": "A circulação sanguínea é regida por propriedades biofísicas integradas que viabilizam o transporte contínuo de nutrientes e oxigênio. De acordo com a introdução do material, quais são os três pilares físicos que coordenam o movimento do sangue no organismo?",
+      "alternativas": {
+        "A": "Radiação ionizante, convecção térmica hepática e difração acústica da valva aórtica.",
+        "B": "Pressão & Gravidade (hidrostática), Fluxo & Resistência (hidrodinâmica) e Elasticidade da Parede (Efeito Windkessel).",
+        "C": "Tensão superficial alveolar, pressão osmótica coloidal estática e atrito atômico de Van der Waals.",
+        "D": "Velocidade supersônica capilar, força nuclear fraca e contração voluntária dos vasos linfáticos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: radiações e fenômenos ondulatórios térmicos não constituem os pilares mecânicos do impulsionamento cardiovascular.",
+        "B": "Correta: a apostila define explicitamente que o sangue se move pela interação entre: 1. Pressão & Gravidade (Hidrostática); 2. Fluxo & Resistência (Hidrodinâmica); e 3. Elasticidade da Parede vascular (Efeito Windkessel).",
+        "C": "Incorreta: tensão superficial alveolar atua na mecânica pulmonar e forças intermoleculares de Van der Waals são de escala nanométrica, não figurando entre as três forças macroscópicas circulatórias listadas.",
+        "D": "Incorreta: o fluxo capilar é lento e subsônico; forças nucleares não participam da hemodinâmica vascular clássica."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "O QUE MOVE O SANGUE? 1. Pressão & Gravidade (Hidrostática) / 2. Fluxo & Resistência (Hidrodinâmica) / 3. Elasticidade da Parede (Efeito Windkessel)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q002",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 2,
+      "tema": "O Peso do Sangue",
+      "subtema": "Gradiente Hidrostático em Posição Ortostática (1G)",
+      "enunciado": "Em posição bípede sob a gravidade terrestre normal (1G), o peso da coluna de sangue adiciona pressão hidrostática aos leitos vasculares inferiores. Considerando o nível do coração como referência (0 mmHg), qual é a pressão hidrostática acumulada nos pés devido à gravidade (P = ρ · g · h)?",
+      "alternativas": {
+        "A": "0 mmHg, pois o endotélio anula ativamente o efeito da gravidade terrestre.",
+        "B": "Cerca de +94 mmHg adicionais na base dos membros inferiores decorrentes da coluna líquida.",
+        "C": "Exatamente -50 mmHg, promovendo sucção espontânea de sangue venoso para o crânio.",
+        "D": "+1200 mmHg, rompendo obrigatoriamente as arteríolas podais a cada passo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: os vasos não anulam a gravidade; a densidade do sangue e a altura da coluna líquida geram aumento pressórico obrigatório nos membros inferiores.",
+        "B": "Correta: adotando o coração como marco zero (nível de referência), a equação hidrostática P = ρ · g · h quantifica um acréscimo de aproximadamente +94 mmHg nos pés de um indivíduo em pé.",
+        "C": "Incorreta: a pressão hidrostática aumenta em direção aos pontos mais baixos, assumindo sinal positivo relativo ao coração, e não valor negativo.",
+        "D": "Incorreta: valores acima de 1000 mmHg são completamente incompatíveis com a fisiologia humana normal e extrapolam a altura física da coluna do corpo."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "O PESO DO SANGUE (1G): 0 mmHg (Nível de Referência) / P = ρ g h / +94 mmHg\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q003",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 3,
+      "tema": "O Sangue no Espaço",
+      "subtema": "Adaptações Vasculares na Microgravidade (0G)",
+      "enunciado": "No ambiente espacial sob microgravidade (0G), a coluna hidrostática líquida deixa de atuar no sistema cardiovascular. Quais alterações de distribuição de volume ocorrem no corpo do astronauta segundo a aula?",
+      "alternativas": {
+        "A": "O sangue desce integralmente para as pernas por inércia, causando isquemia encefálica permanente.",
+        "B": "Ocorre congestão cefálica (volume aumentado na cabeça/face) e redução volumétrica nas pernas (\"Bird Legs\"), pois a coluna de líquido desaparece na ausência de gravidade.",
+        "C": "A pressão arterial torna-se nula em todo o leito vascular, exigindo marcapasso contínuo.",
+        "D": "A aorta perde sua complacência elástica tornando-se instantaneamente um tubo rígido calcificado."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: sem gravidade, o sangue não sofre atração para os membros inferiores; pelo contrário, redistribui-se em direção cranial.",
+        "B": "Correta: na microgravidade (0G), o desaparecimento da coluna hidrostática redistribui os fluidos corporais em direção ao tórax e cabeça, gerando congestão facial e afinamento característico dos membros inferiores (\"Bird Legs\").",
+        "C": "Incorreta: a pressão hidrostática gravitacional zera, mas a pressão motriz gerada pelo bombeamento cardíaco permanece ativa e normal.",
+        "D": "Incorreta: a ausência de gravidade altera a distribuição espacial de volume líquido, sem induzir calcificação mineral aguda da parede aórtica."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "O SANGUE NO ESPAÇO (0G): Congestão (Volume aumentado) / Bird Legs (Volume reduzido) / Sem gravidade, a coluna de líquido desaparece.\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q004",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 4,
+      "tema": "Quem Manda no Fluxo?",
+      "subtema": "A Lei de Hagen-Poiseuille e a Dependência da Quarta Potência do Raio",
+      "enunciado": "A Lei de Hagen-Poiseuille descreve o comportamento do fluxo laminar em tubos cilíndricos. De acordo com a relação matemática abordada, o que ocorre com o fluxo sanguíneo quando o raio de um vaso é reduzido pela metade (↓ 50%)?",
+      "alternativas": {
+        "A": "O fluxo cai exatamente pela metade (50%), exibindo uma relação estritamente linear.",
+        "B": "O fluxo diminui em 94% (restando apenas cerca de 6% do valor original), pois o fluxo varia com a quarta potência do raio (Fluxo ∝ r⁴).",
+        "C": "O fluxo aumenta em quatro vezes para compensar a resistência periférica.",
+        "D": "O fluxo permanece inalterado, pois a pressão arterial se eleva exponencialmente de forma instantânea."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o fluxo não possui proporcionalidade linear simples com o raio; ele é amplificado exponencialmente pela quarta potência (r⁴).",
+        "B": "Correta: pela Lei de Hagen-Poiseuille, o fluxo é proporcional a r⁴; reduzindo o raio à metade (0,5), temos (1/2)⁴ = 1/16 ≈ 0,0625 (6,25%), o que representa uma queda de aproximadamente 94% do fluxo, desencadeando isquemia crítica.",
+        "C": "Incorreta: o estreitamento do raio eleva dramaticamente a resistência hidráulica (R ∝ 1/r⁴), reduzindo o fluxo em vez de aumentá-lo.",
+        "D": "Incorreta: o sistema cardiovascular sofre queda marcante de perfusão no leito estenosado se não houver mecanismos compensatórios sistêmicos."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "5",
+          "11"
+        ],
+        "fundamentacao": "Slides 5 e 11.",
+        "trechos_apoio": [
+          "QUEM MANDA NO FLUXO? O RAIO. / ↓ Raio pela metade → Fluxo ∝ r⁴ → Fluxo cai 94% (Isquemia)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q005",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 5,
+      "tema": "Padrões de Escoamento",
+      "subtema": "Fluxo Laminar versus Turbulento",
+      "enunciado": "O padrão hidrodinâmico do sangue define sua eficiência de transporte e as manifestações acústicas detectáveis na ausculta. Como o material diferencia o fluxo laminar do fluxo turbulento?",
+      "alternativas": {
+        "A": "O fluxo laminar é desorganizado e gera sopros cardíacos audíveis; o turbulento move-se em lâminas concêntricas perfeitamente silenciosas.",
+        "B": "O fluxo laminar é organizado em camadas e silencioso; o fluxo turbulento é caótico e gera vórtices perceptíveis na ausculta na forma de sopro.",
+        "C": "Ambos são completamente caóticos, diferenciando-se apenas pelo nível de saturação de oxigênio da hemoglobina.",
+        "D": "O fluxo turbulento ocorre exclusivamente no interior dos capilares pulmonares periféricos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte a definição acústica e hidrodinâmica dos dois regimes de fluxo.",
+        "B": "Correta: o fluxo laminar organiza-se em camadas parabólicas cilíndricas silenciosas, ao passo que o fluxo turbulento rompe essa organização com vórtices e choques de partículas (caótico), gerando vibração mecânica audível no estetoscópio como sopro.",
+        "C": "Incorreta: os regimes de escoamento possuem perfis de velocidade bem distintos (parabólico vs. achatado e caótico) e independem da saturação química do gás transportado.",
+        "D": "Incorreta: nos capilares o diâmetro é ínfimo e a velocidade é extremamente baixa, tornando o escoamento estritamente laminar/unifilar; a turbulência ocorre tipicamente em vasos de grande calibre ou estenosados."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "6",
+          "11"
+        ],
+        "fundamentacao": "Slides 6 e 11.",
+        "trechos_apoio": [
+          "LAMINAR vs. TURBULENTO / [Laminar]: ORGANIZADO, SILENCIOSO / [Turbulento]: CAÓTICO, SOPRO\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q006",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 6,
+      "tema": "Dinâmica das Estenoses",
+      "subtema": "O Efeito Bernoulli no Estreitamento Vascular",
+      "enunciado": "O Princípio de Bernoulli fundamenta a conservação da energia mecânica em fluidos em movimento. Em uma estenose vascular arterial (estreitamento localizado da luz), quais alterações simultâneas ocorrem na velocidade do sangue e na pressão lateral exercida na parede?",
+      "alternativas": {
+        "A": "A velocidade máxima diminui e a pressão lateral sobe para valores extremos.",
+        "B": "A velocidade atinge seu pico máximo no ponto mais estreito, enquanto a pressão lateral atinge seu valor mínimo (queda de pressão crítica).",
+        "C": "Velocidade e pressão lateral permanecem perfeitamente inalteradas por regulação reflexa.",
+        "D": "O sangue é forçado a reverter o sentido do escoamento, fluindo espontaneamente para trás."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: pela equação da continuidade (Q = A · v), quando a área diminui, a velocidade obrigatoriamente aumenta; logo, a energia cinética sobe às custas da pressão estática lateral.",
+        "B": "Correta: segundo o Teorema de Bernoulli, na constrição da estenose ocorre aumento acentuado da velocidade (energia cinética máxima) acompanhado por queda acentuada da pressão lateral exercida contra as paredes do vaso (pressão crítica mínima).",
+        "C": "Incorreta: as leis de conservação de massa e energia determinam mudanças instantâneas nos perfis de pressão e velocidade no ponto de estreitamento.",
+        "D": "Incorreta: o fluxo continua seguindo o gradiente anterógrado gerado pela bomba cardíaca sistólica."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "7",
+          "11"
+        ],
+        "fundamentacao": "Slides 7 e 11.",
+        "trechos_apoio": [
+          "EFEITO BERNOULLI (ESTENOSE) / PRESSÃO CRÍTICA BAIXA / ↑ VELOCIDADE MÁXIMA / ↓ PRESSÃO LATERAL MÍNIMA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q007",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 7,
+      "tema": "Biomecânica dos Vasos",
+      "subtema": "A Lei de Laplace e o Crescimento de Aneurismas",
+      "enunciado": "Os aneurismas arteriais apresentam risco iminente de dilatação progressiva e rotura. Qual equação biofísica governa a tensão na parede do vaso e por que o aneurisma tende a crescer?",
+      "alternativas": {
+        "A": "A Lei de Laplace (T = P × R), na qual o aumento do raio (R) eleva proporcionalmente a tensão na parede vascular (T), ampliando o estresse mecânico e o risco de ruptura.",
+        "B": "A Lei da Gravitação Universal de Newton, que atrai as plaquetas para o centro da aorta.",
+        "C": "A Lei de Ohm aplicada a fluidos, na qual a dilatação zera a resistência elétrica da hemoglobina.",
+        "D": "O Efeito Doppler, que dissipa as forças mecânicas em ondas sonoras inofensivas."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a Lei de Laplace para cilindros vasculares estabelece que a tensão na parede é diretamente proporcional ao produto da pressão transmural pelo raio (T = P · R); logo, quanto mais o aneurisma dilata (maior raio), maior é a tração exercida sobre a parede fragilizada, alimentando um ciclo vicioso com risco de rotura.",
+        "B": "Incorreta: a atração gravitacional newtoniana não governa a resistência biomecânica da túnica média vascular.",
+        "C": "Incorreta: confunde a analogia elétrica da resistência vascular com tensão mecânica estrutural da parede do vaso.",
+        "D": "Incorreta: o efeito Doppler é um método diagnóstico ultrassonográfico de aferição de velocidade, não um redutor mecânico de tensão."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "8",
+          "11"
+        ],
+        "fundamentacao": "Slides 8 e 11.",
+        "trechos_apoio": [
+          "POR QUE O ANEURISMA CRESCE? (LEI DE LAPLACE) T = P × R / Maior Raio (R) → Maior Tensão na Parede (T) / Risco de ruptura.\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q008",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 8,
+      "tema": "Elasticidade Arterial",
+      "subtema": "O Efeito Windkessel e a Conversão do Fluxo Pulsátil",
+      "enunciado": "A ejeção ventricular esquerda é intermitente e pulsátil, mas os leitos capilares periféricos recebem fluxo praticamente contínuo. Como a aorta e as grandes artérias realizam essa função por meio do Efeito Windkessel?",
+      "alternativas": {
+        "A": "A aorta expande na sístole estocando energia elástica e retrai elasticamente na diástole mantendo o sangue em movimento contínuo para frente.",
+        "B": "A aorta atua como um cano rígido e estático que desacelera o sangue até a parada total no início de cada diástole.",
+        "C": "A parede arterial converte o sangue líquido em gel semissólido para impedir oscilações de pressão.",
+        "D": "O endotélio sintetiza ATP durante a sístole para realizar transporte ativo de hemácias nos capilares."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o mecanismo de câmara elástica (Efeito Windkessel) permite que a aorta absorva parte do volume sistólico distendendo-se (armazenando energia potencial elástica) e, na diástole ventricular, retraia elasticamente impulsionando o sangue continuamente para os tecidos periféricos.",
+        "B": "Incorreta: se a aorta fosse rígida, o fluxo cessaria completamente na diástole e a pressão sistólica dispararia para níveis extremos.",
+        "C": "Incorreta: o sangue precisa manter sua fluidez e comportamento reológico; a transição para gel provocaria trombose fulminante.",
+        "D": "Incorreta: o impulsionamento da circulação é puramente hidrodinâmico mecânico, não decorrendo de motilidade ativa celular de hemácias."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "9",
+          "11"
+        ],
+        "fundamentacao": "Slides 9 e 11.",
+        "trechos_apoio": [
+          "O EFEITO WINDKESSEL / Sístole: Aorta expande (Guarda energia). / Diástole: Aorta contrai (Mantém o fluxo).\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q009",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 9,
+      "tema": "Envelhecimento Vascular",
+      "subtema": "Aorta Rígida e o Reflexo da Onda de Pressão",
+      "enunciado": "Com o envelhecimento e a aterosclerose, as artérias sofrem perda de complacência elástica. De que maneira a rigidez aórtica altera a velocidade de propagação e a reflexão da onda de pulso no leito arterial?",
+      "alternativas": {
+        "A": "O reflexo da onda de pressão torna-se extremamente lento, fazendo a pressão sistólica cair para níveis de choque hipotensivo.",
+        "B": "Em artérias jovens/elásticas o reflexo é lento retornando na diástole; na aorta rígida do idoso a onda viaja mais rápido e reflete precocemente na sístole, gerando hipertensão sistólica isolada e sobrecarga cardíaca.",
+        "C": "A rigidez aórtica reverte o fluxo de sangue das carótidas para o estômago.",
+        "D": "A perda elástica impede qualquer reflexão de ondas vasculares nas bifurcações arteriais."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a onda de pulso em tubos rígidos propaga-se com maior velocidade (e não mais devagar), elevando a pressão sistólica.",
+        "B": "Correta: nos indivíduos jovens o reflexo lento da onda de pressão apoia o fluxo coronariano na diástole; no idoso com aorta rígida a velocidade da onda de pulso aumenta, fazendo a onda refletida alcançar o coração ainda durante a sístole, provocando pico pressórico elevado (sobrecarga e hipertensão sistólica).",
+        "C": "Incorreta: a rigidez eleva a pressão e a sobrecarga de trabalho ventricular, sem causar reversão anatômica retrógrada para órgãos digestivos.",
+        "D": "Incorreta: a reflexão da onda é intensificada nas bifurcações periféricas e retorna mais rápido quanto mais rígida for a parede."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "QUANDO A AORTA FICA RÍGIDA / Jovem/Elástica: Reflexo Lento = Fluxo Saudável / Idoso/Rígida: Reflexo Rápido = Pressão Alta / Sobrecarga\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q010",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 10,
+      "tema": "Diagnóstico Não Invasivo",
+      "subtema": "O Efeito Doppler na Avaliação da Velocidade Sanguínea",
+      "enunciado": "O Efeito Doppler é amplamente empregado na ultrassonografia vascular para aferição hemodinâmica em tempo real. Qual relação física fundamenta a detecção da velocidade do fluxo sanguíneo nos vasos?",
+      "alternativas": {
+        "A": "A mudança na frequência da onda ultrassônica refletida pelas hemácias em movimento (f_D) é diretamente proporcional à velocidade do sangue (V).",
+        "B": "A absorção da radiação ultravioleta pelas plaquetas estáticas do endotélio.",
+        "C": "A medição exclusiva do atrito molecular térmico nos tecidos ósseos adjacentes.",
+        "D": "A contagem mecânica direta do número de glóbulos vermelhos que atravessam a válvula aórtica."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: quando o feixe ultrassônico atinge hemácias em movimento, a frequência do eco refletido varia em relação à emitida (desvio Doppler); essa alteração de frequência (f_D) é convertida matematicamente na velocidade instantânea do sangue nos vasos analisados (como nos picos sistólicos da artéria carótida).",
+        "B": "Incorreta: ultrassom é uma onda mecânica sonora e não radiação eletromagnética ultravioleta.",
+        "C": "Incorreta: o exame mapeia a velocidade do escoamento sanguíneo intraluminal e não o atrito em tecido ósseo estático.",
+        "D": "Incorreta: o método mede grandezas ondulatórias acústicas contínuas (velocidade e direção de fluxo) e não contagem unitária manual de células."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "VENDO A FÍSICA: O EFEITO DOPPLER / Mudança de Frequência (f_D) = Velocidade do Sangue (V) / Picos sistólicos detectados na artéria carótida.\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q011",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 11,
+      "tema": "Correlação Clínico-Física",
+      "subtema": "A Lei de Hagen-Poiseuille e a Resistência Vascular",
+      "enunciado": "O quadro-resumo da aula correlaciona leis clássicas da física com entidades clínicas cotidianas. Qual lei física atua no calibre do vaso sanguíneo, fundamentando o entendimento da resistência periférica e da isquemia tecidual?",
+      "alternativas": {
+        "A": "A Lei da Gravitação Universal de Newton.",
+        "B": "A Lei de Hagen-Poiseuille.",
+        "C": "O Princípio de Arquimedes do Empuxo.",
+        "D": "A Lei de Boyle dos Gases Ideais."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: rege atração gravitacional entre massas e não resistência hidráulica em vasos cilíndricos.",
+        "B": "Correta: a Lei de Hagen-Poiseuille relaciona o calibre vascular (raio) com a resistência hidrodinâmica e a taxa de fluxo, explicando clinicamente a gênese da resistência periférica e os quadros de isquemia tecidual.",
+        "C": "Incorreta: empuxo rege a flutuabilidade de corpos imersos, sem relação com a resistência arteriolar.",
+        "D": "Incorreta: a Lei de Boyle aborda compressibilidade gasosa isotérmica; o sangue é um líquido incompressível em condições corporais."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "O CORPO É FÍSICA APLICADA: Hagen-Poiseuille | Onde Atua: Calibre do Vaso | Na Clínica: Isquemia / Resistência\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q012",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 12,
+      "tema": "Correlação Clínico-Física",
+      "subtema": "O Teorema de Bernoulli e a Formação de Sopros em Estenoses",
+      "enunciado": "Na análise de estenoses orovalvares e arteriais, a identificação clínica de sopros é frequente. Qual lei física atua nos estreitamentos da luz vascular explicando esses achados clínicos?",
+      "alternativas": {
+        "A": "O Teorema / Efeito de Bernoulli.",
+        "B": "A Lei Zero da Termodinâmica.",
+        "C": "A Lei de Coulomb para Cargas Estáticas.",
+        "D": "O Efeito Estufa Biofísico."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o Princípio de Bernoulli governa a interconversão de pressão estática e energia cinética nos estreitamentos, acelerando o fluido e predispondo à perda de carga e turbulência com formação de sopros audíveis.",
+        "B": "Incorreta: a Lei Zero estabelece o equilíbrio térmico por contato, sem aplicação direta na aceleração hidrodinâmica em estenoses.",
+        "C": "Incorreta: rege forças elétricas entre cargas puntiformes e não a mecânica dos fluidos vasculares.",
+        "D": "Incorreta: fenômeno de retenção radiante atmosférica, alheio à circulação sanguínea."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "O CORPO É FÍSICA APLICADA: Bernoulli | Onde Atua: Estreitamentos | Na Clínica: Sopros / Estenose\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q013",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 13,
+      "tema": "Correlação Clínico-Física",
+      "subtema": "A Lei de Laplace e a Tensão Parietal nos Aneurismas",
+      "enunciado": "O risco de rotura catastrófica de aneurismas aórticos correlaciona-se intimamente com o diâmetro da dilatação. Qual princípio biofísico governa a tensão na parede vascular, fundamentando o manejo clínico dos aneurismas?",
+      "alternativas": {
+        "A": "O Princípio da Incerteza de Heisenberg.",
+        "B": "A Lei de Laplace.",
+        "C": "A Difração de Frentes de Onda Ópticas.",
+        "D": "O Efeito Fotoelétrico de Einstein."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: princípio quântico que estabelece limites de precisão para posição e momento linear de partículas subatômicas.",
+        "B": "Correta: a Lei de Laplace atua na tensão da parede dos vasos, prevendo que diâmetros maiores aumentam o estresse de tração parietal e precipitam a rotura aneurismática.",
+        "C": "Incorreta: fenômeno ondulatório da física da visão, sem relação com a resistência de paredes elásticas vasculares.",
+        "D": "Incorreta: emissão de elétrons por superfícies metálicas sob incidência de fótons de alta frequência, alheio à biomecânica aórtica."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "O CORPO É FÍSICA APLICADA: Laplace | Onde Atua: Tensão da Parede | Na Clínica: Aneurisma / Ruptura\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q014",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 14,
+      "tema": "Correlação Clínico-Física",
+      "subtema": "O Efeito Windkessel e a Pressão de Pulso",
+      "enunciado": "A pressão de pulso (diferença entre a pressão sistólica e a diastólica) sofre profunda influência da mecânica da parede aórtica. Qual modelo biofísico atua na elasticidade arterial e dita as repercussões clínicas da rigidez vascular?",
+      "alternativas": {
+        "A": "O Efeito Compton na atenuação de raios X.",
+        "B": "O Modelo / Efeito Windkessel.",
+        "C": "A Lei de Snell-Descartes da refração luminosa.",
+        "D": "A Lei de Ohm pura para circuitos resistivos sem capacitância."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o espalhamento Compton ocorre na interação de radiação ionizante com a matéria.",
+        "B": "Correta: o Modelo Windkessel atua na elasticidade arterial, descrevendo a complacência da aorta como um reservatório amortecedor que modela a pressão de pulso e a sobrecarga sistólica.",
+        "C": "Incorreta: aborda a mudança de direção da luz entre meios dióptricos ópticos.",
+        "D": "Incorreta: o modelo Windkessel incorpora capacitância/complacência elástica (reservatório) e não apenas resistência pura estática."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "O CORPO É FÍSICA APLICADA: Windkessel | Onde Atua: Elasticidade Arterial | Na Clínica: Rigidez / Pressão de Pulso\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q015",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 15,
+      "tema": "Hidrostática e Dinâmica Venosa",
+      "subtema": "Ação das Válvulas Venosas e Bomba Muscular da Panturrilha",
+      "enunciado": "Em indivíduos em ortostase prolongada sob gravidade normal (1G), a pressão hidrostática nos membros inferiores alcança +94 mmHg. Qual mecanismo anatômico e funcional fragmenta essa coluna de pressão e facilita o retorno venoso ao coração?",
+      "alternativas": {
+        "A": "A contração da musculatura da panturrilha combinada a válvulas venosas unidirecionais que particionam a coluna líquida em segmentos hidrostáticos menores durante o movimento.",
+        "B": "A reversão instantânea da carga elétrica dos eritrócitos para repelir o chão gravitacionalmente.",
+        "C": "O fechamento hermético e permanente da veia cava inferior abaixo do diafragma.",
+        "D": "A ativação de canais mecanossensíveis na pele que evaporam o sangue excedente acumulado."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: para contornar a alta pressão hidrostática gerada pela coluna líquida de +94 mmHg, o corpo emprega a bomba muscular esquelética da panturrilha e as válvulas venosas com cúspides semilunares unidirecionais, que impedem o refluxo e fracionam a coluna hidrostática contínua em segmentos curtos com pressões efetivas bem menores.",
+        "B": "Incorreta: cargas elétricas de membrana (potencial zeta) evitam agregação celular, mas não cancelam forças gravitacionais macroscópicas.",
+        "C": "Incorreta: o bloqueio permanente da veia cava levaria a choque obstrutivo e colapso circulatório fatal.",
+        "D": "Incorreta: o sangue venoso é devolvido ao coração pelo sistema circulatório fechado, não sendo eliminado por evaporação através da pele."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "2",
+          "3"
+        ],
+        "fundamentacao": "Slides 2 e 3.",
+        "trechos_apoio": [
+          "O QUE MOVE O SANGUE? 1. Pressão & Gravidade (Hidrostática) (...) O PESO DO SANGUE (1G): 0 mmHg (Nível de Referência) / P = ρ g h / +94 mmHg\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q016",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 16,
+      "tema": "O Peso do Sangue",
+      "subtema": "Decúbito Dorsal versus Ortostase e a Coluna Hidrostática",
+      "enunciado": "A pressão hidrostática exercida por um fluido depende da altura da coluna líquida (P = ρ · g · h). Quando um indivíduo passa da posição em pé (ortostase) para a posição deitada (decúbito dorsal horizontal), o que ocorre com o gradiente hidrostático ao longo do corpo?",
+      "alternativas": {
+        "A": "A pressão nos pés permanece em +94 mmHg porque a gravidade terrestre se torna duas vezes maior no chão.",
+        "B": "A coluna vertical de altura (h) em relação ao coração praticamente zera, fazendo com que a pressão hidrostática seja uniforme ao longo de todos os leitos vasculares situados no mesmo plano horizontal.",
+        "C": "O sangue é drenado compulsoriamente para o crânio gerando pressão encefálica superior a +300 mmHg.",
+        "D": "As válvulas venosas perdem sua integridade mecânica por falta de contração isométrica da aorta."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o valor de +94 mmHg nos pés depende da altura vertical da coluna líquida em pé (1G); deitado, essa altura vertical desaparece.",
+        "B": "Correta: na posição horizontal (decúbito), o vaso e o coração ficam no mesmo nível de referência (h ≈ 0), eliminando a coluna gravitacional hidrostática e uniformizando as pressões basais dos vasos.",
+        "C": "Incorreta: a pressão intracraniana em decúbito normaliza-se em níveis fisiológicos seguros, sem atingir valores hipertensivos patológicos de +300 mmHg.",
+        "D": "Incorreta: as válvulas venosas continuam anatomicamente íntegras e a aorta não realiza contração muscular voluntária."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "3",
+          "4"
+        ],
+        "fundamentacao": "Slides 3 e 4.",
+        "trechos_apoio": [
+          "O PESO DO SANGUE (1G): 0 mmHg (Nível de Referência) / P = ρ g h / +94 mmHg\" / \"Sem gravidade, a coluna de líquido desaparece\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q017",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 17,
+      "tema": "O Sangue no Espaço",
+      "subtema": "Efeito \"Pernas de Pássaro\" (Bird Legs) e Congestão Cefálica",
+      "enunciado": "Em voos espaciais de longa duração na ausência de gravidade efetiva (0G), os astronautas manifestam o fenótipo cardiovascular conhecido como \"Bird Legs\" e congestão facial. Qual alteração hidrodinâmica explica esse remodelamento de volumes corporais?",
+      "alternativas": {
+        "A": "A translocação passiva de aproximadamente 1,5 a 2 litros de fluido dos membros inferiores em direção ao tórax e cabeça, uma vez que não há o peso da gravidade retendo o sangue nas pernas.",
+        "B": "A proliferação desordenada de novos capilares nas pernas que consomem todo o volume circulante.",
+        "C": "A destruição de todas as hemácias por contato com radiação gama solar não atenuada.",
+        "D": "A calcificação precoce das veias safenas induzida por hipotermia ambiental."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na microgravidade (0G), o desaparecimento do peso hidrostático elimina o acúmulo caudal de sangue; os fluidos redistribuem-se cranialmente, gerando edema/congestão na cabeça e afinamento volumétrico evidente nas pernas (Bird Legs).",
+        "B": "Incorreta: o afinamento das pernas decorre de desvio hidrodinâmico de fluidos e atrofia muscular por desuso, não de angiogênese excessiva.",
+        "C": "Incorreta: embora exista anemia espacial por outros mecanismos adaptativos, as hemácias não são instantaneamente destruídas por raios gama na cabine blindada.",
+        "D": "Incorreta: a temperatura interna das naves espaciais é termorregulada e não induz calcificação por hipotermia."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "O SANGUE NO ESPAÇO (0G): Congestão (Volume aumentado) / Bird Legs (Volume reduzido) / Sem gravidade, a coluna de líquido desaparece\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q018",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 18,
+      "tema": "Quem Manda no Fluxo?",
+      "subtema": "Resistência Hidráulica e a Fórmula de Hagen-Poiseuille",
+      "enunciado": "A Lei de Hagen-Poiseuille descreve que a resistência vascular (R) ao fluxo laminar é inversamente proporcional à quarta potência do raio (R ∝ (1)/(r⁴)). Por que as arteríolas são consideradas as principais \"torneiras\" controladoras da resistência periférica total (RPT)?",
+      "alternativas": {
+        "A": "Porque as arteríolas possuem paredes rígidas de cartilagem que não sofrem alterações de calibre.",
+        "B": "Porque pequenas variações no tônus de sua musculatura lisa provocam alterações no raio (r) que são exponencialmente amplificadas na resistência e no fluxo.",
+        "C": "Porque o sangue em seu interior deixa de ser viscoso e passa a escoar em velocidade supersônica.",
+        "D": "Porque nelas a pressão arterial torna-se nula para permitir a difusão gasosa passiva."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: as arteríolas contêm musculatura lisa ricamente inervada capaz de ampla vasoconstrição e vasodilatação, não contendo cartilagem.",
+        "B": "Correta: devido à dependência de r⁴, pequenas mudanças no diâmetro arteriolar geram variações drásticas na resistência vascular periférica, tornando as arteríolas o principal sítio de regulação da pressão arterial média sistêmica.",
+        "C": "Incorreta: a velocidade do sangue é subsônica e a viscosidade atua ativamente gerando atrito e resistência ao fluxo.",
+        "D": "Incorreta: a pressão arterial na entrada das arteríolas é alta (~85 mmHg) e sofre a maior queda pressórica ao longo de seu trajeto justamente para vencer a elevada resistência."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "5",
+          "12"
+        ],
+        "fundamentacao": "Slides 5 e 12.",
+        "trechos_apoio": [
+          "QUEM MANDA NO FLUXO? O RAIO. / ↓ Raio pela metade → Fluxo ∝ r⁴ → Fluxo cai 94% (Isquemia)\" / \"Hagen-Poiseuille | Onde Atua: Calibre do Vaso | Na Clínica: Isquemia / Resistência\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q019",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 19,
+      "tema": "Quem Manda no Fluxo?",
+      "subtema": "Aterosclerose e Redução Exponencial da Perfusão",
+      "enunciado": "Em uma artéria coronária acometida por placa aterosclerótica concêntrica, o lúmen tem seu raio reduzido em 50%. De acordo com as leis hemodinâmicas demonstradas na aula, qual é a repercussão clínica imediata no tecido a jusante?",
+      "alternativas": {
+        "A": "Redução do fluxo de apenas 10%, compensada integralmente pelo aumento da elasticidade local.",
+        "B": "Queda de 94% na taxa de fluxo sanguíneo volumétrico (Q), deflagrando hipóxia tecidual e isquemia crítica.",
+        "C": "Aumento espontâneo do fluxo devido à aceleração da massa gravitacional do sangue.",
+        "D": "Dilatação imediata do ventrículo sem necessidade de energia química de ATP."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a relação matemática não é linear nem sutil; a redução é de (0,5)⁴ = 0,0625 (sobra apenas 6,25% do fluxo original).",
+        "B": "Correta: a queda de 50% no raio reduz o fluxo em aproximadamente 94% (pois 1 - 0,0625 = 0,9375), causando déficit agudo de perfusão (isquemia) com risco iminente de infarto.",
+        "C": "Incorreta: a perda de carga e a resistência elevada reduzem severamente o fluxo efetivo, sem ganho líquido de volume.",
+        "D": "Incorreta: o trabalho cardíaco se eleva para tentar vencer a pós-carga, demandando maior consumo de oxigênio e ATP miocárdico."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "↓ Raio pela metade → Fluxo ∝ r⁴ → Fluxo cai 94% (Isquemia)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q020",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 20,
+      "tema": "Padrões de Escoamento",
+      "subtema": "O Perfil Parabólico do Fluxo Laminar",
+      "enunciado": "Em condições normais na maior parte da árvore arterial, o sangue desloca-se sob regime de fluxo laminar. Qual característica geométrica e cinemática descreve esse padrão de escoamento no interior do vaso?",
+      "alternativas": {
+        "A": "As hemácias colidem aleatoriamente com as paredes vasculares gerando vibração contínua e sopros.",
+        "B": "O sangue flui em lâminas concêntricas cilíndricas, nas quais a lâmina central atinge a velocidade máxima e as lâminas próximas à parede sofrem atrito viscoso com velocidade próxima a zero (perfil parabólico).",
+        "C": "A velocidade é absolutamente nula em todo o vaso durante a sístole ventricular.",
+        "D": "O fluxo é instável e move-se perpendicularmente ao eixo longitudinal da artéria."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: esse comportamento caótico e ruidoso com choques nas paredes descreve o fluxo turbulento.",
+        "B": "Correta: no fluxo laminar, o fluido organiza-se em camadas paralelas coaxiais; a lâmina central não sofre atrito parietal direto e atinge o ápice de velocidade, enquanto a camada em contato com o endotélio adere por atrito viscoso (velocidade tendendo a zero), configurando o perfil parabólico silencioso.",
+        "C": "Incorreta: a sístole ejeta o volume sistólico gerando picos elevados de velocidade anterógrada.",
+        "D": "Incorreta: o fluxo laminar desloca-se paralelamente ao eixo longitudinal do tubo vascular."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "6",
+          "11"
+        ],
+        "fundamentacao": "Slides 6 e 11.",
+        "trechos_apoio": [
+          "LAMINAR vs. TURBULENTO / [Laminar]: ORGANIZADO, SILENCIOSO\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q021",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 21,
+      "tema": "Padrões de Escoamento",
+      "subtema": "A Origem Biofísica do Sopro Cardiovascular",
+      "enunciado": "O exame físico cardiovascular frequentemente revela a presença de sopros na ausculta cardíaca e vascular com o estetoscópio. Sob a ótica da mecânica dos fluidos, qual fenômeno é o responsável direto pela geração desse ruído audível?",
+      "alternativas": {
+        "A": "A manutenção do fluxo laminar silencioso em todas as artérias e veias.",
+        "B": "A transição para um escoamento turbulento caótico, em que a formação de vórtices e redemoinhos faz o sangue vibrar contra a parede vascular e gerar energia acústica.",
+        "C": "A passagem de hemácias congeladas após o procedimento de crioterapia com nitrogênio líquido.",
+        "D": "A expansão elástica puramente uniforme da aorta durante a diástole ventricular."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o fluxo laminar fisiológico é perfeitamente silencioso na ausculta comum.",
+        "B": "Correta: quando a velocidade crítica do sangue é ultrapassada ou há obstáculos/estenoses, o regime torna-se turbulento; os vórtices provocam estresse de cisalhamento oscilante e vibrações mecânicas da parede do vaso, transmitidas aos tecidos superficiais como sopro audível.",
+        "C": "Incorreta: a circulação sistêmica opera sob normotermia (~37 °C); congelamento intravascular ocorreria apenas localmente em criocirurgia ablativa extrema.",
+        "D": "Incorreta: o recuo elástico aórtico diastólico mantém a perfusão basal de modo amortecido e silencioso."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "6",
+          "12"
+        ],
+        "fundamentacao": "Slides 6 e 12.",
+        "trechos_apoio": [
+          "LAMINAR vs. TURBULENTO: CAÓTICO, SOPRO\" / \"Bernoulli | Onde Atua: Estreitamentos | Na Clínica: Sopros / Estenose\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q022",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 22,
+      "tema": "Dinâmica das Estenoses",
+      "subtema": "Conservação de Energia e Energia Cinética no Estreitamento",
+      "enunciado": "No Efeito Bernoulli, a energia mecânica total de um fluido em escoamento estacionário conserva-se ao longo da linha de corrente. Quando o sangue penetra no gargalo estreito de uma válvula aórtica estenosada, o que ocorre com a sua energia cinética e sua velocidade?",
+      "alternativas": {
+        "A": "A velocidade cai para níveis indetectáveis para conservar a massa inalterada.",
+        "B": "A velocidade atinge seu pico máximo para assegurar a mesma vazão volumétrica pela área de secção reduzida, convertendo energia de pressão estática em alta energia cinética.",
+        "C": "A energia cinética converte-se integralmente em luz visível dentro do ventrículo.",
+        "D": "O sangue congela instantaneamente por descompressão adiabática rápida."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: pela equação da continuidade (Q = A · v), a redução da área transversal (A) exige aumento proporcional da velocidade (v) para que o volume por unidade de tempo seja mantido.",
+        "B": "Correta: na estenose a velocidade atinge seu valor máximo (↑ velocidade máxima); para acelerar a massa fluida, parte da energia de pressão transmural lateral é consumida em energia cinética (½ρv²), resultando em alta velocidade e baixa pressão lateral.",
+        "C": "Incorreta: o sangue biológico não produz luminescência fotônica durante a aceleração mecânica.",
+        "D": "Incorreta: o comportamento térmico do sangue permanece estável em torno da temperatura central corporal."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "7",
+          "11"
+        ],
+        "fundamentacao": "Slides 7 e 11.",
+        "trechos_apoio": [
+          "EFEITO BERNOULLI (ESTENOSE) / PRESSÃO CRÍTICA BAIXA / ↑ VELOCIDADE MÁXIMA / ↓ PRESSÃO LATERAL MÍNIMA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q023",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 23,
+      "tema": "Dinâmica das Estenoses",
+      "subtema": "Queda Crítica da Pressão Lateral e Colapso Vascular",
+      "enunciado": "Conforme ilustrado no Slide 7, o Efeito Bernoulli demonstra que a pressão lateral exercida pelo fluido atinge seu valor mínimo no ponto de estreitamento da estenose. Qual consequência mecânica essa \"pressão crítica baixa\" pode provocar em estruturas colapsáveis do aparelho circulatório?",
+      "alternativas": {
+        "A": "Rompimento imediato do vaso por hiperpressão lateral no ponto mais estreito.",
+        "B": "Tendência à aproximação das paredes e colapso dinâmico do lúmen estreitado, pois a pressão externa dos tecidos vizinhos supera a pressão lateral intraluminal enfraquecida.",
+        "C": "Dilatação aneurismática exclusiva no ponto exato de velocidade máxima.",
+        "D": "Aceleração do retorno venoso coronário para valores dez vezes acima do débito cardíaco total."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: no ponto estreito a pressão lateral cai (e não sobe); a elevação de pressão ocorre antes da estenose (montante).",
+        "B": "Correta: como a pressão lateral diminui acentuadamente devido à aceleração do fluido, a pressão hidrostática perivascular externa pode ultrapassar a pressão intraluminal, induzindo aproximação das paredes, colapso e oscilações vibratórias (fluttering mecânico).",
+        "C": "Incorreta: os aneurismas caracterizam-se por aumento de raio e dilatação com elevação da tensão parietal (Laplace), processo distinto da estenose focal.",
+        "D": "Incorreta: o débito coronariano perfaz cerca de 5% do débito cardíaco, sendo impossível superar o volume total ejetado."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "EFEITO BERNOULLI (ESTENOSE) / PRESSÃO CRÍTICA BAIXA / ↑ VELOCIDADE MÁXIMA / ↓ PRESSÃO LATERAL MÍNIMA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q024",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 24,
+      "tema": "Biomecânica dos Vasos",
+      "subtema": "O Ciclo Vicioso de Dilatação nos Aneurismas (Lei de Laplace)",
+      "enunciado": "A Lei de Laplace estabelece a relação entre a tensão na parede do vaso (T), a pressão interna (P) e o raio (R): T = P × R. Por que a combinação entre dilatação aneurismática (aumento de R) e hipertensão arterial crônica (aumento de P) é considerada crítica na clínica vascular?",
+      "alternativas": {
+        "A": "Porque o aumento do raio compensa a hipertensão, zerando a tensão na túnica elástica.",
+        "B": "Porque ambas as grandezas agem de forma sinérgica e multiplicativa, elevando drasticamente a tensão de tração na parede arterial enfraquecida e multiplicando o risco de ruptura catastrófica.",
+        "C": "Porque o sangue é expulso do aneurisma transformando-se em gás carbônico alveolar.",
+        "D": "Porque artérias com raios elevados são imunes a lesões biomecânicas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a relação é um produto direto (T = P · R); logo, aumentar qualquer uma das variáveis (ou ambas) eleva a tensão parietal.",
+        "B": "Correta: quando a pressão transmural arterial (P) eleva-se junto com a dilatação geométrica do aneurisma (R), a força de tração por unidade de comprimento da parede (T) sofre grande incremento, superando os limites elásticos do colágeno e propiciando a dissecção ou ruptura vascular.",
+        "C": "Incorreta: o sangue permanece em estado líquido e oxigenado no leito aórtico.",
+        "D": "Incorreta: quanto maior o raio do vaso cilíndrico, maior é a tensão suportada pela parede, tornando artérias calibrosas mais vulneráveis a aneurismas do que capilares delgados."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "8",
+          "12"
+        ],
+        "fundamentacao": "Slides 8 e 12.",
+        "trechos_apoio": [
+          "POR QUE O ANEURISMA CRESCE? (LEI DE LAPLACE) T = P × R / Maior Raio (R) → Maior Tensão na Parede (T) / Risco de ruptura\" / \"Laplace | Onde Atua: Tensão da Parede | Na Clínica: Aneurisma / Ruptura\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q025",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 25,
+      "tema": "Biomecânica dos Vasos",
+      "subtema": "Espessura da Parede e Tensão Circunferencial",
+      "enunciado": "Considerando a formulação biomecânica estendida da Lei de Laplace para vasos de parede espessa, a tensão tangencial parietal média (σ) é expressa pela razão entre a pressão vezes o raio e a espessura da parede vascular (σ = (P · R)/(h)). Como o remodelamento vascular hipertensivo (hipertrofia concêntrica da túnica média com aumento de h) atua para proteger o vaso?",
+      "alternativas": {
+        "A": "O aumento da espessura parietal (h) atua no denominador da equação, reduzindo a tensão mecânica suportada por cada camada celular e contendo o estresse de estiramento.",
+        "B": "A espessura aumentada impede a passagem de hemácias para o lúmen da aorta.",
+        "C": "O espessamento da parede zera o raio do vaso tornando-o impermeável ao sangue.",
+        "D": "A hipertrofia celular induz desintegração radioativa espontânea dos íons sódio."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na Lei de Laplace com espessura (σ = (P · R)/(h)), quando a pressão arterial (P) sobe, o organismo adapta-se aumentando a espessura da parede (hipertrofia vascular, elevação de h) para distribuir a força e manter a tensão de cisalhamento/estresse parietal dentro de limites mecânicos suportáveis.",
+        "B": "Incorreta: a proliferação ocorre na túnica média/músculo liso da parede externa ao endotélio, sem impedir o fluxo central de eritrócitos.",
+        "C": "Incorreta: o vaso preserva lúmen adequado para continuidade do débito circulatório.",
+        "D": "Incorreta: fenômenos de adaptação biológica não realizam transmutações atômicas ou emissões nucleares."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "8",
+          "12"
+        ],
+        "fundamentacao": "Slides 8 e 12.",
+        "trechos_apoio": [
+          "POR QUE O ANEURISMA CRESCE? (LEI DE LAPLACE) T = P × R / Maior Raio (R) → Maior Tensão na Parede (T)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q026",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 26,
+      "tema": "Elasticidade Arterial",
+      "subtema": "A Fase Sistólica do Efeito Windkessel",
+      "enunciado": "O modelo Windkessel foi proposto originalmente a partir do funcionamento das câmaras de ar das bombas hidráulicas de combate a incêndio. O que ocorre na fase sistólica da ejeção ventricular segundo esse modelo biofísico?",
+      "alternativas": {
+        "A": "As valvas semilunares fecham-se totalmente para impedir a saída do sangue do ventrículo esquerdo.",
+        "B": "A aorta e as artérias elásticas expandem-se complacientemente para acomodar o volume sistólico ejetado, estocando parte da energia mecânica ventricular na forma de energia potencial elástica.",
+        "C": "A totalidade do volume ejetado é instantaneamente expelida pelos rins na urina.",
+        "D": "A parede aórtica quebra-se devido à falta de colágeno elástico em indivíduos jovens saudáveis."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: na sístole a valva aórtica abre-se amplamente para permitir a ejeção rápida de sangue para a raiz da aorta.",
+        "B": "Correta: durante a sístole rápida, a complacência das artérias elásticas permite a sua distensão mecânica radial, amortecendo a elevação súbita da pressão sistólica e armazenando energia potencial elástica na matriz extracelular da parede.",
+        "C": "Incorreta: o sangue destina-se a perfundir todos os tecidos do corpo através do circuito arterial fechado.",
+        "D": "Incorreta: artérias jovens saudáveis contêm alta concentração de elastina funcional, apresentando elevada complacência e tolerância ao estiramento cíclico."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "9",
+          "12"
+        ],
+        "fundamentacao": "Slides 9 e 12.",
+        "trechos_apoio": [
+          "O EFEITO WINDKESSEL / Sístole: Aorta expande (Guarda energia) / Diástole: Aorta contrai (Mantém o fluxo)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q027",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 27,
+      "tema": "Elasticidade Arterial",
+      "subtema": "A Fase Diastólica do Efeito Windkessel e a Perfusão Coronariana",
+      "enunciado": "Durante a diástole ventricular, o coração não ejeta sangue (valva aórtica fechada) e o miocárdio entra em relaxamento. De onde provém a força mecânica que mantém o sangue em movimento contínuo nos capilares e impulsiona a perfusão das artérias coronárias nessa fase do ciclo?",
+      "alternativas": {
+        "A": "Do recolhimento elástico passivo (elastic recoil) da parede da aorta previamente distendida, que devolve a energia potencial armazenada e empurra o sangue para frente.",
+        "B": "Da atração magnética exercida pelo solo terrestre sobre o ferro da hemoglobina desoxigenada.",
+        "C": "De contrações voluntárias intermitentes dos músculos abdominais e da língua.",
+        "D": "De ondas sonoras ultrassônicas contínuas emitidas pelas veias jugulares."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: no fechamento da valva aórtica na diástole, a aorta distendida sofre recuo elástico passivo, convertendo a energia elástica armazenada na sístole em pressão hidrodinâmica contínua que impulsiona o sangue periférico e nutre as coronárias.",
+        "B": "Incorreta: a força gravitacional é hidrostática; o ferro heme está coordenado em anéis porfirínicos e não sofre atração magnética relevante pelo solo para propulsão arterial.",
+        "C": "Incorreta: a circulação basal diastólica independe de contrações somáticas voluntárias da musculatura esquelética abdominal ou da deglutição.",
+        "D": "Incorreta: o recuo elástico aórtico é mecânico elástico e silencioso, não operando por ondas ultrassônicas jugulares."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "9",
+          "12"
+        ],
+        "fundamentacao": "Slides 9 e 12.",
+        "trechos_apoio": [
+          "O EFEITO WINDKESSEL / Sístole: Aorta expande (Guarda energia) / Diástole: Aorta contrai (Mantém o fluxo)\" / \"Windkessel | Onde Atua: Elasticidade Arterial | Na Clínica: Rigidez / Pressão de Pulso\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q028",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 28,
+      "tema": "Envelhecimento Vascular",
+      "subtema": "Velocidade da Onda de Pulso e Reflexão Precoce na Sístole",
+      "enunciado": "O gráfico do Slide 10 compara as curvas de pressão aórtica entre indivíduos jovens (vaso elástico) e idosos (vaso rígido). Por que a onda de pulso refletida retorna precocemente durante a sístole na artéria rígida, gerando sobrecarga cardíaca?",
+      "alternativas": {
+        "A": "Porque artérias com perda de elastina e excesso de colágeno transmitem as ondas de pulso com velocidade substancialmente maior; assim, o reflexo gerado nas bifurcações retorna antes do término da ejeção sistólica ventricular.",
+        "B": "Porque a aorta do idoso absorve 100% da onda incidente, impedindo qualquer reflexão periférica.",
+        "C": "Porque a frequência cardíaca nos idosos atinge obrigatoriamente mais de 300 batimentos por minuto em repouso.",
+        "D": "Porque a onda viaja em velocidade nula, acumulando-se permanentemente na raiz aórtica."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: em tubos elásticos (jovens), a velocidade da onda de pulso (VOP) é menor, de modo que a onda refletida na periferia alcança a raiz aórtica na diástole (favorecendo o fluxo coronariano); no vaso rígido (idoso), a VOP é elevada e a onda retorna rapidamente ainda na sístole, colidindo com a ejeção do ventrículo e elevando o pico pressórico sistólico (sobrecarga).",
+        "B": "Incorreta: vasos rígidos aumentam e antecipam a onda refletida, não a absorvendo.",
+        "C": "Incorreta: frequências de 300 bpm representam taquiarritmias extremas incompatíveis com o repouso basal.",
+        "D": "Incorreta: a onda de pulso propaga-se de maneira acelerada quanto mais rígida for a parede da aorta."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "QUANDO A AORTA FICA RÍGIDA: Jovem/Elástica: Reflexo Lento = Fluxo Saudável / Idoso/Rígida: Reflexo Rápido = Pressão Alta / Sobrecarga\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q029",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 29,
+      "tema": "Envelhecimento Vascular",
+      "subtema": "Hipertensão Sistólica Isolada e Queda da Pressão Diastólica",
+      "enunciado": "O envelhecimento vascular é a causa primária da Hipertensão Sistólica Isolada (exemplo: 160/70 mmHg) em pacientes idosos. Qual alteração funcional no Efeito Windkessel provoca o aumento da pressão diferencial (pressão de pulso) nesses indivíduos?",
+      "alternativas": {
+        "A": "A perda do amortecimento elástico aórtico faz com que o volume sistólico seja injetado em um conduto rígido (disparando a pressão sistólica), enquanto a falta de recuo elástico na diástole faz a pressão diastólica despencar.",
+        "B": "A calcificação renal que reduz a gravidade no abdômen a zero.",
+        "C": "O aumento súbito na secreção de insulina pelas hemácias periféricas.",
+        "D": "A conversão da circulação sistêmica em um circuito puramente linfático capilar."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: com a perda de elastina e enrijecimento parietal, a aorta perde a capacidade de amortecer a sístole (aumentando a pressão máxima) e perde a capacidade de sustentar a pressão na diástole pelo recuo elástico (diminuindo a pressão mínima), resultando no alargamento acentuado da pressão de pulso (P (sist) - P (diast)).",
+        "B": "Incorreta: a gravidade atua uniformemente na matéria de acordo com a aceleração da gravidade (1G), independentemente da idade ou função renal.",
+        "C": "Incorreta: a insulina é secretada pelas células beta dos ilhéus pancreáticos e não por glóbulos vermelhos do sangue.",
+        "D": "Incorreta: o sistema vascular sanguíneo e o sistema linfático permanecem como entidades anatômicas distintas."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "10",
+          "12"
+        ],
+        "fundamentacao": "Slides 10 e 12.",
+        "trechos_apoio": [
+          "QUANDO A AORTA FICA RÍGIDA: Idoso/Rígida: Reflexo Rápido = Pressão Alta / Sobrecarga\" / \"Windkessel | Onde Atua: Elasticidade Arterial | Na Clínica: Rigidez / Pressão de Pulso\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q030",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 30,
+      "tema": "Diagnóstico Não Invasivo",
+      "subtema": "O Traçado Espectral Doppler na Artéria Carótida",
+      "enunciado": "Na análise espectral por ultrassonografia Doppler mostrada no Slide 11, o gráfico relaciona a velocidade do sangue (V(t) em cm/s) ao longo do tempo (t em segundos). Como a velocidade de pico sistólico é utilizada na clínica diagnóstica para graduar a gravidade de uma estenose carotídea?",
+      "alternativas": {
+        "A": "Valores decrescentes de velocidade apontam para estenose crítica superior a 99%.",
+        "B": "O aumento expressivo e progressivo da velocidade de pico sistólico no ponto de constrição indica o grau de estreitamento da luz arterial, fundamentando-se no Princípio da Continuidade e no Efeito Doppler.",
+        "C": "O pico sistólico no Doppler serve apenas para verificar se o paciente tem febre ou hipotermia central.",
+        "D": "A velocidade da artéria carótida é sempre fixa em 10 cm/s em todas as fases da vida humana."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: na estenose, a velocidade aumenta acentuadamente (podendo passar de 150 a 250 cm/s) em vez de diminuir.",
+        "B": "Correta: pela conservação do fluxo (Q = A · v), quanto mais estreita for a luz estenosada da carótida, mais rápido o jato sanguíneo precisa escoar; o transdutor Doppler mede esse aumento da frequência refletida e quantifica a velocidade de pico sistólico, permitindo estimar precisamente a porcentagem de obstrução arterial.",
+        "C": "Incorreta: a velocidade espectral afere a hemodinâmica vascular local e não a termometria central hipotalâmica.",
+        "D": "Incorreta: o fluxo carotídeo é fásico e pulsátil, oscilando entre picos sistólicos e vales diastólicos dinâmicos bem acima de 10 cm/s."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "11",
+          "12"
+        ],
+        "fundamentacao": "Slides 11 e 12.",
+        "trechos_apoio": [
+          "VENDO A FÍSICA: O EFEITO DOPPLER / Mudança de Frequência (f_D) = Velocidade do Sangue (V) / Picos sistólicos detectados na artéria carótida\" / \"Bernoulli | Onde Atua: Estreitamentos | Na Clínica: Sopros / Estenose\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q031",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 31,
+      "tema": "Princípios Fundamentais da Hemodinâmica",
+      "subtema": "A Equação da Pressão Hidrostática no Sistema Cardiovascular",
+      "enunciado": "A equação P = ρ · g · h descreve a influência da gravidade sobre os líquidos corporais. No sistema vascular humano, o que representam, respectivamente, as variáveis ρ, g e h no cálculo da pressão exercida pelo sangue?",
+      "alternativas": {
+        "A": "ρ é a resistência vascular periférica; g é a constante elástica do endotélio; h é a frequência cardíaca.",
+        "B": "ρ é a densidade do sangue; g é a aceleração da gravidade; h é a altura vertical da coluna líquida em relação ao nível de referência (coração).",
+        "C": "ρ é o raio do vaso elevado à quarta potência; g é a viscosidade da linfa; h é o débito cardíaco por minuto.",
+        "D": "ρ é a temperatura central em graus Celsius; g é a condutância térmica da pele; h é a espessura da aorta."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: mistura parâmetros fisiológicos hemodinâmicos e autonômicos que não correspondem aos termos da fórmula hidrostática clássica.",
+        "B": "Correta: na equação fundamental da hidrostática (P = ρ · g · h), ρ representa a densidade do fluido biológico (sangue), g a aceleração gravitacional local (1G na Terra) e h a altura da coluna líquida em relação ao ponto de referência hidrostático zero (coração).",
+        "C": "Incorreta: o raio à quarta potência pertence à equação de Hagen-Poiseuille da hidrodinâmica e não à hidrostática estática de colunas fluidas.",
+        "D": "Incorreta: temperatura e condutância térmica pertencem ao estudo da termorregulação e calorimetria, não à pressão hidrostática."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "O PESO DO SANGUE (1G): 0 mmHg (Nível de Referência) / P = ρ g h / +94 mmHg\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q032",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 32,
+      "tema": "O Peso do Sangue",
+      "subtema": "Efeito da Gravidade nas Veias Cefálicas vs. Podais",
+      "enunciado": "Considerando o coração como nível de referência (0 mmHg) em um indivíduo adulto em pé ereto (1G), o sangue acumula uma pressão de +94 mmHg nos pés devido à coluna hidrostática. O que ocorre com a pressão hidrostática nos vasos situados acima do coração (como nas veias jugulares e cabeça)?",
+      "alternativas": {
+        "A": "Aumenta para +200 mmHg devido ao acúmulo de oxigênio gasoso no encéfalo.",
+        "B": "Assume valor negativo em relação ao marco zero (podendo tender ao colapso venoso jugular quando acima do coração), pois a coluna vertical atua no sentido oposto ao vetor gravitacional caudal.",
+        "C": "Permanece fixa em exatos +94 mmHg em todos os pontos do corpo humano.",
+        "D": "Anula-se a viscosidade do sangue, fazendo o fluxo cessar no polígono de Willis."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a coluna gravitacional acima do coração subtrai pressão hidrostática, não promovendo aumento pressórico positivo extremo.",
+        "B": "Correta: nos leitos anatômicos localizados acima do nível de referência (nível zero atrial), a altura h projeta-se no sentido contrário ao vetor da gravidade caudal, gerando pressão hidrostática subatmosférica/negativa que predispõe ao colabamento fisiológico das veias jugulares em ortostase.",
+        "C": "Incorreta: o gradiente pressórico é contínuo e dependente da cota altimétrica; apenas a base podal atinge cerca de +94 mmHg.",
+        "D": "Incorreta: o sangue mantém sua viscosidade constante e o fluxo encefálico é mantido pela pressão arterial de perfusão gerada pelo ventrículo esquerdo."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "O PESO DO SANGUE (1G): 0 mmHg (Nível de Referência) / P = ρ g h / +94 mmHg\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q033",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 33,
+      "tema": "O Sangue no Espaço",
+      "subtema": "Desacondicionamento Cardiovascular Pós-Voo Espacial",
+      "enunciado": "Durante o retorno à gravidade da Terra (1G), após meses em ambiente de microgravidade (0G), os astronautas frequentemente sofrem de intolerância ortostática e pré-síncope ao ficarem em pé. Qual mecanismo biofísico circulatório explica essa complicação clínica?",
+      "alternativas": {
+        "A": "A reemergência imediata da coluna hidrostática (ρ · g · h) faz com que o sangue seja subitamente puxado para os membros inferiores, reduzindo transitoriamente o retorno venoso e a perfusão cerebral.",
+        "B": "A calcificação completa de todas as artérias cerebrais durante o voo espacial.",
+        "C": "O aumento do fluxo laminar para a carótida em dez vezes acima do normal.",
+        "D": "A perda da capacidade dos pulmões de realizar difusão simples de oxigênio."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: em 0G o corpo adapta-se à ausência da coluna líquida (redistribuindo fluidos cranialmente); ao reentrar em 1G, a coluna hidrostática de +94 mmHg reaparece abruptamente nos membros inferiores, drenando o sangue para a periferia dependente e reduzindo o retorno venoso e a pressão de perfusão encefálica (hipotensão postural/ortostática).",
+        "B": "Incorreta: não ocorre calcificação generalizada das artérias encefálicas induzida por microgravidade.",
+        "C": "Incorreta: a intolerância cursa com redução temporária do fluxo carotídeo, e não aumento drástico.",
+        "D": "Incorreta: a disfunção é primariamente hemodinâmica vascular e volumétrica, sem anulação da hematose pulmonar."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "3",
+          "4"
+        ],
+        "fundamentacao": "Slides 3 e 4.",
+        "trechos_apoio": [
+          "O PESO DO SANGUE (1G) (...) +94 mmHg\" / \"O SANGUE NO ESPAÇO (0G): Congestão (Volume aumentado) / Bird Legs (Volume reduzido) / Sem gravidade, a coluna de líquido desaparece\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q034",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 34,
+      "tema": "Quem Manda no Fluxo?",
+      "subtema": "A Relação entre Raio, Resistência e Isquemia",
+      "enunciado": "O Slide 5 sintetiza a relação primária entre as dimensões do vaso e o transporte de sangue sob o título \"Quem manda no fluxo? O raio\". Por que variações no raio produzem repercussões clínicas muito mais graves do que alterações na viscosidade do sangue ou no comprimento do vaso?",
+      "alternativas": {
+        "A": "Porque o comprimento dos vasos e a viscosidade variam com a quinta potência da pressão arterial.",
+        "B": "Porque na Lei de Hagen-Poiseuille a viscosidade e o comprimento entram como variáveis lineares (potência 1), enquanto o raio é elevado à quarta potência (r⁴), exercendo impacto multiplicativo desproporcional sobre a resistência e o fluxo.",
+        "C": "Porque o raio do vaso não pode ser regulado pelo sistema nervoso autônomo.",
+        "D": "Porque a viscosidade do sangue é sempre nula em qualquer condição de saúde ou doença."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: comprimento anatômico e viscosidade não possuem relação de quinta potência com a pressão.",
+        "B": "Correta: pela Lei de Hagen-Poiseuille (Q = (π Δ P r⁴)/(8 η L)), enquanto o comprimento (L) e a viscosidade (η) influenciam o fluxo de modo linear simples, o raio (r) é elevado à 4ª potência; assim, qualquer variação no calibre vascular gera alterações dramáticas no fluxo, justificando por que pequenas estenoses causam isquemias severas.",
+        "C": "Incorreta: o raio vascular é ativamente modulado a cada segundo pelo tônus simpático e fatores parácrinos.",
+        "D": "Incorreta: o sangue é um fluido biológico viscoso e não newtoniano em microvasos."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "5",
+          "12"
+        ],
+        "fundamentacao": "Slides 5 e 12.",
+        "trechos_apoio": [
+          "QUEM MANDA NO FLUXO? O RAIO. / ? Raio pela metade → Fluxo ∝ r⁴ → Fluxo cai 94% (Isquemia)\" / \"Hagen-Poiseuille | Onde Atua: Calibre do Vaso | Na Clínica: Isquemia / Resistência\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q035",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 35,
+      "tema": "Padrões de Escoamento",
+      "subtema": "O Número de Reynolds e a Transição para Turbulência",
+      "enunciado": "Na biofísica da circulação, a tendência de um fluido laminar tornar-se turbulento é predita pelo Número de Reynolds (Re), que relaciona forças inerciais e viscosas. Qual condição clínica eleva o risco de turbulência e aparecimento de sopros ao diminuir a viscosidade sanguínea?",
+      "alternativas": {
+        "A": "Anemia severa, pois a redução do hematócrito diminui a viscosidade (η), facilitando a quebra do fluxo laminar organizado em escoamento turbulento caótico.",
+        "B": "Desidratação grave com hemoconcentração extrema que dobra o hematócrito.",
+        "C": "Congelamento de tecidos por aplicação de nitrogênio líquido a -196 °C.",
+        "D": "Aumento uniforme da elasticidade da aorta em indivíduos idosos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o Número de Reynolds é dado por Re = (ρ · v · D)/(η); na anemia, a queda de hemácias reduz a viscosidade (η), elevando o valor de Re e a velocidade de circulação (hiperdinamia), predispondo à turbulência e ao surgimento de sopros funcionais anêmicos na ausculta.",
+        "B": "Incorreta: o aumento do hematócrito eleva a viscosidade, o que reduz o Número de Reynolds e desfavorece a turbulência (embora sobrecarregue o coração por alta resistência).",
+        "C": "Incorreta: nitrogênio líquido é um agente de crioterapia ablativa cutânea local e não condicionante de fluxo sistêmico em vasos intactos.",
+        "D": "Incorreta: a aorta idosa enrijece e perde elasticidade, e não ganha complacência."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "6",
+          "12"
+        ],
+        "fundamentacao": "Slides 6 e 12.",
+        "trechos_apoio": [
+          "LAMINAR vs. TURBULENTO: ORGANIZADO SILENCIOSO / CAÓTICO SOPRO\" / \"Bernoulli | Onde Atua: Estreitamentos | Na Clínica: Sopros / Estenose\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q036",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 36,
+      "tema": "Dinâmica das Estenoses",
+      "subtema": "O Teorema da Continuidade e a Conservação de Massa",
+      "enunciado": "O Princípio da Continuidade para fluidos incompressíveis estabelece que a vazão volumétrica (Q) permanece constante ao longo de um tubo contínuo (Q = A₁ · v₁ = A₂ · v₂). Ao comparar uma artéria íntegra com sua porção estenosada, o que decorre necessariamente dessa lei de conservação?",
+      "alternativas": {
+        "A": "A velocidade do sangue deve ser idêntica em todos os segmentos independentemente da área.",
+        "B": "Quando o sangue passa por uma área de secção transversal menor (A₂ < A₁), sua velocidade média de escoamento deve obrigatoriamente aumentar (v₂ > v₁) para garantir a passagem do mesmo volume por unidade de tempo.",
+        "C": "O sangue desaparece do vaso no ponto estenosado para evitar o atrito.",
+        "D": "O fluxo volumétrico total multiplica-se por cem no interior da estenose."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: se a área varia, a velocidade deve variar na proporção inversa para manter o produto A · v constante.",
+        "B": "Correta: pela conservação da massa fluida (Equação da Continuidade), a redução da área da secção transversal da luz vascular (estenose) exige a aceleração do jato sanguíneo, resultando no pico de velocidade máxima ilustrado no Efeito Bernoulli.",
+        "C": "Incorreta: o sangue não desaparece; a massa líquida é rigorosamente conservada.",
+        "D": "Incorreta: a vazão volumétrica instantânea no ponto estreito é a mesma que entra e sai daquele conduto contínuo."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "7",
+          "11"
+        ],
+        "fundamentacao": "Slides 7 e 11.",
+        "trechos_apoio": [
+          "EFEITO BERNOULLI (ESTENOSE) / PRESSÃO CRÍTICA BAIXA / ? VELOCIDADE MÁXIMA / ? PRESSÃO LATERAL MÍNIMA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q037",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 37,
+      "tema": "Biomecânica dos Vasos",
+      "subtema": "A Tensão Parietal em Capilares vs. Grandes Artérias",
+      "enunciado": "Os capilares sanguíneos possuem paredes extremamente delgadas formadas apenas por uma monocamada de células endoteliais, mas toleram pressões hidrostáticas de 25 a 30 mmHg sem se romperem. À luz da Lei de Laplace (T = P × R), qual justificativa biofísica explica essa resistência mecânica?",
+      "alternativas": {
+        "A": "O raio capilar (R) é microscópico, de modo que o produto P × R resulta em uma tensão na parede (T) extremamente baixa, dispensando camadas espessas de colágeno e músculo.",
+        "B": "Os capilares são envoltos por tecido adiposo marrom que realiza termogênese protetora contínua.",
+        "C": "A pressão interna nos capilares é sempre negativa (-94 mmHg) sob qualquer condição gravitacional.",
+        "D": "Os capilares não conduzem líquido, apenas gases rarefeitos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: pela Lei de Laplace (T = P · R), a tensão mecânica de tração sustentada pela parede é proporcional ao raio do vaso; como os capilares têm raio ínfimo (~4 a 8 μ m), a tensão parietal resultante é mínima, permitindo que uma parede ultrafina suporte a pressão intravascular sem ruptura.",
+        "B": "Incorreta: a sustentação mecânica decorre da geometria do vaso (Laplace) e não de calor metabólico do tecido adiposo marrom.",
+        "C": "Incorreta: a pressão capilar efetiva é positiva (cerca de 15 a 35 mmHg) para promover a filtração hidrostática tecidual.",
+        "D": "Incorreta: os capilares conduzem sangue total contendo plasma, eritrócitos e leucócitos em fila indiana."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "8",
+          "12"
+        ],
+        "fundamentacao": "Slides 8 e 12.",
+        "trechos_apoio": [
+          "POR QUE O ANEURISMA CRESCE? (LEI DE LAPLACE) T = P × R / Maior Raio (R) → Maior Tensão na Parede (T)\" / \"Laplace | Onde Atua: Tensão da Parede | Na Clínica: Aneurisma / Ruptura\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q038",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 38,
+      "tema": "Elasticidade Arterial",
+      "subtema": "O Papel Amortecedor das Fibras Elásticas na Raiz Aórtica",
+      "enunciado": "O Efeito Windkessel protege os órgãos terminais nobres (como o cérebro e os rins) contra picos pressóricos abruptos a cada batimento cardíaco. Se a aorta perdesse completamente sua elasticidade e se transformasse em um tubo de metal rígido, o que ocorreria com a hemodinâmica do ventrículo esquerdo e dos capilares periféricos?",
+      "alternativas": {
+        "A": "O ventrículo operaria com menor gasto de ATP e os capilares receberiam um fluxo laminar silencioso ininterrupto.",
+        "B": "O ventrículo enfrentaria uma pós-carga instantânea extrema (gerando picos pressóricos sistólicos lesivos), e o fluxo capilar periférico tornar-se-ia intermitente, parando completamente durante cada diástole.",
+        "C": "A pressão arterial sistólica cairia para 0 mmHg e a diastólica subiria para 200 mmHg.",
+        "D": "O sangue seria transformado em vapor d'água devido ao atrito cinético."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: em um sistema rígido, o trabalho cardíaco aumenta substancialmente para ejetar o volume sistólico sem amortecimento elástico.",
+        "B": "Correta: sem a câmara elástica do Windkessel, a pressão sistólica sofreria picos drásticos a cada ejeção (sobrecarga e estresse parietal), e, sem o recolhimento elástico diastólico para empurrar o sangue na diástole, o fluxo distal cessaria entre os batimentos, tornando-se pulsátil e lesivo aos capilares.",
+        "C": "Incorreta: a sístole dispararia para valores elevados e a diastólica despencaria para zero.",
+        "D": "Incorreta: as forças viscosas e de atrito na circulação produzem dissipação térmica sutil em calor corporal, sem ebulição do fluido."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "9",
+          "10",
+          "12"
+        ],
+        "fundamentacao": "Slides 9, 10 e 12.",
+        "trechos_apoio": [
+          "O EFEITO WINDKESSEL / Sístole: Aorta expande (Guarda energia) / Diástole: Aorta contrai (Mantém o fluxo)\" / \"Windkessel | Onde Atua: Elasticidade Arterial | Na Clínica: Rigidez / Pressão de Pulso\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q039",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 39,
+      "tema": "Diagnóstico Não Invasivo",
+      "subtema": "Ângulo de Insonação no Efeito Doppler Vascular",
+      "enunciado": "O desvio de frequência Doppler utilizado na ultrassonografia diagnóstica é formalmente expresso pela fórmula f_D = (2 · f₀ · V · cos(θ))/(c), onde V é a velocidade do sangue e θ é o ângulo entre o feixe ultrassônico e o fluxo sanguíneo. O que ocorre com a detecção da velocidade se o transdutor for posicionado perpendicularmente ao vaso arterial (θ = 90°)?",
+      "alternativas": {
+        "A": "A velocidade detectada atinge seu valor máximo absoluto, pois cos(90°) = 1.",
+        "B": "O desvio de frequência Doppler torna-se nulo, pois cos(90°) = 0, impossibilitando o equipamento de medir o fluxo e a velocidade do sangue.",
+        "C": "A imagem converte-se espontaneamente em um termograma infravermelho de necrose tumoral.",
+        "D": "O feixe ultrassônico causa rompimento imediato do endotélio por cavitação mecânica pura."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o cosseno de 90° é zero (e não 1); o valor máximo ocorreria com insonação paralela ao fluxo (0° ou 180°).",
+        "B": "Correta: como o desvio Doppler depende de cos(θ), o posicionamento do feixe a 90° em relação ao eixo de escoamento zera o desvio de frequência (cos 90° = 0), impedindo a leitura da velocidade no traçado espectral da artéria carótida.",
+        "C": "Incorreta: o ultrassom mede ondas mecânicas acústicas e não se converte em câmera de radiação infravermelha.",
+        "D": "Incorreta: os níveis diagnósticos de ultrassonografia vascular operam dentro das normas de biossegurança acústica, sem romper o vaso em exames rotineiros."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "VENDO A FÍSICA: O EFEITO DOPPLER / Mudança de Frequência (f_D) = Velocidade do Sangue (V) / Picos sistólicos detectados na artéria carótida\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_04_q040",
+      "slide_id": "biofisica_aula_04",
+      "slide_nome": "Aula 04 - Biofísica da Circulação Sanguínea",
+      "arquivo_origem": "Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf",
+      "numero": 40,
+      "tema": "Síntese Biofísica da Circulação",
+      "subtema": "A Interdependência das Leis Físicas no Sistema Cardiovascular",
+      "enunciado": "A tabela resumo \"O Corpo é Física Aplicada\" sintetiza as correlações entre as leis da mecânica dos fluidos e a prática médica. Assinale a alternativa que associa corretamente os quatro conceitos físicos às suas respectivas manifestações clínicas centrais:",
+      "alternativas": {
+        "A": "Hagen-Poiseuille → Isquemia / Resistência; Bernoulli → Sopros / Estenose; Laplace → Aneurisma / Ruptura; Windkessel → Rigidez / Pressão de Pulso.",
+        "B": "Hagen-Poiseuille → Ruptura aórtica; Bernoulli → Congelamento tecidual; Laplace → Efeito Doppler carotídeo; Windkessel → Queda regulada da temperatura.",
+        "C": "Hagen-Poiseuille → Aberração cromática; Bernoulli → Febre bacteriana; Laplace → Movimento browniano; Windkessel → Microgravidade espacial.",
+        "D": "Hagen-Poiseuille → Quebra de DNA por radiação; Bernoulli → Visão escotópica; Laplace → Produção de ATP; Windkessel → Células ON/OFF da retina."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: reproduz com exatidão a tabela do Slide 12: Hagen-Poiseuille atua no calibre do vaso (isquemia/resistência); Bernoulli nos estreitamentos (sopros/estenose); Laplace na tensão parietal (aneurisma/ruptura); e Windkessel na elasticidade arterial (rigidez/pressão de pulso).",
+        "B": "Incorreta: mistura crioterapia e efeito Doppler com leis biomecânicas de forma desordenada.",
+        "C": "Incorreta: insere temas de termorregulação e óptica da visão alheios à síntese hemodinâmica.",
+        "D": "Incorreta: reúne termos de radiobiologia, visão humana e metabolismo energético celular."
+      },
+      "referencia": {
+        "apostila": "Aula 04 - Biofísica da Circulação Sanguínea",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "O CORPO É FÍSICA APLICADA: Hagen-Poiseuille | Calibre do Vaso | Isquemia / Resistência // Bernoulli | Estreitamentos | Sopros / Estenose // Laplace | Tensão da Parede | Aneurisma / Ruptura // Windkessel | Elasticidade Arterial | Rigidez / Pressão de Pulso\"."
+        ]
+      }
+    }
+  ]
+}

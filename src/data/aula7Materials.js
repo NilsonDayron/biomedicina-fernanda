@@ -7,6 +7,12 @@ import rawBioquimicaGlicoliseKrebs from '../../bioquimica_120918_glicolise_e_cic
 import rawBioquimicaProteinasEnzimas from '../../bioquimica_proteinas_aminoacidos_enzimas.json' with { type: 'json' }
 import rawBioquimicaEstudoDirigidoV1 from '../../bioquimica_estudo_dirigido_v1.json' with { type: 'json' }
 import rawBioquimicaRevisaoV1 from '../../bioquimica_revisao_v1_gabarito.json' with { type: 'json' }
+import rawBiofisicaAula01 from '../../biofisica_aula_01.json' with { type: 'json' }
+import rawBiofisicaAula03 from '../../biofisica_aula_03.json' with { type: 'json' }
+import rawBiofisicaAula04 from '../../biofisica_aula_04.json' with { type: 'json' }
+import rawBiofisicaAula05 from '../../biofisica_aula_05.json' with { type: 'json' }
+import rawBiofisicaAula06 from '../../biofisica_aula_06.json' with { type: 'json' }
+import rawBiofisicaEstudoDirigido from '../../biofisica_estudo_dirigido_2026_2.json' with { type: 'json' }
 import rawBromatologiaAula02 from '../../bromatologia_aula_02.json' with { type: 'json' }
 import rawBromatologiaAula03 from '../../bromatologia_aula_03.json' with { type: 'json' }
 import rawBromatologiaAula04 from '../../bromatologia_aula_04.json' with { type: 'json' }
@@ -188,6 +194,78 @@ const JSON_MATERIAL_DEFINITIONS = [
     blurb: 'Banco completo de 60 questões comentadas da Revisão V1 de Fundamentos de Bioquímica cobrindo MEC, biomoléculas, carboidratos, digestão e absorção, insulina e glucagon, diabetes, ATP, glicólise, Ciclo de Krebs e cadeia respiratória.',
     rawData: rawBioquimicaRevisaoV1,
     esperado: 60,
+  },
+  {
+    file: 'biofisica_aula_01.json',
+    arquivoOrigem: 'Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf',
+    slide_id: 'biofisica_aula_01',
+    nome: 'Aula 01 - Introdução à Biofísica para Biomedicina',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Papel metodológico da Biofísica, matéria, massa, espaço, tempo e energia, forças de Van der Waals e eletrostáticas, 1ª e 2ª Leis da Termodinâmica, biomembranas, transporte passivo e ativo, biomecânica, sentidos, radiações e modelagem in silico.',
+    rawData: rawBiofisicaAula01,
+    esperado: 40,
+    ordem: 10,
+  },
+  {
+    file: 'biofisica_aula_03.json',
+    arquivoOrigem: 'Aula 3 Termorregulação_261005_140947.pdf',
+    slide_id: 'biofisica_aula_03',
+    nome: 'Aula 03 - Termorregulação',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Hipotálamo e set point (~37 °C), termogênese com e sem tremores (tecido adiposo marrom), perda térmica por radiação, evaporação, condução e convecção, cascata da febre (IL-1/IL-6, COX-2, PGE₂), exaustão térmica vs. insolação, crioterapia (-196 °C, BCL) e termografia.',
+    rawData: rawBiofisicaAula03,
+    esperado: 40,
+    ordem: 30,
+  },
+  {
+    file: 'biofisica_aula_04.json',
+    arquivoOrigem: 'Aula 4 - Biofísic da circulação sanguinea_261005_140926.pdf',
+    slide_id: 'biofisica_aula_04',
+    nome: 'Aula 04 - Biofísica da Circulação Sanguínea',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Pressão hidrostática gravitacional (1G vs. 0G no espaço), Lei de Hagen-Poiseuille (dependência de r⁴ e resistência vascular), fluxo laminar vs. turbulento (sopros), Efeito Bernoulli em estenoses, Lei de Laplace em aneurismas, Efeito Windkessel e Efeito Doppler.',
+    rawData: rawBiofisicaAula04,
+    esperado: 40,
+    ordem: 40,
+  },
+  {
+    file: 'biofisica_aula_05.json',
+    arquivoOrigem: 'Aula 5 - Fenomenos ondulatórios_261005_141003.pdf',
+    slide_id: 'biofisica_aula_05',
+    nome: 'Aula 05 - Fenômenos Ondulatórios',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Espectro eletromagnético e equação de Planck (E = h·f), radiações não ionizantes vs. ionizantes (efeitos determinísticos e estocásticos), física do laser (monocromático, coerente e colimado), efeitos fotoquímico, fototérmico e fotomecânico, Lei de Arndt-Schulz, bioeletricidade e ultrassom.',
+    rawData: rawBiofisicaAula05,
+    esperado: 40,
+    ordem: 50,
+  },
+  {
+    file: 'biofisica_aula_06.json',
+    arquivoOrigem: 'Aula 6 Visão_Humana_261110_094523.pdf',
+    slide_id: 'biofisica_aula_06',
+    nome: 'Aula 06 - Visão Humana',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Hardware óptico (córnea, humor aquoso, cristalino e mácula), emetropia e ametropias, bastonetes vs. cones (Young-Helmholtz), células bipolares ON/OFF, vias M, P e K, sensibilidade ao contraste, difração, aberrações cromática e monocromática, frentes de onda, Zernike e aberrometria.',
+    rawData: rawBiofisicaAula06,
+    esperado: 40,
+    ordem: 60,
+  },
+  {
+    file: 'biofisica_estudo_dirigido_2026_2.json',
+    arquivoOrigem: 'ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf',
+    slide_id: 'biofisica_estudo_dirigido_2026_2',
+    nome: 'Estudo Dirigido - Biofísica 2026.2',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Roteiro integrado de Biofísica 2026.2: fundamentos, bioenergética e leis da termodinâmica (ΔG, sistemas abertos), termorregulação, termoterapia vs. crioterapia, hemodinâmica cardiovascular, fenômenos ondulatórios, biofísica do ultrassom (efeito piezoelétrico, impedância, Doppler) e princípio ALARA.',
+    rawData: rawBiofisicaEstudoDirigido,
+    esperado: 40,
+    ordem: 90,
   },
   {
     file: 'bromatologia_aula_02.json',
@@ -443,6 +521,7 @@ function importJsonMaterial(definition) {
     blurb: definition.blurb,
     disciplineId: definition.disciplineId,
     disciplineNome: definition.disciplineNome,
+    ordem: typeof definition.ordem === 'number' ? definition.ordem : null,
     totalBruto: rawList.length,
     totalValidas: questoesValidas.length,
     esperado,
@@ -544,7 +623,11 @@ export const MATERIALS_BY_SLIDE_ID = Object.fromEntries(
 )
 
 export const DISCIPLINES = DISCIPLINE_DEFINITIONS.map((disc) => {
-  const materials = ALL_MATERIALS.filter((mat) => mat.disciplineId === disc.id)
+  const rawMaterials = ALL_MATERIALS.filter((mat) => mat.disciplineId === disc.id)
+  const materials =
+    disc.id === 'biofisica'
+      ? [...rawMaterials].sort((a, b) => (a.ordem ?? 70) - (b.ordem ?? 70))
+      : rawMaterials
   const totalQuestoes = materials.reduce((acc, mat) => acc + mat.totalValidas, 0)
   return {
     ...disc,

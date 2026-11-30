@@ -1,0 +1,1328 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_aula_06_q001",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 1,
+      "tema": "O Mapa da Visão",
+      "subtema": "O Sistema Triplo de Processamento Visual",
+      "enunciado": "A visão humana pode ser compreendida biofisicamente como um sistema funcional triplo que decodifica a luz em diferentes etapas. Assinale a alternativa que associa corretamente a divisão do sistema aos seus respectivos componentes e funções:",
+      "alternativas": {
+        "A": "O Hardware Óptico é composto pela retina e vias M/P/K, sendo responsável pela transdução de fótons.",
+        "B": "O Software Neural corresponde à córnea e ao cristalino, atuando exclusivamente na convergência geométrica da luz.",
+        "C": "O Hardware Óptico é formado pela córnea e pelo cristalino, atuando na refração geométrica e na convergência luminosa.",
+        "D": "A Percepção Consciente envolve unicamente os fotorreceptores da fóvea central, sem relação com a sensibilidade ou frentes de onda."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: atribui à retina e às vias M/P/K a classificação de Hardware Óptico, quando na verdade elas compõem o Software Neural de codificação.",
+        "B": "Incorreta: define a córnea e o cristalino como Software Neural, mas essas estruturas constituem o Hardware Óptico de captura.",
+        "C": "Correta: a córnea e o cristalino compõem o Hardware Óptico, executando a refração geométrica e a convergência da luz.",
+        "D": "Incorreta: restringe a Percepção Consciente aos fotorreceptores foveais, ignorando que ela corresponde ao nível diagnóstico que lida com sensibilidade, aberrometria e distorções de frentes de ondas."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "1",
+          "2"
+        ],
+        "fundamentacao": "Slides 1 e 2.",
+        "trechos_apoio": [
+          "O Hardware Óptico (Captura): Córnea e Cristalino / Refração geométrica e convergência luminosa."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q002",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 2,
+      "tema": "Sistema Dióptrico Humano",
+      "subtema": "Características Biofísicas da Córnea",
+      "enunciado": "A córnea atua como o primeiro elemento refrativo do olho humano. Do ponto de vista estrutural e biofísico, qual característica define adequadamente essa estrutura?",
+      "alternativas": {
+        "A": "É uma lente vascularizada de alta espessura com curvatura perfeitamente simétrica.",
+        "B": "Consiste na interface refrativa primária do olho, é desprovida de vasos sanguíneos e possui forma assimétrica que compensa aberrações.",
+        "C": "Apresenta índice de refração variável ajustado pela zônula ciliar para focar objetos próximos.",
+        "D": "Atua como receptáculo de humor aquoso, dependendo de vasos capilares internos para manter sua transparência óptica."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: afirma que a córnea é vascularizada e perfeitamente simétrica, contrariando o fato de ser avascular e apresentar formato assimétrico compensatório.",
+        "B": "Correta: a córnea é a interface primária, não possui vasos sanguíneos e sua forma assimétrica atua compensando aberrações ópticas.",
+        "C": "Incorreta: confunde as propriedades da córnea com as do cristalino, que é a lente ajustável pela Zônula de Zinn.",
+        "D": "Incorreta: afirma erroneamente a presença de capilares internos, quando a integridade óptica e a função da córnea exigem a ausência de vascularização."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "Córnea (1): Interface primária, sem vasos sanguíneos. Forma assimétrica que compensa aberrações."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q003",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 3,
+      "tema": "Sistema Dióptrico Humano",
+      "subtema": "Câmara Anterior e Humor Aquoso",
+      "enunciado": "A câmara anterior do olho contém o humor aquoso, um meio transparente com propriedades biofísicas específicas. Sobre esse compartimento, é correto afirmar que:",
+      "alternativas": {
+        "A": "Possui índice de refração de 1,420 e atua alterando sua curvatura durante a acomodação.",
+        "B": "É preenchido por um líquido viscoso acelular responsável unicamente pela visão em cores.",
+        "C": "Apresenta índice de refração de 1,336 e a manutenção de sua pressão hidrostática é determinante para a saúde do globo ocular.",
+        "D": "Seu índice refrativo é igual ao do ar (1,000), impedindo qualquer desvio dos raios luminosos antes do cristalino."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: confunde o índice de refração do humor aquoso (1,336) com a média do cristalino (1,420) e atribui a ele acomodação mecânica.",
+        "B": "Incorreta: associa o humor aquoso à visão em cores (função retiniana dos cones) e desconsidera seu papel biomecânico na pressão ocular.",
+        "C": "Correta: o índice de refração do humor aquoso é exatamente 1,336 e o controle de sua pressão é fundamental para preservar a higidez do globo ocular.",
+        "D": "Incorreta: afirma que o índice é idêntico ao do ar (1,000), desconsiderando a refração que ocorre no meio aquoso."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "2",
+          "3"
+        ],
+        "fundamentacao": "Slide 2 e 3.",
+        "trechos_apoio": [
+          "Câmara Anterior (Humor Aquoso) (2): Índice de refração 1,336. A manutenção da pressão dita a saúde do globo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q004",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 4,
+      "tema": "Sistema Dióptrico Humano",
+      "subtema": "Propriedades Ópticas do Cristalino",
+      "enunciado": "O cristalino desempenha um papel dinâmico na focalização das imagens na retina. Em relação à sua constituição biofísica e mecanismo de controle, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "É uma estrutura rígida e inelástica fixada diretamente à esclera, com índice de refração uniforme de 1,336.",
+        "B": "Trata-se de uma lente ajustável controlada pela Zônula de Zinn, que apresenta um índice de refração em gradiente com valor médio de 1,420.",
+        "C": "Consiste em uma interface líquida controlada pela mácula, cujo poder refrativo decresce para compensar a luz difusa.",
+        "D": "Funciona como uma lente convergente fixa que não sofre acomodação, dependendo dos músculos extraoculares para focar."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: descreve o cristalino como rígido e com índice de 1,336, que na realidade corresponde ao humor aquoso.",
+        "B": "Correta: o cristalino é uma lente ajustável sustentada e tensionada pela Zônula de Zinn e possui índice de refração em gradiente com média de 1,420.",
+        "C": "Incorreta: classifica o cristalino como uma interface líquida dependente da mácula, o que não condiz com sua natureza de lente celular ajustável.",
+        "D": "Incorreta: afirma que o cristalino não realiza acomodação, ignorando sua capacidade intrínseca de ajuste focal pela zônula."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Cristalino (3): Lente ajustável controlada pela Zônula de Zinn. Índice de refração gradiente (média 1,420)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q005",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 5,
+      "tema": "Sistema Dióptrico Humano",
+      "subtema": "Mácula Lútea e Resolução Espacial",
+      "enunciado": "A mácula lútea é uma região altamente especializada do fundo do olho. A sua principal característica morfofuncional é ser:",
+      "alternativas": {
+        "A": "Uma área periférica da retina desprovida de fotorreceptores, responsável pelo ponto cego.",
+        "B": "O centro da visão escotópica, contendo predomínio quase absoluto de bastonetes de alta convergência.",
+        "C": "Uma região avascularizada do cristalino que previne o espalhamento periférico de luz monocromática.",
+        "D": "O centro da visão fotópica e de máxima acuidade visual, caracterizada por ser densa em cones."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta: confunde a mácula lútea com a papila óptica (disco óptico/ponto cego).",
+        "B": "Incorreta: associa a mácula à visão escotópica e aos bastonetes, quando ela é o centro da visão fotópica e é densa em cones.",
+        "C": "Incorreta: localiza a mácula incorretamente no cristalino em vez de situá-la na retina.",
+        "D": "Correta: a mácula lútea é o centro da visão fotópica (diurna/detalhada), conferindo a máxima acuidade visual por ser densamente povoada por cones."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Mácula Lútea (4): Centro da visão fotópica e máxima acuidade, densa em cones."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q006",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 6,
+      "tema": "Fisiologia e Patologia Refrativa",
+      "subtema": "Emetropia versus Ametropias",
+      "enunciado": "O alinhamento óptico do olho humano define a nitidez da imagem projetada. Com base na definição biofísica de emetropia e ametropias apresentada no material, assinale a afirmação correta:",
+      "alternativas": {
+        "A": "Na emetropia, o foco luminoso assenta-se perfeitamente sobre a retina; já as ametropias decorrem de falhas no alinhamento axial ou de curvatura.",
+        "B": "A emetropia decorre do alongamento excessivo do eixo ocular, enquanto as ametropias mantêm o foco sempre sobre a retina.",
+        "C": "O astigmatismo é uma condição emétrope, na qual há alinhamento axial ideal sem interferência de curvatura da córnea.",
+        "D": "As ametropias são causadas exclusivamente pela degradação sináptica das células ganglionares, sem relação com a geometria das lentes oculares."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: emetropia é o estado no qual o foco se forma perfeitamente na retina, e as ametropias (como miopia, hipermetropia e astigmatismo) são falhas de alinhamento axial ou curvatura.",
+        "B": "Incorreta: inverte as definições ao associar o alongamento axial à emetropia e foco na retina às ametropias.",
+        "C": "Incorreta: define o astigmatismo como condição emétrope, quando ele é explicitamente classificado como uma ametropia.",
+        "D": "Incorreta: restringe a causa das ametropias a um problema sináptico neural, desconsiderando que são erros de alinhamento axial ou de curvatura óptica."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Emetropia: foco perfeitamente assentado na retina. Ametropias (miopia, hipermetropia, astigmatismo): falha no alinhamento axial ou de curvatura."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q007",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 7,
+      "tema": "A Fronteira Retiniana",
+      "subtema": "Fisiologia dos Bastonetes na Visão Escotópica",
+      "enunciado": "Os fotorreceptores retinianos funcionam biofisicamente como verdadeiros \"contadores de fótons\". Quais características operacionais e espaciais definem especificamente os bastonetes?",
+      "alternativas": {
+        "A": "Operam na visão fotópica diurna, localizam-se na fóvea central e possuem alta resolução de detalhes.",
+        "B": "Apresentam três pigmentos fotossensíveis e discriminam comprimentos de onda curtos, médios e longos em ambientes com alta luminosidade.",
+        "C": "Atuam na adaptação crepuscular e noturna (visão escotópica), distribuem-se na periferia da retina, têm baixa resolução e apresentam altíssima sensibilidade a fótons individuais.",
+        "D": "São insensíveis a fótons individuais, exigindo feixes intensos de luz convergente para gerar potenciais de ação na mácula."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: descreve as propriedades dos cones (visão fotópica, fóvea central e alta resolução), não dos bastonetes.",
+        "B": "Incorreta: atribui aos bastonetes os três pigmentos da visão em cores, que pertencem aos cones segundo a teoria tricromática.",
+        "C": "Correta: os bastonetes realizam a visão escotópica (noturna/crepuscular), ficam na periferia, possuem baixa resolução, altíssima sensibilidade a fótons únicos e cegueira a cores.",
+        "D": "Incorreta: alega que os bastonetes necessitam de feixes de alta intensidade, quando sua principal marca biofísica é a sensibilidade a fótons individuais em baixa luz."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "Bastonetes (Visão Escotópica) / Adaptação: Crepuscular e noturna. Localização: Periferia da retina. Acuidade: Baixa resolução. Cores e Sensibilidade: Altíssima sensibilidade a fótons individuais; cegueira para cores."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q008",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 8,
+      "tema": "A Fronteira Retiniana",
+      "subtema": "Cones e a Teoria Tricromática de Young-Helmholtz",
+      "enunciado": "A discriminação de cores no sistema visual humano apoia-se em mecanismos fotopigmentares presentes nos cones. De acordo com a Teoria de Young-Helmholtz descrita no material, essa percepção fundamenta-se em:",
+      "alternativas": {
+        "A": "Três pigmentos sensíveis às faixas espectrais do Vermelho, Verde e Azul.",
+        "B": "Um pigmento único acromático que varia a frequência de despolarização conforme a intensidade da onda.",
+        "C": "Dois pigmentos complementares restritos exclusivamente ao canal oponente amarelo-azul dos bastonetes.",
+        "D": "Quatro pigmentos específicos distribuídos ao longo de toda a periferia retiniana."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a Teoria de Young-Helmholtz postula a existência de três pigmentos nos cones: Vermelho, Verde e Azul.",
+        "B": "Incorreta: afirma a existência de um único pigmento acromático, o que descreveria uma via desprovida de discriminação espectral de cores.",
+        "C": "Incorreta: cita apenas dois pigmentos e localiza-os nos bastonetes, que são comprovadamente cegos para cores.",
+        "D": "Incorreta: afirma haver quatro pigmentos na periferia retiniana, contrariando a base tricromática (três pigmentos) concentrada na fóvea."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "Cones (Visão Fotópica) / Cores e Sensibilidade: Três pigmentos (Vermelho, Verde, Azul) – Teoria Young-Helmholtz."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q009",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 9,
+      "tema": "A Origem do Contraste",
+      "subtema": "Circuitos Bipolares Retinianos (Células ON e OFF)",
+      "enunciado": "O processamento inicial de bordas e texturas decorre da segregação do sinal visual em circuitos bipolares distintos logo na primeira sinapse retiniana. Assinale a correlação biofísica correta entre o tipo celular e seus receptores:",
+      "alternativas": {
+        "A": "As células ON despolarizam com o centro escuro e utilizam receptores ionotrópicos.",
+        "B": "As células ON respondem ao centro iluminado (com despolarização), possuem periferia inibitória e utilizam receptores metabotrópicos.",
+        "C": "As células OFF despolarizam na presença de luz central intensa mediante canais metabotrópicos ativados por voltagem.",
+        "D": "As células ON e OFF compartilham receptores ionotrópicos idênticos, diferindo apenas pelo neurotransmissor circulante no humor vítreo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte o estímulo e a sinalização; células ON despolarizam com centro iluminado e usam receptores metabotrópicos.",
+        "B": "Correta: as células ON são ativadas (despolarizam) com o centro iluminado, apresentam periferia inibitória escura e utilizam receptores metabotrópicos.",
+        "C": "Incorreta: as células OFF respondem ao centro escuro com hiperpolarização ao sinal de luz e utilizam receptores ionotrópicos.",
+        "D": "Incorreta: iguala os receptores de ambas as vias, ignorando a distinção crucial entre receptores metabotrópicos (células ON) e ionotrópicos (células OFF)."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "Células ON: Centro iluminado (despolarização), Periferia escura (inibitória). Utilizam receptores metabotrópicos. / Células OFF: Centro escuro (hiperpolarização), Periferia iluminada. Utilizam receptores ionotrópicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q010",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 10,
+      "tema": "A Origem do Contraste",
+      "subtema": "O Antagonismo Centro-Periferia",
+      "enunciado": "Em biofísica da visão, a percepção de contrastes espaciais pelo cérebro é governada pelo antagonismo centro-periferia dos campos receptivos. Esse arranjo sináptico significa que:",
+      "alternativas": {
+        "A": "O cérebro calcula prioritariamente a quantidade de luz absoluta que incide em cada ponto isolado da retina.",
+        "B": "As células retinianas são incapazes de detectar transições de iluminação, exigindo que toda a decodificação ocorra apenas no nervo óptico.",
+        "C": "O sistema visual avalia a diferença de luminância entre áreas vizinhas, tornando esse antagonismo o bloco fundamental para o processamento espacial.",
+        "D": "A periferia do campo receptivo reforça sempre o sinal do centro de forma sinérgica e excitatória em todos os tipos celulares."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: o texto destaca explicitamente que o cérebro avalia a diferença relativa entre áreas vizinhas e não a luz absoluta.",
+        "B": "Incorreta: a detecção de bordas e contraste começa logo na primeira sinapse retiniana, não sendo um fenômeno exclusivo do nervo óptico.",
+        "C": "Correta: o cérebro analisa a diferença de luz entre áreas adjacentes; o antagonismo centro-periferia é o fundamento básico de todo o processamento espacial.",
+        "D": "Incorreta: define a relação entre centro e periferia como puramente sinérgica/excitatória, desconsiderando a natureza antagônica (opositora) e inibitória desse circuito."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "O cérebro avalia a diferença de luz entre áreas vizinhas, não a luz absoluta. (...) O antagonismo centro-periferia é o bloco de construção fundamental para todo o processamento espacial."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q011",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 11,
+      "tema": "A Divisão do Sinal",
+      "subtema": "Características da Via Parvocelular (P)",
+      "enunciado": "A via Parvocelular (P) constitui a maior parte das projeções retinianas ganglionares para o cérebro. Assinale a alternativa que descreve com precisão as propriedades neurofisiológicas dessa via:",
+      "alternativas": {
+        "A": "Representa 10% das células, é especialista em movimento rápido (flicker) e possui natureza puramente acromática.",
+        "B": "É formada por células pequenas e biestratificadas com resposta exclusiva ao canal oponente azul-amarelo.",
+        "C": "Compreende 80% das células ganglionares, apresenta alta resolução espacial, detecta cor verde-vermelha e responde a contrastes baixos.",
+        "D": "É responsável pela transdução escotópica periférica, conectando-se diretamente aos bastonetes sem passar pelo tálamo."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: descreve as características da via Magnocelular (M), que compõe 10% das células e é acromática e detectora de movimento/flicker.",
+        "B": "Incorreta: refere-se às características morfofuncionais da via Koniocelular (K), que é pequena, biestratificada e ligada ao eixo azul-amarelo.",
+        "C": "Correta: a via Parvocelular abrange cerca de 80% das células ganglionares, tem alta resolução espacial, sensibilidade a contrastes baixos e realiza a detecção de cor no eixo verde-vermelho.",
+        "D": "Incorreta: afirma que a via P é escotópica e pula o tálamo, quando na verdade as vias caminham de forma segregada até o núcleo geniculado lateral talâmico."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "Via Parvocelular (P): 80% das células. Alta resolução espacial. Detecção de cor verde-vermelha. Resposta a contrastes baixos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q012",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 12,
+      "tema": "A Divisão do Sinal",
+      "subtema": "Propriedades Funcionais da Via Magnocelular (M)",
+      "enunciado": "A via Magnocelular (M) possui atributos biofísicos especializados para certas demandas do ambiente visual. Qual das alternativas define corretamente o papel dessa via?",
+      "alternativas": {
+        "A": "Corresponde a 10% das células ganglionares, é acromática, possui alto contraste espacial (branco/preto) e é especialista em detectar movimento e cintilação (flicker).",
+        "B": "É a via predominante (80% das células), especializada em acuidade estática de altíssima frequência espacial e na cor verde-vermelha.",
+        "C": "Processa exclusivamente fótons azuis através de input excitatório de cones S na fóvea central.",
+        "D": "Faz o desvio de frentes de ondas aberrantes antes da refração no cristalino."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a via Magnocelular (M) reúne 10% das células, é acromática, responde a alto contraste espacial (preto/branco) e processa primariamente movimento e cintilação (flicker).",
+        "B": "Incorreta: descreve a via Parvocelular (80% das células, verde-vermelha, detalhes estáticos).",
+        "C": "Incorreta: atribui à via M o processamento exclusivo de cones S e o eixo azul, que é atribuição da via Koniocelular.",
+        "D": "Incorreta: confunde um processamento neural com um fenômeno óptico refrativo do dioptro ocular."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "Via Magnocelular (M): 10% das células. Especialistas em movimento e flicker. Alto contraste espacial (branco/preto). Acromática."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q013",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 13,
+      "tema": "A Divisão do Sinal",
+      "subtema": "A Via Koniocelular (K) e o Eixo de Oponência Cromática",
+      "enunciado": "A via Koniocelular (K) representa uma subdivisão funcional distinta na transmissão retinotectal/talâmica. Em relação às suas propriedades celulares e aos circuitos de cores, é correto afirmar que:",
+      "alternativas": {
+        "A": "Possui campos receptivos gigantescos e acromáticos que medem a aceleração angular de objetos em alta velocidade.",
+        "B": "É formada por células pequenas e biestratificadas, recebe input inibitório L/M e excitatório S, atuando no canal oponente azul-amarelo.",
+        "C": "Responde apenas a comprimentos de onda vermelhos puros e conecta-se exclusivamente ao humor aquoso.",
+        "D": "Representa a via motora responsável por contrair a musculatura da íris durante o reflexo fotomotor."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: descreve propriedades típicas de detecção rápida de movimento (via M) e adiciona funções vestibulares inexistentes no canal K.",
+        "B": "Correta: a via Koniocelular é composta por células pequenas e biestratificadas, integrando entrada inibitória L/M e excitatória S para formar o canal oponente azul-amarelo.",
+        "C": "Incorreta: restringe a via à cor vermelha pura e menciona uma conexão anatômica inexistente com o humor aquoso.",
+        "D": "Incorreta: confunde a via sensorial Koniocelular com a alça eferente do reflexo pupilar."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "Via Koniocelular (K): Pequenas e biestratificadas. Input inibitório L/M e excitatório S. Canal oponente azul-amarelo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q014",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 14,
+      "tema": "Integração Central das Vias Ganglionares",
+      "subtema": "Segregação e Combinação Cortical",
+      "enunciado": "As vias M, P e K conduzem os impulsos da retina em direção aos centros superiores de processamento visual. Onde ocorre a primeira combinação dos sinais dessas vias paralelas?",
+      "alternativas": {
+        "A": "Na própria camada de fotorreceptores da mácula lútea.",
+        "B": "No núcleo geniculado lateral do tálamo, onde os sinais se fundem completamente antes de seguirem ao cérebro.",
+        "C": "No córtex visual primário, após caminharem de forma paralela e segregada até o núcleo geniculado lateral do tálamo.",
+        "D": "No cristalino, durante o processo dinâmico de acomodação refrativa."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: na retina os sinais são segregados na primeira sinapse e nas células ganglionares, não havendo unificação nesta etapa.",
+        "B": "Incorreta: no núcleo geniculado lateral (tálamo) as vias ainda permanecem estritamente paralelas e segregadas em camadas distintas.",
+        "C": "Correta: as informações caminham segregadas e paralelas até o tálamo e combinam-se apenas ao alcançar o córtex visual primário.",
+        "D": "Incorreta: o cristalino é uma estrutura do hardware óptico de refração e não participa da integração de potenciais de ação neuronais."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "As informações caminham de forma paralela e segregada até o núcleo geniculado lateral do tálamo, combinando-se apenas no córtex visual primário."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q015",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 15,
+      "tema": "O Limiar da Realidade",
+      "subtema": "Curva de Sensibilidade ao Contraste em Baixas Frequências",
+      "enunciado": "A curva de sensibilidade ao contraste exibe uma atenuação (queda de sensibilidade) na região das baixas frequências espaciais (à esquerda da curva). Esse fenômeno biofísico é limitado por:",
+      "alternativas": {
+        "A": "Fatores puramente ópticos de refração do humor vítreo.",
+        "B": "Fatores neurais decorrentes da organização antagonista dos campos receptivos, sendo um domínio da via Magnocelular (M).",
+        "C": "Difração pupilar extrema em diâmetros maiores que 5 mm.",
+        "D": "Incompatibilidade entre os comprimentos de onda das cores verde e vermelha."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a limitação óptica afeta as altas frequências espaciais (à direita do gráfico) e não as baixas frequências.",
+        "B": "Correta: a queda à esquerda (baixas frequências) decorre de fatores neurais, especificamente a organização centro-periferia dos campos receptivos, sob domínio da via M.",
+        "C": "Incorreta: a difração torna-se biologicamente relevante com pupilas muito pequenas (< 1 mm), e não em pupilas grandes.",
+        "D": "Incorreta: a atenuação em baixas frequências espaciais não é provocada por incompatibilidade cromática, mas pela inibição lateral do circuito neural."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Queda à Esquerda (Baixas Frequências): Limitada por fatores neurais (organização antagonista dos campos receptivos). Domínio da via Magnocelular (M)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q016",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 16,
+      "tema": "O Limiar da Realidade",
+      "subtema": "Curva de Sensibilidade ao Contraste em Altas Frequências",
+      "enunciado": "No gráfico de Sensibilidade ao Contraste versus Frequência Espacial, observa-se uma acentuada queda à direita, na faixa das altas frequências espaciais. A causa primária desse limite é:",
+      "alternativas": {
+        "A": "Fatores ópticos, associados à degradação da imagem ao passar pelas lentes oculares (córnea e cristalino).",
+        "B": "A incapacidade metabólica dos cones de despolarizarem na presença de luz solar.",
+        "C": "O bloqueio de frequências exercido exclusivamente pelo canal Koniocelular.",
+        "D": "A inibição mútua total entre os bastonetes periféricos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a queda à direita (altas frequências espaciais) é limitada por fatores ópticos, provocada pelas imperfeições e degradação da imagem ao atravessar as lentes oculares.",
+        "B": "Incorreta: os cones operam normalmente na luz; ademais, a queda nas altas frequências é explicada por limites de transmissão do dioptro óptico.",
+        "C": "Incorreta: o canal Koniocelular media o canal azul-amarelo e não atua bloqueando altas frequências espaciais.",
+        "D": "Incorreta: os bastonetes realizam a visão escotópica de baixa resolução periférica, não sendo os determinantes da atenuação óptica de altas frequências na fóvea."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Queda à Direita (Altas Frequências): Limitada por fatores ópticos (degradação da imagem ao passar pelas lentes). Dominada por vias combinadas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q017",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 17,
+      "tema": "Psicofísica Visual",
+      "subtema": "Frequências Espaciais e Grades Senoidais",
+      "enunciado": "Em biofísica da visão e na psicofísica clínica, como o sistema visual identifica objetos e como essa resposta é quantificada nos testes diagnósticos?",
+      "alternativas": {
+        "A": "Mede a densidade do humor aquoso e converte-a diretamente em calor infravermelho.",
+        "B": "Identifica objetos comparando o contraste espacial de luminância; na clínica, estímulos de diferentes tamanhos são convertidos em frequências espaciais (grades senoidais).",
+        "C": "Opera por contagem simples de elétrons livres emitidos pela córnea em resposta à pressão hidrostática.",
+        "D": "Baseia-se unicamente no reconhecimento de cores puras, ignorando variações espaciais de luz e sombra."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: mistura conceitos de termorregulação com a biofísica da visão; a detecção de contraste visual não depende de calor infravermelho do humor aquoso.",
+        "B": "Correta: a visão detecta objetos avaliando o contraste espacial de luminância, e os testes clínicos adaptam estímulos em grades senoidais para determinar o contraste limiar em frequências espaciais.",
+        "C": "Incorreta: a córnea refrata a luz geometricamente; não há contagem de elétrons livres corneanos na transdução de imagens.",
+        "D": "Incorreta: ignora que a luminosidade relativa e a percepção de contrastes espaciais são a base primária do reconhecimento de formas pelo sistema visual."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "A visão identifica objetos comparando o contraste espacial de luminância. Na psicofísica clínica, quadrados de tamanhos específicos são convertidos em frequências espaciais. A ciência busca o contraste limiar adaptando testes com estímulos em forma de grades."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q018",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 18,
+      "tema": "O Paradoxo Óptico: Filtros de Degradação",
+      "subtema": "O Fenômeno da Difração Pupilar",
+      "enunciado": "A difração da luz impõe um limite físico fundamental à resolução do olho humano. De acordo com os parâmetros biofísicos apresentados, sob qual condição a difração torna-se clinicamente relevante?",
+      "alternativas": {
+        "A": "Apenas quando a pupila atinge diâmetros muito dilatados, superiores a 8 mm.",
+        "B": "Em qualquer abertura pupilar, desde que a pessoa esteja em ambiente de iluminação estritamente fotópica.",
+        "C": "Relevante apenas se o diâmetro da pupila for menor que 1 mm (< 1 mm).",
+        "D": "Somente na ausência completa de pigmentos fotossensíveis nos cones da fóvea."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: pupilas dilatadas (> 5 mm) acentuam as aberrações de alta ordem (como coma e aberração esférica), e não a difração.",
+        "B": "Incorreta: a difração depende do tamanho da abertura (pupila) e do comprimento de onda, tornando-se uma limitação dominante em aberturas muito reduzidas.",
+        "C": "Correta: a difração depende do diâmetro pupilar e torna-se relevante biofisicamente quando a pupila apresenta diâmetro menor que 1 mm.",
+        "D": "Incorreta: a difração é uma restrição de propagação ondulatória do dioptro óptico físico, independente da integridade bioquímica dos fotorreceptores."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "9"
+        ],
+        "fundamentacao": "Slide 9.",
+        "trechos_apoio": [
+          "1. Difração: Depende do diâmetro da pupila. Relevante apenas se a pupila for < 1mm."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q019",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 19,
+      "tema": "O Paradoxo Óptico: Filtros de Degradação",
+      "subtema": "Mecanismo da Aberração Cromática",
+      "enunciado": "A aberração cromática decorre da dispersão óptica das diferentes cores ao refratarem no dioptro ocular. Assinale a alternativa que explica a física dessa aberração e uma estratégia para atenuá-la:",
+      "alternativas": {
+        "A": "A luz vermelha viaja mais devagar e foca antes da retina; óculos azuis corrigem o problema desviando o feixe.",
+        "B": "As cores viajam em velocidades diferentes nos meios oculares: a luz azul tem foco mais anterior e a vermelha tem foco mais posterior; o uso de lentes ou óculos amarelos bloqueia o azul, aproximando os focos e aumentando o contraste.",
+        "C": "Todas as cores refratam exatamente no mesmo plano, mas o cérebro atrasa o processamento dos cones L.",
+        "D": "A luz verde apresenta índice de refração nulo, extinguindo a aberração cromática em ambientes fechados."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte a posição focal das cores; a luz azul tem foco mais anterior e a vermelha tem foco mais posterior.",
+        "B": "Correta: a dispersão faz com que as cores viajem com velocidades distintas: a luz azul refrata mais fortemente (foco mais anterior) e a vermelha (foco mais posterior); filtros/óculos amarelos filtram o azul, equalizando os planos de foco e elevando o contraste.",
+        "C": "Incorreta: afirma que as cores focam no mesmo plano, o que negaria a própria existência física da aberração cromática.",
+        "D": "Incorreta: nenhuma faixa de luz visível possui índice de refração nulo nos tecidos transparentes do olho."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "9"
+        ],
+        "fundamentacao": "Slide 9.",
+        "trechos_apoio": [
+          "2. Aberração Cromática: Cores viajam em velocidades diferentes. A luz azul tem foco mais anterior; a vermelha, mais posterior. Óculos amarelos bloqueiam o azul, aproximando focos e aumentando contraste."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q020",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 20,
+      "tema": "O Paradoxo Óptico: Filtros de Degradação",
+      "subtema": "Aberrações Monocromáticas em Lentes Reais",
+      "enunciado": "Em sistemas ópticos reais, como o olho humano, manifestam-se as chamadas aberrações monocromáticas. A causa fundamental dessas distorções ópticas reside no fato de que:",
+      "alternativas": {
+        "A": "As lentes reais falham em concentrar os raios luminosos periféricos no mesmo ponto focal em que convergem os raios paracentrais.",
+        "B": "A luz branca se divide necessariamente em ondas mecânicas sonoras ao passar pela córnea.",
+        "C": "Os bastonetes periféricos absorvem a luz antes que ela passe pelo cristalino.",
+        "D": "A câmara anterior evapora parte do feixe de fótons devido à pressão intraocular."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: as lentes reais (não teóricas ideais) apresentam aberrações monocromáticas porque os raios luminosos periféricos sofrem desvios diferentes dos raios paracentrais, convergindo em pontos focais distintos.",
+        "B": "Incorreta: a luz é uma onda eletromagnética e jamais se converte em ondas mecânicas sonoras durante a refração ocular.",
+        "C": "Incorreta: os bastonetes situam-se na retina, na porção posterior do olho; a luz atinge os fotorreceptores após ter atravessado o cristalino.",
+        "D": "Incorreta: o humor aquoso não evapora a luz; trata-se de um meio líquido refrativo que conduz o feixe sem destruição térmica dos fótons."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "9"
+        ],
+        "fundamentacao": "Slide 9.",
+        "trechos_apoio": [
+          "3. Aberração Monocromática: Lentes reais (não teóricas) falham em concentrar raios periféricos no mesmo ponto que raios paracentrais."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q021",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 21,
+      "tema": "Frentes de Ondas: O Paradoxo Tridimensional",
+      "subtema": "Conceito Biofísico de Frente de Onda",
+      "enunciado": "O avanço da análise óptica permitiu transpor a óptica geométrica clássica para o estudo das frentes de onda (Wavefront). Do ponto de vista biofísico, como se define uma frente de onda e qual a relevância de seu mapeamento?",
+      "alternativas": {
+        "A": "É a linha reta que liga a pupila ao nervo óptico, cuja medição serve para calcular a pressão hidrostática ocular.",
+        "B": "É a superfície esférica formada por pontos de luz que se encontram na mesma fase; mapear suas falhas possibilita diagnosticar com precisão todas as deficiências ópticas do globo.",
+        "C": "Trata-se de um feixe de elétrons emitido pelos bastonetes, utilizado clinicamente para quantificar a perda de cones na fóvea.",
+        "D": "Corresponde à dispersão cromática dos raios de luz ao passarem pelo humor aquoso em ambientes escotópicos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: reduz a frente de onda a uma linha geométrica reta associada à pressão intraocular, ignorando sua natureza ondulatória de fase.",
+        "B": "Correta: define adequadamente a frente de onda como a superfície formada por pontos de luz que compartilham a mesma fase, cujo mapeamento diagnostica minuciosamente as deficiências ópticas do olho.",
+        "C": "Incorreta: classifica a frente de onda incorretamente como emissão de elétrons por fotorreceptores, confundindo física ondulatória luminosa com fisiologia neural.",
+        "D": "Incorreta: confunde a frente de onda com o fenômeno de dispersão cromática."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Frente de onda é a superfície esférica formada por pontos de luz na mesma fase. Mapear suas falhas é diagnosticar com precisão todas as deficiências ópticas do globo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q022",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 22,
+      "tema": "Frentes de Ondas: O Paradoxo Tridimensional",
+      "subtema": "Cenário Ideal versus Cenário Real do Olho Humano",
+      "enunciado": "Ao comparar um sistema óptico teórico perfeito com o olho humano real, observam-se comportamentos distintos na propagação e refração da luz. Assinale a alternativa que descreve com precisão essa diferença:",
+      "alternativas": {
+        "A": "No cenário ideal, os feixes paralelos geram frentes de onda planas que se convertem em esferas concêntricas perfeitas convergindo a um foco único; no olho real, as lentes refratam de modo desigual, resultando em uma superfície tridimensional deformada (\"amassada\").",
+        "B": "O olho humano real atua como uma lente perfeita sem qualquer aberração de fase, enquanto os sistemas teóricos geram distorções tridimensionais severas.",
+        "C": "No cenário ideal, a luz é totalmente absorvida pela córnea; no olho real, ela atinge a retina sem sofrer desvios refrativos.",
+        "D": "A refração ocular humana é perfeitamente esférica em todas as condições, sofrendo deformação apenas na presença de catarata congênita."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na lente teórica ideal, as ondas planas refratam em esferas concêntricas perfeitas rumo a um foco único pontual; já as imperfeições naturais dos meios oculares reais geram uma membrana de frente de onda tridimensional irregular e amassada.",
+        "B": "Incorreta: inverte a realidade ao dizer que o olho humano é perfeito e os modelos teóricos são deformados.",
+        "C": "Incorreta: a córnea é transparente e deve refratar a luz (não absorvê-la por completo); a luz precisa sofrer refração para convergir à retina.",
+        "D": "Incorreta: afirma que o olho sadio é perfeitamente esférico, contrariando o fato biofísico de que todo olho humano real possui assimetrias e aberrações naturais."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Cenário Ideal (A Lente Perfeita): Feixes paralelos geram uma frente de onda plana que refrata em esferas concêntricas perfeitas rumo a um foco único. / Cenário Real (O Olho Humano): A lente imperfeita refrata de forma desigual. A superfície emergente torna-se uma membrana tridimensional amassada."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q023",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 23,
+      "tema": "Polinômios de Zernike",
+      "subtema": "O Princípio de Decomposição Geométrica",
+      "enunciado": "Os Polinômios de Zernike são amplamente empregados na biofísica da visão para quantificar distorções ópticas. Qual é o princípio fundamental dessa abordagem matemática?",
+      "alternativas": {
+        "A": "Converter comprimentos de onda de fótons visíveis em raios X de alta energia diagnóstica.",
+        "B": "Calcular a perda percentual de glicose nas células ganglionares do tipo M e P.",
+        "C": "Decompor a aberração visual complexa em superfícies geométricas básicas e independentes, de modo análogo a como ondas harmônicas formam o timbre de um instrumento musical.",
+        "D": "Agrupar todos os erros ópticos em uma única equação escalar sem distinção entre curvatura e desfoque."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: os Polinômios de Zernike analisam frentes de onda ópticas e não convertem fótons visíveis em radiação ionizante.",
+        "B": "Incorreta: confunde a decomposição matemática de frentes de onda com o metabolismo bioquímico das células ganglionares.",
+        "C": "Correta: os Polinômios de Zernike decompõem a aberração óptica em superfícies geométricas fundamentais organizadas por ordens, funcionando como os harmônicos que compõem o timbre sonoro.",
+        "D": "Incorreta: os polinômios são ortogonais e separam especificamente cada tipo de distorção (desfoco, astigmatismo, coma, aberração esférica) em vez de agrupá-los em um valor indiferenciado."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "Assim como a combinação de ondas harmônicas cria o timbre de um instrumento, os Polinômios de Zernike decompõem a aberração visual em superfícies geométricas básicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q024",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 24,
+      "tema": "Polinômios de Zernike",
+      "subtema": "Aberrações de Baixa Ordem",
+      "enunciado": "Na classificação matemática de Zernike, as aberrações de baixa ordem englobam termos de 1ª e 2ª ordem. Quais são essas aberrações, qual sua prevalência e como são tratadas tradicionalmente?",
+      "alternativas": {
+        "A": "São representadas por coma e trefoil, perfazem 20% das aberrações e exigem cirurgia vitreorretiniana de emergência.",
+        "B": "Correspondem a desvios puramente cromáticos que afetam 10% dos olhos humanos e não possuem correção óptica conhecida.",
+        "C": "Compreendem a aberração esférica exclusiva de pupilas dilatadas acima de 7 mm, corrigidas apenas por fotocoagulação a laser.",
+        "D": "Englobam o desfoco (esfera) e o astigmatismo (cilindro), representam cerca de 80% dos erros refrativos e são corrigíveis com óculos tradicionais."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta: coma e trefoil pertencem às aberrações de alta ordem (3ª ordem) e não constituem os erros corrigíveis por óculos convencionais.",
+        "B": "Incorreta: as aberrações de Zernike aqui tratadas são monocromáticas; desfoco e astigmatismo representam a vasta maioria (80%) dos erros e são plenamente corrigíveis.",
+        "C": "Incorreta: a aberração esférica é uma aberração de 4ª ordem (alta ordem) e não se enquadra na 1ª ou 2ª ordem.",
+        "D": "Correta: as aberrações de baixa ordem (1ª e 2ª ordem) são o desfoco (componente esférico) e o astigmatismo (componente cilíndrico), responsáveis por cerca de 80% das falhas refrativas e tratadas por lentes oftálmicas comuns."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "Baixa Ordem (1ª e 2ª Ordem): Desfoco (esfera) e Astigmatismo (cilindro). Representam 80% dos erros refrativos, corrigíveis com óculos tradicionais."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q025",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 25,
+      "tema": "Polinômios de Zernike",
+      "subtema": "Aberrações de Alta Ordem",
+      "enunciado": "As aberrações de alta ordem correspondem aos termos de 3ª e 4ª ordem na pirâmide de Zernike. Quais alterações compõem essa categoria e qual a sua relevância biofísica?",
+      "alternativas": {
+        "A": "São o desvio de prisma vertical e o astigmatismo oblíquo, que totalizam 99% das queixas visuais normais.",
+        "B": "Consistem no Coma (3ª ordem) e na Aberração Esférica (4ª ordem), representando até 20% das aberrações totais do sistema visual.",
+        "C": "São causadas exclusivamente por lesões mecânicas no humor vítreo que bloqueiam os feixes centrais de luz.",
+        "D": "Referem-se à incapacidade congênita de regenerar a rodopsina nos bastonetes periféricos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o prisma é termo de 1ª ordem e o astigmatismo é de 2ª ordem; juntos não formam as aberrações de 3ª e 4ª ordens.",
+        "B": "Correta: as aberrações de alta ordem citadas na apostila são o Coma (3ª ordem) e a Aberração Esférica (4ª ordem), correspondendo a até 20% das imperfeições ópticas oculares.",
+        "C": "Incorreta: essas aberrações decorrem da geometria refrativa imperfeita das superfícies ópticas (principalmente córnea e cristalino), não de lesões mecânicas no vítreo.",
+        "D": "Incorreta: confunde aberrações ópticas de alta ordem com uma deficiência bioquímica dos fotorreceptores."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "Alta Ordem (3ª e 4ª Ordem): Coma e Aberração Esférica. Influenciados por pupilas grandes (>5mm), representam até 20% das aberrações."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q026",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 26,
+      "tema": "Polinômios de Zernike",
+      "subtema": "Fatores de Exacerbação das Aberrações de Alta Ordem",
+      "enunciado": "O impacto visual das aberrações de alta ordem (como coma e aberração esférica) varia criticamente conforme determinadas condições fisiológicas ou procedimentos prévios. De acordo com o material, essas aberrações:",
+      "alternativas": {
+        "A": "São eliminadas completamente quando a pupila se dilata acima de 7 mm.",
+        "B": "São significativamente influenciadas por pupilas grandes (> 5 mm) e ocorrem frequentemente após cirurgias refrativas clássicas.",
+        "C": "Manifestam-se apenas em pacientes idosos com rigidez da aorta decorrente do envelhecimento vascular.",
+        "D": "Só ocorrem quando o indivíduo utiliza óculos amarelos para filtrar comprimentos de onda azuis."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: pupilas dilatadas (> 5 mm) expõem as zonas periféricas das lentes oculares, aumentando (e não eliminando) as aberrações de alta ordem.",
+        "B": "Correta: as aberrações de alta ordem ganham expressividade com pupilas dilatadas (> 5 mm) e são queixas comuns induzidas pelas técnicas clássicas de cirurgia refrativa.",
+        "C": "Incorreta: associa aberrações oculares de alta ordem à rigidez aórtica (efeito Windkessel vascular), misturando temas distintos.",
+        "D": "Incorreta: o uso de filtros amarelos visa atenuar a aberração cromática, não tendo o papel de causar aberrações monocromáticas de alta ordem."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "Influenciados por pupilas grandes (>5mm), representam até 20% das aberrações. Frequentes após cirurgias refrativas clássicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q027",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 27,
+      "tema": "Medindo o Invisível: Aberrometria",
+      "subtema": "O Princípio Double-pass",
+      "enunciado": "A aberrometria clínica moderna apoia-se em sistemas que utilizam a tecnologia Double-pass para quantificar distorções do globo ocular. Qual é o mecanismo operacional dessa tecnologia?",
+      "alternativas": {
+        "A": "Um feixe de ultrassom é emitido para medir a elasticidade da esclera em duas direções opostas.",
+        "B": "A luz vai à retina e é refletida de volta; o cálculo avalia a discrepância entre o ponto detectado no retorno e o ideal teórico.",
+        "C": "Dois flashes luminosos de cores opostas são disparados simultaneamente para queimar fotorreceptores defeituosos na mácula.",
+        "D": "A pressão do humor aquoso é medida na ida e na volta de um jato de ar calibrado contra a córnea."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a aberrometria utiliza luz óptica (feixe de laser), não ultrassom acústico.",
+        "B": "Correta: o sistema Double-pass projeta a luz através dos meios oculares até a retina e capta a luz refletida em seu retorno; o algoritmo computa a discrepância entre a frente de onda real detectada e o modelo ideal.",
+        "C": "Incorreta: confunde um método diagnóstico não invasivo de mapeamento com ablação térmica/fotocoagulação destrutiva da retina.",
+        "D": "Incorreta: descreve o princípio da tonometria de sopro (aferição de pressão intraocular) e não da aberrometria."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Tecnologia Double-pass: a luz vai à retina e volta. O cálculo avalia a discrepância entre o ponto detectado e o ideal teórico."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q028",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 28,
+      "tema": "Medindo o Invisível: Aberrometria",
+      "subtema": "O Sensor Hartmann-Shack",
+      "enunciado": "O sensor Hartmann-Shack é um dos dispositivos mais consagrados para a aberrometria clínica. Como esse sensor opera fisicamente para detectar as deformações ópticas?",
+      "alternativas": {
+        "A": "Projeta um feixe único central; a luz refletida pela retina passa por uma grade externa de microlentes, revelando como o feixe se dividiu em múltiplos pontos focais deslocados.",
+        "B": "Utiliza uma máscara de perfurações mecânicas opacas para barrar todo o reflexo retiniano periférico.",
+        "C": "Insere um microeletrodo na câmara anterior para registrar a condução de íons no humor aquoso.",
+        "D": "Emite fótons gama para traçar o mapa metabólico da glicose nos cones foveais."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o sensor Hartmann-Shack emite um feixe único central e, na saída, a luz refletida atravessa uma matriz de microlentes que focaliza os feixes em um sensor; o desvio de cada ponto focal indica a inclinação local da frente de onda.",
+        "B": "Incorreta: a máscara perfurada por onde passa um feixe largo é a característica do princípio de Tscherning, não do Hartmann-Shack.",
+        "C": "Incorreta: a aberrometria com Hartmann-Shack é inteiramente óptica e não invasiva, sem introdução de eletrodos intraoculares.",
+        "D": "Incorreta: o sensor utiliza radiação luminosa não ionizante de baixa intensidade e não fótons gama ou marcadores radioativos."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Sensor Hartmann-Shack: Projeta um feixe único central. A luz refletida passa por uma grade externa de microlentes, revelando como o feixe se dividiu em múltiplos pontos focais deslocados."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q029",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 29,
+      "tema": "Medindo o Invisível: Aberrometria",
+      "subtema": "O Princípio de Tscherning",
+      "enunciado": "O princípio de Tscherning fundamenta outro método objetivo para aferição das aberrações oculares. De acordo com o material, qual arranjo experimental caracteriza esse princípio?",
+      "alternativas": {
+        "A": "Uma grade de microlentes externas capta a refração de um feixe único após atravessar a íris.",
+        "B": "A dispersão da luz azul é comparada diretamente com a pressão arterial carotídea do paciente.",
+        "C": "Projeta um feixe de laser largo através de uma máscara perfurada, criando múltiplos raios finos, e uma câmera captura a grade distorcida refletida na mácula.",
+        "D": "Realiza a raspagem epitelial da córnea anterior para avaliar a difração mecânica da luz incidente."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: a grade externa de microlentes com feixe único central é a descrição do sensor Hartmann-Shack.",
+        "B": "Incorreta: mistura dispersão óptica com parâmetros vasculares hemodinâmicos sistêmicos.",
+        "C": "Correta: o método de Tscherning projeta um feixe largo que atravessa uma máscara pontilhada/perfurada, gerando vários raios finos na retina; a câmera captura a imagem da grade pontual formada e avalia suas distorções.",
+        "D": "Incorreta: trata-se de um teste diagnóstico óptico não cirúrgico e indolor, sem remoção ou raspagem epitelial da córnea."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Princípio de Tscherning: Projeta feixe de laser largo por uma máscara perfurada, criando múltiplos raios finos. Uma câmera captura a grade distorcida refletida na mácula."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q030",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 30,
+      "tema": "Profundidade de Análise Diagnóstica",
+      "subtema": "Topografia Computadorizada versus Aberrometria Wavefront",
+      "enunciado": "Na propedêutica biomédica e oftalmológica, a topografia computadorizada e a aberrometria Wavefront fornecem informações complementares, porém com profundidades distintas. Assinale a correlação correta entre essas técnicas e seus alcances:",
+      "alternativas": {
+        "A": "A topografia computadorizada realiza uma análise penetrante de todos os meios oculares internos, enquanto a aberrometria Wavefront restringe-se ao endotélio corneano.",
+        "B": "A topografia computadorizada é uma análise superficial que mapeia estritamente a superfície anterior da córnea (\"A Janela\"), ao passo que o Wavefront é uma análise penetrante que captura o desempenho cumulativo de todos os meios: córnea, câmara anterior, cristalino e humor vítreo (\"A Casa Inteira\").",
+        "C": "O Wavefront analisa apenas a densidade pigmentar da mácula lútea, enquanto a topografia mapeia o fluxo sanguíneo da artéria central da retina.",
+        "D": "Ambas as tecnologias executam a mesma medição bidimensional da lágrima, sem qualquer diferença clínica ou óptica entre elas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte completamente o escopo das duas abordagens diagnósticas.",
+        "B": "Correta: a topografia avalia apenas a curvatura da face anterior da córnea (\"a janela\"), enquanto a aberrometria Wavefront integra os erros cumulativos de todo o trajeto óptico (\"a casa inteira\": córnea, câmara anterior, cristalino e humor vítreo).",
+        "C": "Incorreta: atribui ao Wavefront e à topografia funções de avaliação vascular e pigmentar, desviando de seus objetivos biofísicos de aberrometria refrativa e mapeamento de superfície.",
+        "D": "Incorreta: as técnicas são metodologicamente e estruturalmente distintas, possuindo indicações clínicas bem delineadas."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "13"
+        ],
+        "fundamentacao": "Slide 13.",
+        "trechos_apoio": [
+          "Análise Superficial: Topografia Computadorizada / Mapeia estritamente as irregularidades da superfície anterior da córnea (A Janela). / Análise Penetrante: Aberrometria Wavefront / Captura o desempenho cumulativo de todos os meios: Córnea + Câmara Anterior + Cristalino + Humor Vítreo (A Casa Inteira)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q031",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 31,
+      "tema": "Aplicações Clínicas e Terapêuticas",
+      "subtema": "Sensibilidade ao Contraste em Doenças Degenerativas",
+      "enunciado": "O teste da sensibilidade ao contraste é uma ferramenta psicofísica sensível para identificar alterações visuais antes que a acuidade visual padrão seja comprometida. De acordo com o material, o declínio dessa sensibilidade indica perdas funcionais precoces em quais doenças degenerativas?",
+      "alternativas": {
+        "A": "Apenas em miopias axiais congênitas de crianças em idade pré-escolar.",
+        "B": "No Glaucoma, na Catarata e na Esclerose Múltipla.",
+        "C": "Exclusivamente no astigmatismo de curvatura corrigível por lentes de contato gelatinosas.",
+        "D": "Em episódios agudos de exaustão térmica com temperatura corporal abaixo de 40 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o declínio da sensibilidade ao contraste não é restrito à miopia congênita, sendo um marcador de patologias neurodegenerativas e estruturais graves.",
+        "B": "Correta: conforme indicado no material, o declínio da sensibilidade ao contraste aponta perdas visuais precoces no Glaucoma, na Catarata e na Esclerose Múltipla.",
+        "C": "Incorreta: o astigmatismo de curvatura é uma ametropia de baixa ordem tratável com correção cilíndrica e não uma doença degenerativa.",
+        "D": "Incorreta: confunde um teste de psicofísica visual com quadros sistêmicos de termorregulação (exaustão térmica)."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "14"
+        ],
+        "fundamentacao": "Slide 14.",
+        "trechos_apoio": [
+          "Doenças Degenerativas: O declínio da Sensibilidade ao Contraste indica perdas visuais precoces no Glaucoma, Catarata e Esclerose Múltipla."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q032",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 32,
+      "tema": "Aplicações Clínicas e Terapêuticas",
+      "subtema": "Monitoramento Visual de Condições Sistêmicas",
+      "enunciado": "Além das doenças primariamente oculares, testes de avaliação de contraste desempenham papel relevante na medicina preventiva e diagnóstica. Quais condições sistêmicas são citadas na apostila como passíveis de monitoramento por testes contrastivos?",
+      "alternativas": {
+        "A": "Diabetes, Hanseníase, Tuberculose e Desnutrição.",
+        "B": "Aneurisma aórtico roto e estenose carotídea grave.",
+        "C": "Febre tifoide e hipertermia maligna induzida por esforço físico.",
+        "D": "Fraturas ósseas por sobrecarga mecânica e osteoartrite desportiva."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a apostila cita textualmente que os testes contrastivos auxiliam no monitoramento do Diabetes, Hanseníase, Tuberculose e Desnutrição.",
+        "B": "Incorreta: cita condições hemodinâmicas vasculares (que envolvem a Lei de Laplace e o Efeito Bernoulli), não monitoradas por contraste visual.",
+        "C": "Incorreta: envolve distúrbios da termorregulação e do set point hipotalâmico, sem relação com os testes visuais citados.",
+        "D": "Incorreta: trata de afecções ortopédicas diagnosticáveis por biomecânica ou termografia, não por psicofísica visual."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "14"
+        ],
+        "fundamentacao": "Slide 14.",
+        "trechos_apoio": [
+          "Condições Sistêmicas: Testes contrastivos auxiliam no monitoramento do Diabetes, Hanseníase, Tuberculose e Desnutrição."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q033",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 33,
+      "tema": "Aplicações Clínicas e Terapêuticas",
+      "subtema": "Neurointoxicação e Trauma do Sistema Visual",
+      "enunciado": "O sistema visual pode sofrer injúrias decorrentes de acidentes vasculares encefálicos ou da ação de substâncias tóxicas. Segundo o conteúdo apresentado, a análise biofísica do sistema visual avalia comprometimentos neurais advindos de AVC e da exposição crônica a quais toxinas?",
+      "alternativas": {
+        "A": "Monóxido de carbono e ozônio gasoso em ambientes hipobáricos.",
+        "B": "Solventes, mercúrio e álcool.",
+        "C": "Excesso de nitrogênio líquido aplicado topicamente na pele.",
+        "D": "Poeiras minerais de sílica em vias aéreas superiores."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a apostila não menciona monóxido de carbono ou ozônio como exemplos de neurointoxicação visual crônica.",
+        "B": "Correta: o texto enfatiza a avaliação de danos neurais causados por AVC e exposição crônica a toxinas como solventes, mercúrio e álcool.",
+        "C": "Incorreta: o nitrogênio líquido (-196 °C) é utilizado na crioterapia dermatológica/oncológica e não é um neurotóxico visual crônico.",
+        "D": "Incorreta: a inalação de sílica relaciona-se a doenças pulmonares ocupacionais (silicose), sem relação com os testes de neurotoxicidade visual descritos."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "14"
+        ],
+        "fundamentacao": "Slide 14.",
+        "trechos_apoio": [
+          "Neurointoxicação e Trauma: Avaliação de comprometimentos neurais advindos de AVC ou exposição crônica a toxinas (solventes, mercúrio, álcool)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q034",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 34,
+      "tema": "Aplicações Clínicas e Terapêuticas",
+      "subtema": "Cirurgia Refrativa Super-Personalizada",
+      "enunciado": "A aplicação do mapeamento por Wavefront trouxe avanços significativos para os procedimentos cirúrgicos corneanos a laser. Qual é a principal vantagem biofísica dessa técnica super-personalizada frente às cirurgias refrativas clássicas?",
+      "alternativas": {
+        "A": "Converte a córnea avascular em tecido altamente vascularizado para acelerar a cicatrização.",
+        "B": "Elimina a necessidade de luz durante o procedimento ao operar por indução piezoelétrica.",
+        "C": "Guia a modelagem a laser customizada, minimizando as aberrações de alta ordem que eram comumente induzidas pelas técnicas clássicas.",
+        "D": "Aumenta propositalmente a aberração esférica para que o paciente consiga focar objetos no escuro absoluto."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: a córnea precisa permanecer avascular para garantir sua transparência e função óptica refrativa.",
+        "B": "Incorreta: cirurgias refrativas utilizam feixes de laser (radiação óptica) e não ultrassom piezoelétrico.",
+        "C": "Correta: a cirurgia guiada por Wavefront personaliza a ablação a laser, reduzindo significativamente a indução de aberrações de alta ordem (como coma e aberração esférica) frequentes nas cirurgias clássicas.",
+        "D": "Incorreta: a aberração esférica degrada a qualidade da imagem; o objetivo clínico é minimizá-la, nunca aumentá-la."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "14",
+          "11"
+        ],
+        "fundamentacao": "Slide 14 (e Slide 11).",
+        "trechos_apoio": [
+          "Cirurgia Super-Personalizada: O mapeamento Wavefront guia a modelagem a laser customizada, minimizando as aberrações de alta ordem induzidas por técnicas clássicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q035",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 35,
+      "tema": "Profundidade de Análise Diagnóstica",
+      "subtema": "A Metáfora da \"Janela\" versus \"Casa Inteira\"",
+      "enunciado": "Na comparação diagnóstica entre a Topografia Computadorizada e a Aberrometria Wavefront, o material utiliza a analogia entre \"A Janela\" e \"A Casa Inteira\". Essa distinção significa que:",
+      "alternativas": {
+        "A": "A topografia analisa todas as lentes internas do olho, enquanto o Wavefront se restringe ao filme lacrimal externo.",
+        "B": "A topografia (\"A Janela\") limita-se a mapear as irregularidades da face anterior da córnea, enquanto a aberrometria Wavefront (\"A Casa Inteira\") afere o somatório óptico da córnea, câmara anterior, cristalino e humor vítreo.",
+        "C": "A aberrometria Wavefront avalia unicamente o endotélio corneano sem penetrar na câmara anterior.",
+        "D": "A topografia mede a pressão intracraniana, enquanto o Wavefront afere o volume do cristalino em repouso."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte o alcance das ferramentas; a topografia é superficial e o Wavefront é penetrante e global.",
+        "B": "Correta: a metáfora evidencia que a topografia foca estritamente na superfície corneana anterior (a janela de entrada), enquanto a aberrometria Wavefront integra todos os meios ópticos transparentes do olho (a casa inteira).",
+        "C": "Incorreta: o Wavefront é penetrante e avalia todo o caminho óptico somado, não se limitando ao endotélio da córnea.",
+        "D": "Incorreta: nenhuma das técnicas afere pressão intracraniana, sendo ambas métodos ópticos para diagnóstico de frentes de onda e curvatura ocular."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "13"
+        ],
+        "fundamentacao": "Slide 13.",
+        "trechos_apoio": [
+          "Topografia Computadorizada: Mapeia estritamente as irregularidades da superfície anterior da córnea (A Janela). / Aberrometria Wavefront: Captura o desempenho cumulativo de todos os meios: Córnea + Câmara Anterior + Cristalino + Humor Vítreo (A Casa Inteira)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q036",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 36,
+      "tema": "Síntese: A Decodificação Final",
+      "subtema": "Natureza Dinâmica da Visão Humana",
+      "enunciado": "Ao concluir a análise do sistema visual, o material confronta a visão simplista do olho como um instrumento estático com sua real complexidade biofísica. De acordo com a síntese final apresentada:",
+      "alternativas": {
+        "A": "O olho humano comporta-se como uma câmera puramente passiva que grava fótons sem qualquer cálculo neural ou ajuste refrativo.",
+        "B": "O sistema visual constitui uma engenharia matemática ativa de frentes de ondas refinadas pela biologia e diagnosticadas com precisão milimétrica pela ciência moderna.",
+        "C": "A visão humana independe de frentes de onda, pois o nervo óptico transfere imagens tridimensionais já prontas captadas pela retina.",
+        "D": "As lentes biológicas humanas são teóricas e perfeitas, dispensando qualquer forma de processamento ou diagnóstico aberrométrico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o texto rejeita expressamente a concepção do olho como uma simples câmera passiva.",
+        "B": "Correta: a visão é definida como uma engenharia matemática ativa de frentes de ondas, biologicamente refinada e diagnosticada com precisão pela ciência moderna.",
+        "C": "Incorreta: a visão depende criticamente do comportamento das frentes de onda, e as imagens não chegam prontas, sendo decompostas e reconstruídas ativamente.",
+        "D": "Incorreta: as lentes humanas reais são descritas como \"perfeitamente imperfeitas\", apresentando aberrações naturais que justificam o diagnóstico aberrométrico."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "15"
+        ],
+        "fundamentacao": "Slide 15.",
+        "trechos_apoio": [
+          "A visão não é apenas uma câmera passiva. É uma engenharia matemática ativa de frentes de ondas refinadas pela biologia e diagnosticadas com precisão milimétrica pela ciência moderna."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q037",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 37,
+      "tema": "O Mapa da Visão",
+      "subtema": "A Transdução de Energia Fóton-Resposta Neural",
+      "enunciado": "O fluxo visual humano converte estímulos físicos ambientais em eventos fisiológicos compreensíveis pelo córtex cerebral. Essa sequência biofísica fundamental é resumida como:",
+      "alternativas": {
+        "A": "Uma reação mecânica que transforma som em reflexos pupilares motores instantâneos.",
+        "B": "Um processo estático que converte calor infravermelho tecidual em ondas de pressão arterial na retina.",
+        "C": "Um fluxo contínuo que transforma energia eletromagnética bruta (fótons) em uma resposta neurológica matemática.",
+        "D": "Uma absorção radioativa ionizante que rompe o DNA celular para codificar cores."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: confunde a visão com estímulos acústicos da audição.",
+        "B": "Incorreta: confunde a visão com fenômenos hemodinâmicos ou com a termografia de calor infravermelho.",
+        "C": "Correta: define com precisão a premissa biofísica do sistema visual descrita no material: a transformação contínua de energia eletromagnética bruta (fótons) em resposta neurológica matemática.",
+        "D": "Incorreta: a luz visível é radiação não ionizante; a transdução não envolve quebra de ligações de DNA por radiação ionizante."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "A visão humana é um fluxo contínuo que transforma energia eletromagnética bruta (fótons) em uma resposta neurológica matemática."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q038",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 38,
+      "tema": "O Paradoxo Óptico",
+      "subtema": "Tamanho Pupilar e Predomínio de Erros Ópticos",
+      "enunciado": "O comportamento óptico do olho humano varia de maneira dependente da abertura da pupila. Considerando os limites impostos pela difração e pelas aberrações de alta ordem, assinale a correlação correta:",
+      "alternativas": {
+        "A": "Em pupilas muito pequenas (< 1 mm), a difração torna-se o fator limitante relevante; em pupilas dilatadas (> 5 mm), destacam-se as aberrações de alta ordem (como coma e aberração esférica).",
+        "B": "A difração só afeta pupilas dilatadas (> 8 mm), enquanto as aberrações de alta ordem surgem apenas em pupilas puntiformes (< 0,5 mm).",
+        "C": "O diâmetro da pupila não exerce nenhuma influência física sobre a refração da luz nem sobre a qualidade óptica da imagem retiniana.",
+        "D": "Em pupilas grandes (> 5 mm), o olho anula todas as aberrações monocromáticas, atingindo a perfeição de uma lente teórica ideal."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a difração ganha relevância clínica em pupilas estreitas (< 1 mm), ao passo que as aberrações monocromáticas de alta ordem (como coma e esférica) manifestam-se fortemente quando a pupila está dilatada (> 5 mm).",
+        "B": "Incorreta: inverte completamente as condições de diâmetro pupilar associadas à difração e às aberrações de alta ordem.",
+        "C": "Incorreta: o tamanho da abertura é um dos principais determinantes biofísicos da qualidade de imagem e da ocorrência de aberrações.",
+        "D": "Incorreta: pupilas dilatadas aumentam a passagem de raios periféricos pelas zonas marginais da córnea e do cristalino, agravando as aberrações monocromáticas."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "9",
+          "11"
+        ],
+        "fundamentacao": "Slides 9 e 11.",
+        "trechos_apoio": [
+          "Difração: Depende do diâmetro da pupila. Relevante apenas se a pupila for < 1mm.\" e \"Alta Ordem (3ª e 4ª Ordem): Coma e Aberração Esférica. Influenciados por pupilas grandes (>5mm)..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q039",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 39,
+      "tema": "Polinômios de Zernike",
+      "subtema": "Limitações da Correção Óptica Convencional",
+      "enunciado": "O uso de óculos tradicionais com lentes esféricas e cilíndricas é a conduta mais comum para correção refrativa. No entanto, sob a ótica da pirâmide de Zernike, por que esses recursos não proporcionam uma correção óptica perfeita de todo o sistema visual?",
+      "alternativas": {
+        "A": "Porque os óculos corrigem somente aberrações de baixa ordem (1ª e 2ª ordem: desfoco e astigmatismo), deixando sem correção até 20% das aberrações totais compostas por distorções de alta ordem (3ª e 4ª ordem).",
+        "B": "Porque as lentes de óculos atuam apenas bloqueando os cones foveais, impedindo a visão de cores pelo canal parvocelular.",
+        "C": "Porque os óculos convencionais aumentam a difração intraocular independentemente da abertura pupilar.",
+        "D": "Porque os óculos são capazes de corrigir apenas o coma e a aberração esférica, falhando na correção do desfoco esférico primário."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: os óculos corrigem com sucesso os erros de 1ª e 2ª ordem (desfoco e astigmatismo, responsáveis por cerca de 80% dos erros), mas não conseguem compensar os termos de 3ª e 4ª ordem (alta ordem), que perfazem até 20% das aberrações.",
+        "B": "Incorreta: lentes corretivas refratam feixes de luz para posicionar o foco na retina; elas não bloqueiam fisicamente os fotorreceptores foveais.",
+        "C": "Incorreta: a difração depende do comprimento de onda e do diâmetro da pupila anatômica, não sendo amplificada pelo uso de óculos adequados.",
+        "D": "Incorreta: inverte os conceitos ao afirmar que os óculos corrigem aberrações de alta ordem e não corrigem o desfoco."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "Baixa Ordem (1ª e 2ª Ordem): Desfoco (esfera) e Astigmatismo (cilindro). Representam 80% dos erros refrativos, corrigíveis com óculos tradicionais. / Alta Ordem (3ª e 4ª Ordem): Coma e Aberração Esférica (...) representam até 20% das aberrações."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_06_q040",
+      "slide_id": "biofisica_aula_06",
+      "slide_nome": "Aula 06 - Visão Humana",
+      "arquivo_origem": "Aula 6 Visão_Humana_261110_094523.pdf",
+      "numero": 40,
+      "tema": "Síntese: A Decodificação Final",
+      "subtema": "A Integração dos Três Pilares da Visão Humana",
+      "enunciado": "A compreensão global da biofísica da visão integra os conceitos de Hardware Óptico, Software Neural e Diagnóstico Avançado. Assinale a alternativa que resume com fidelidade o papel integrado de cada pilar segundo o fechamento do material:",
+      "alternativas": {
+        "A": "O Hardware Óptico projeta raios perfeitos; o Software Neural inibe os bastonetes; e o Diagnóstico Avançado aplica lentes convergentes em todas as ametropias.",
+        "B": "O Hardware Óptico lida com frentes de onda perfeitamente imperfeitas; o Software Neural (fotorreceptores e canais M/P/K) calcula matematicamente os fótons e contrastes; e o Diagnóstico Avançado quantifica as aberrações por Zernike e tecnologias precisas (Hartmann-Shack e Tscherning).",
+        "C": "O Hardware Óptico realiza a combinação cortical das cores; o Software Neural regula a pressão do humor aquoso; e o Diagnóstico Avançado mede exclusivamente o fluxo das carótidas por Doppler.",
+        "D": "O sistema visual não possui divisão funcional, atuando de maneira indiferenciada desde a córnea até o córtex occipital sem separação de canais de processamento."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o Hardware Óptico humano real não produz frentes de ondas perfeitas, mas sim superfícies imperfeitas e assimétricas.",
+        "B": "Correta: reflete com fidelidade a síntese final da apostila: dioptro ocular lidando com frentes de onda perfeitamente imperfeitas (Hardware), fotorreceptores e vias M/P/K computando fótons e contrastes espaciais (Software), e aberrometria (Zernike, Hartmann-Shack, Tscherning) diagnosticando as aberrações com alta precisão.",
+        "C": "Incorreta: atribui a combinação de cores ao hardware óptico, controle de humor aquoso ao software neural e mistura a avaliação visual com Doppler carotídeo da circulação.",
+        "D": "Incorreta: contraria toda a base biofísica da apostila, que demonstra a clara segregação em etapas ópticas, neurais e diagnósticas."
+      },
+      "referencia": {
+        "apostila": "Aula 06 - Visão Humana",
+        "paginas": [
+          "15"
+        ],
+        "fundamentacao": "Slide 15.",
+        "trechos_apoio": [
+          "Hardware Óptico: O dioptro ocular lida com frentes de ondas perfeitamente imperfeitas. / Software Neural: Fotorreceptores e canais segregados (M/P/K) calculam matematicamente os fótons e contrastes. / Diagnóstico Avançado: Aberrações quantificadas por Zernike e tecnologias precisas (Hartmann-Shack/Tscherning)."
+        ]
+      }
+    }
+  ]
+}

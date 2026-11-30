@@ -1,0 +1,1390 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q001",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 1,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Conceito, Escopo e Papel na Formação Biomédica",
+      "enunciado": "O Módulo 1 do Estudo Dirigido aborda os alicerces conceituais da disciplina de Biofísica. Como essa ciência híbrida é definida e qual é a sua importância central para o profissional biomédico?",
+      "alternativas": {
+        "A": "É a disciplina que substitui a bioquímica pura, postulando que os organismos vivos violam as leis da física clássica para sintetizar matéria do nada.",
+        "B": "É a ciência que aplica princípios, leis, grandezas e métodos da física clássica e moderna para investigar, quantificar e decodificar os fenômenos e estruturas biológicas, fundamentando o desenvolvimento e a operação segura de métodos diagnósticos e terapêuticos.",
+        "C": "Consiste exclusivamente no estudo de traumatismos ósseos e alavancas musculares macroscópicas em atletas de alta performance.",
+        "D": "É o ramo que estuda apenas as radiações gama extraterrestres sem qualquer relação com a fisiologia celular ou molecular humana."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a biofísica não substitui a bioquímica nem propõe que os sistemas vivos violem as leis universais da física.",
+        "B": "Correta: a biofísica investiga sistemas vivos através do instrumental teórico e experimental da física (termodinâmica, ondas, fluidos, bioeletricidade), sendo indispensável ao biomédico para compreender desde a fisiologia molecular até o funcionamento de equipamentos diagnósticos (ressonância, ultrassom, radiologia, espectrofotometria).",
+        "C": "Incorreta: alavancas e biomecânica osteomuscular compõem apenas um recorte mecânico restrito da biofísica geral.",
+        "D": "Incorreta: o escopo central da biofísica foca diretamente na matéria viva, nas membranas celulares e nas aplicações biomédicas clínicas."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "1",
+          "1",
+          "4"
+        ],
+        "fundamentacao": "Tópico 1 (Introdução à Biofísica), Questões 1 e 4.",
+        "trechos_apoio": [
+          "1. Defina Biofísica e explique sua importância para a formação do biomédico. / 4. Explique por que o conhecimento de Biofísica é essencial para a compreensão dos métodos diagnósticos modernos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q002",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 2,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Integração entre Fenômenos Físicos e Biológicos no Organismo",
+      "enunciado": "A Questão 2 do estudo dirigido discute a integração dos fenômenos físicos aos processos biológicos. Qual exemplo clínico traduz de forma direta a integração entre um estímulo físico do ambiente e uma resposta fisiológica celular e tecidual?",
+      "alternativas": {
+        "A": "A incidência de ondas eletromagnéticas luminosas (fótons) na retina, que provocam fotoisomerização de pigmentos e alteração de potencial elétrico de membrana para gerar a percepção visual no córtex encefálico.",
+        "B": "A quebra espontânea e aleatória de glicose provocada por pensamentos conscientes sem gasto ou conversão de energia.",
+        "C": "A conversão direta de ossos longos em radiação ultravioleta durante a contração muscular isométrica.",
+        "D": "O fluxo de sangue que ocorre exclusivamente por levitação magnética gerada pelos leucócitos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: traduz a transdução sensorial clássica: a energia física ondulatória (fótons) é convertida em alterações eletroquímicas iônicas nas células fotorreceptoras e neurônios, integrando óptica, bioeletricidade e fisiologia da visão.",
+        "B": "Incorreta: o metabolismo da glicose obedece estritamente às vias catalíticas enzimáticas e às leis termodinâmicas de conservação de energia.",
+        "C": "Incorreta: ossos não emitem radiação UV nem sofrem aniquilação física durante a atividade motora.",
+        "D": "Incorreta: o sangue desloca-se sob gradientes hidrostáticos e hidrodinâmicos regidos por leis de fluidos, sem interferência de levitação magnética."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "1",
+          "2"
+        ],
+        "fundamentacao": "Tópico 1 (Introdução à Biofísica), Questão 2.",
+        "trechos_apoio": [
+          "2. Diferencie os fenômenos físicos dos fenômenos biológicos e explique como eles se integram no funcionamento do organismo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q003",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 3,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Energia Cinética versus Energia Potencial em Sistemas Biológicos",
+      "enunciado": "A Questão 6 exige a diferenciação entre energia cinética e energia potencial no contexto biológico. Como essas duas modalidades energéticas manifestam-se no funcionamento celular e fisiológico?",
+      "alternativas": {
+        "A": "A energia cinética está armazenada nas ligações de fosfato do ATP; a energia potencial é o movimento térmico das moléculas de água.",
+        "B": "A energia potencial encontra-se estocada na forma de gradientes eletroquímicos de íons através da membrana e nas ligações químicas do ATP; a energia cinética expressa-se no movimento térmico browniano, no fluxo sanguíneo e na translocação de miofilamentos durante a contração muscular.",
+        "C": "A energia potencial refere-se apenas a corpos em queda livre no vácuo; a energia cinética só existe em condutores elétricos de cobre.",
+        "D": "Ambas anulam-se no citoplasma celular para evitar o aumento descontrolado da temperatura interna."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte os conceitos: ligações químicas e gradientes concentracionais são formas de energia potencial (estocada), não cinética.",
+        "B": "Correta: energia potencial biológica é energia armazenada disponível para realizar trabalho (gradientes transmembranares de Na⁺/K⁺, ligações fosfoanidro do ATP); energia cinética é a energia associada ao movimento de partículas, macromoléculas e fluidos biológicos em escoamento.",
+        "C": "Incorreta: o conceito termodinâmico de energia potencial e cinética aplica-se universalmente a qualquer sistema físico ou biológico.",
+        "D": "Incorreta: a transformação contínua de energia potencial em cinética e calor sustenta a vida celular e a homeostase dinâmica."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "6"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questão 6.",
+        "trechos_apoio": [
+          "6. Explique o conceito de energia e diferencie energia cinética e energia potencial."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q004",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 4,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "A Primeira Lei da Termodinâmica no Metabolismo Celular",
+      "enunciado": "A Primeira Lei da Termodinâmica expressa o Princípio da Conservação da Energia (Δ U = Q - W). De que maneira essa lei física universal se aplica ao metabolismo dos seres humanos?",
+      "alternativas": {
+        "A": "O corpo humano é capaz de criar energia do nada quando exposto a jejum prolongado.",
+        "B": "A energia química total ingerida através dos alimentos não é criada nem destruída; ela é transformada em trabalho biológico (mecânico, elétrico, osmótico) e em energia térmica (calor dissipado para manutenção da temperatura e do ambiente).",
+        "C": "A energia absorvida nas refeições é 100% destruída no estômago para permitir a regeneração dos ácidos gástricos.",
+        "D": "A primeira lei não se aplica aos seres vivos, pois a evolução biológica contorna as leis dos sistemas termodinâmicos fechados."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: no jejum, o organismo consome suas próprias reservas orgânicas (glicogênio, lipídios, proteínas) conservando a energia do sistema; não há geração espontânea de energia.",
+        "B": "Correta: segundo a 1ª Lei, os seres vivos atuam como conversores/transdutores de energia: a energia química potencial dos nutrientes é convertida em trabalho fisiológico útil (W) e calor dissipado (Q), fechando com precisão o balanço energético metabólico.",
+        "C": "Incorreta: a energia não pode ser aniquilada ou destruída, apenas interconvertida.",
+        "D": "Incorreta: os sistemas biológicos obedecem rigorosamente à Primeira Lei da Termodinâmica."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "7"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questão 7.",
+        "trechos_apoio": [
+          "7. Enuncie a Primeira Lei da Termodinâmica e explique sua aplicação no metabolismo celular."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q005",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 5,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "A Segunda Lei da Termodinâmica e a Entropia nos Sistemas Vivos",
+      "enunciado": "A Segunda Lei da Termodinâmica estabelece que a entropia (S) de um sistema isolado tende espontaneamente a aumentar com o tempo. Como uma célula viva consegue manter alta ordem interna e baixíssima entropia sem violar essa lei física?",
+      "alternativas": {
+        "A": "A célula atua como um sistema aberto que consome energia livre do meio ambiente e dissipa continuamente calor e matéria desordenada para o exterior, aumentando a entropia do universo ao redor.",
+        "B": "A célula transforma-se em um sistema isolado impermeável a qualquer troca térmica.",
+        "C": "A síntese de proteínas elimina permanentemente a entropia do universo através da contração de actina e miosina.",
+        "D": "A mitocôndria resfria o citoplasma ao zero absoluto (-273,15 °C) onde a entropia é nula."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: os seres vivos são sistemas abertos termodinâmicos fora do equilíbrio; para manterem sua elevada organização interna (baixa entropia local), pagam o \"pedágio termodinâmico\" consumindo nutrientes e dissipando calor e subprodutos metabólicos no meio, assegurando que a variação total de entropia do universo seja sempre positiva (Δ S (universo) > 0).",
+        "B": "Incorreta: se a célula fosse um sistema isolado (sem troca de matéria e energia), sucumbiria rapidamente ao equilíbrio termodinâmico máximo de entropia, o que equivale à morte celular.",
+        "C": "Incorreta: a síntese proteica é endergônica e gera calor residual, elevando a entropia do meio circundante.",
+        "D": "Incorreta: o zero absoluto é inatingível na biologia; a temperatura celular é mantida próxima de 37 °C."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "8",
+          "9"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questões 8 e 9.",
+        "trechos_apoio": [
+          "8. Explique a Segunda Lei da Termodinâmica e sua relação com o aumento da entropia nos sistemas biológicos. / 9. Diferencie sistemas abertos, fechados e isolados, apresentando exemplos biológicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q006",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 6,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Classificação Termodinâmica dos Sistemas",
+      "enunciado": "O estudo das trocas de matéria e energia classifica os sistemas físicos em isolados, fechados e abertos. A qual categoria pertence o corpo humano e qual a justificativa física para esse enquadramento?",
+      "alternativas": {
+        "A": "Sistema isolado, pois a pele atua como isolante térmico adiabático perfeito que impede trocas de matéria e calor com o ambiente.",
+        "B": "Sistema aberto, porque troca continuamente matéria (oxigênio, alimentos, água, excretas) e energia (calor por radiação, condução, convecção e evaporação; trabalho mecânico) com o meio ambiente externo.",
+        "C": "Sistema fechado, porque troca matéria livremente através do suor, mas é incapaz de transferir calor para o ar.",
+        "D": "Sistema neutro estático, que opera em equilíbrio termodinâmico absoluto sem fluxo de massa."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: sistemas isolados não trocam nem energia nem matéria (ex.: garrafa térmica ideal hipotética); a pele troca ativamente calor e matéria.",
+        "B": "Correta: os organismos biológicos são exemplos de sistemas abertos: dependem de influxo constante de matéria e energia e de efluxo de calor e resíduos metabólicos para manter sua integridade funcional fora do equilíbrio.",
+        "C": "Incorreta: sistemas fechados trocam apenas energia (calor e trabalho), mas não matéria; o ser humano troca ambos.",
+        "D": "Incorreta: o equilíbrio termodinâmico em sistemas biológicos abertos significa cessação dos gradientes vitais e óbito biológico."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "9"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questão 9.",
+        "trechos_apoio": [
+          "9. Diferencie sistemas abertos, fechados e isolados, apresentando exemplos biológicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q007",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 7,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "A Energia Livre de Gibbs (Δ G) nas Reações Metabólicas",
+      "enunciado": "A Questão 10 destaca o papel da Energia Livre de Gibbs (Δ G = Δ H - TΔ S) no metabolismo celular. O que indica o valor de Δ G a respeito da espontaneidade de uma reação bioquímica e como a célula conduz processos desfavoráveis?",
+      "alternativas": {
+        "A": "Um Δ G < 0 (exergônico) indica uma reação espontânea capaz de liberar energia útil; a célula viabiliza reações não espontâneas (Δ G > 0, endergônicas) acoplando-as à hidrólise altamente exergônica do ATP.",
+        "B": "Valores negativos de Δ G indicam reações impossíveis que violam a conservação de massa.",
+        "C": "A energia livre de Gibbs mede apenas a velocidade cinética de uma enzima, sem relação com equilíbrio ou espontaneidade.",
+        "D": "Todas as reações metabólicas vitais possuem Δ G = 0, ocorrendo em equilíbrio termodinâmico estático."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: reações com Δ G negativo liberam energia livre de trabalho útil (espontâneas); vias anabólicas vitais que possuem Δ G positivo (não espontâneas) só ocorrem porque são funcionalmente acopladas à quebra termodinamicamente favorável de moléculas energéticas como o trifosfato de adenosina (ATP).",
+        "B": "Incorreta: reações com Δ G < 0 são exatamente as reações espontâneas e favoráveis.",
+        "C": "Incorreta: Δ G é uma grandeza de estado termodinâmica de espontaneidade; a velocidade depende da energia de ativação cinética modulada por enzimas.",
+        "D": "Incorreta: se o metabolismo atingisse Δ G = 0, a capacidade de realizar trabalho cessaria, caracterizando a morte celular."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "10",
+          "12"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questões 10 e 12.",
+        "trechos_apoio": [
+          "10. Explique o conceito de energia livre de Gibbs e sua importância para as reações metabólicas. / 12. Explique por que o ATP é considerado a principal moeda energética da célula."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q008",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 8,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Processos Endotérmicos e Exotérmicos na Fisiologia",
+      "enunciado": "A Questão 11 do estudo dirigido aborda os conceitos de processos endotérmicos e exotérmicos. Como esses conceitos termoquímicos se exemplificam em eventos fisiológicos humanos cotidianos?",
+      "alternativas": {
+        "A": "A oxidação catabólica de glicose e lipídios é um processo exotérmico (libera entalpia na forma de calor para manter a normotermia); a evaporação do suor na superfície da pele é um processo endotérmico (a água absorve calor latente do corpo para mudar do estado líquido para vapor).",
+        "B": "A quebra do ATP é endotérmica porque congela as células musculares a cada contração.",
+        "C": "A respiração celular absorve calor ambiente o tempo todo para esfriar os pulmões abaixo de 10 °C.",
+        "D": "A síntese de colágeno é exotérmica a ponto de produzir chamas e luz visível na derme."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: reações exotérmicas liberam calor (Δ H < 0), como o catabolismo oxidativo que aquece o organismo; processos endotérmicos absorvem calor do sistema (Δ H > 0), como a evaporação do suor, em que a água líquida retira 0,58 kcal por grama de calor da pele ao vaporizar, resfriando o corpo.",
+        "B": "Incorreta: a hidrólise do ATP é fortemente exergônica/exotérmica, liberando energia livre e calor.",
+        "C": "Incorreta: a respiração celular é oxidativa catabólica geradora contínua de calor térmico corporal.",
+        "D": "Incorreta: processos anabólicos não produzem combustão ígnea ou luminescência fotônica macroscópica lesiva na derme."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "11",
+          "3",
+          "17"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questão 11; Tópico 3, Questão 17.",
+        "trechos_apoio": [
+          "11. Diferencie processos endotérmicos e exotérmicos, apresentando exemplos fisiológicos. / 17. Explique como ocorrem as trocas de calor por condução, convecção, radiação e evaporação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q009",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 9,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "A Eficiência Termodinâmica do Metabolismo Celular",
+      "enunciado": "A Questão 13 indaga sobre a eficiência energética do metabolismo no organismo humano. Considerando que a conversão de energia da quebra da glicose em ATP possui uma eficiência útil de aproximadamente 40%, qual é o destino biofísico dos 60% restantes da energia química livre?",
+      "alternativas": {
+        "A": "São transformados em energia potencial gravitacional que faz o indivíduo flutuar.",
+        "B": "São dissipados na forma de energia térmica (calor metabólico), sendo fundamentais para manter a temperatura do núcleo corporal em níveis homeostáticos constantes (~37 °C) em animais homeotermos endotérmicos.",
+        "C": "Desaparecem permanentemente violando o princípio de Lavoisier.",
+        "D": "Ficam aprisionados como nêutrons livres nos ossos longos dos membros inferiores."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o corpo humano não gera empuxo antigravitacional por ineficiência metabólica.",
+        "B": "Correta: nenhuma máquina biológica opera com 100% de eficiência mecânica (Segunda Lei da Termodinâmica); os ~60% de energia não capturados nas ligações do ATP são dissipados como calor endógeno, o qual é aproveitado pelos seres humanos para manter a temperatura estável frente às variações do meio ambiente.",
+        "C": "Incorreta: a Primeira Lei impede que qualquer fração de energia desapareça.",
+        "D": "Incorreta: o metabolismo celular envolve rearranjos de elétrons e orbitais químicos, sem aprisionamento de nêutrons nucleares."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "2",
+          "13",
+          "3",
+          "14"
+        ],
+        "fundamentacao": "Tópico 2 (Bioenergética e Termodinâmica), Questão 13; Tópico 3, Questão 14.",
+        "trechos_apoio": [
+          "13. Discuta como a eficiência energética do metabolismo influencia o funcionamento do organismo. / 14. Explique os mecanismos fisiológicos responsáveis pela manutenção da temperatura corporal."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q010",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 10,
+      "tema": "Termorregulação",
+      "subtema": "O Papel Central do Hipotálamo como Termostato Biológico",
+      "enunciado": "A Questão 15 do estudo dirigido solicita a descrição do papel do hipotálamo na regulação térmica. Como a área pré-óptica do hipotálamo atua para coordenar as respostas efetoras e manter a homeostase?",
+      "alternativas": {
+        "A": "Ele atua como o termostato central do corpo, integrando sinais aferentes de termorreceptores periféricos e centrais com a temperatura do sangue que o irriga, comparando esses dados a um ponto de ajuste (set point de ~37 °C) e disparando respostas eferentes autonômicas e somáticas compensatórias.",
+        "B": "Ele produz mecanicamente ondas de ultrassom que aquecem a medula espinhal por cavitação.",
+        "C": "Ele resfria ativamente o sangue aórtico por condução térmica com os seios nasais paranasais.",
+        "D": "Ele bombeia ativamente a linfa contra o gradiente de pressão hidrostática arterial."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o hipotálamo anterior/área pré-óptica recebe informações dos termorreceptores e do sangue encefálico; ao detectar desvios em relação ao set point (~37 °C), coordena reflexos simpáticos e motores (vasodilatação/vasoconstrição cutânea, sudorese, calafrios e termogênese metabólica) para reequilibrar a temperatura.",
+        "B": "Incorreta: o hipotálamo regula a temperatura por vias neuroendócrinas e reflexas autonômicas, e não por emissão de ultrassom mecânico.",
+        "C": "Incorreta: o encéfalo é um órgão metabolicamente ativo e produtor de calor, dependendo do fluxo sanguíneo para refrigeração e nutrição.",
+        "D": "Incorreta: a linfa é impulsionada pela contração muscular extrínseca e motilidade intrínseca dos linfângions, sem bombeamento hipotalâmico direto."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "3",
+          "14",
+          "15"
+        ],
+        "fundamentacao": "Tópico 3 (Termorregulação), Questões 14 e 15.",
+        "trechos_apoio": [
+          "14. Explique os mecanismos fisiológicos responsáveis pela manutenção da temperatura corporal. / 15. Descreva o papel do hipotálamo na termorregulação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q011",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 11,
+      "tema": "Termorregulação",
+      "subtema": "Diferenciação Fisiopatológica entre Febre e Hipertermia",
+      "enunciado": "A Questão 16 exige a diferenciação precisa entre febre, hipertermia e hipotermia. Qual é a diferença fundamental no mecanismo neurofisiológico entre a febre e a hipertermia clássica?",
+      "alternativas": {
+        "A": "Na febre, o hipotálamo é destruído permanentemente; na hipertermia, o set point permanece perfeitamente intacto em 37 °C.",
+        "B": "Na febre ocorre elevação regulada do ponto de ajuste (set point) hipotalâmico mediada por pirógenos e prostaglandina E2 (PGE₂), fazendo o corpo defender ativamente uma temperatura mais alta; na hipertermia o set point hipotalâmico permanece inalterado em nível normal, mas a temperatura sobe descontroladamente por falha dos mecanismos de perda de calor ou sobrecarga térmica externa.",
+        "C": "Febre é uma redução térmica abaixo de 35 °C decorrente de infecção bacteriana; hipertermia é um estado mental sem alteração de temperatura corporal.",
+        "D": "Não há diferença biológica ou clínica entre febre e hipertermia, tratando-se de sinônimos perfeitos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o hipotálamo não é destruído na febre; seu centro de controle opera com um ponto de ajuste reprogramado e transitório.",
+        "B": "Correta: a febre é um aumento coordenado e controlado da temperatura decorrente da elevação do set point por citocinas pirogênicas (IL-1, IL-6, TNF) via PGE₂; a hipertermia (como na intermação/insolação) ocorre com o set point normal, mas o corpo ganha mais calor do que consegue dissipar, rompendo a termorregulação.",
+        "C": "Incorreta: queda abaixo de 35 °C define a hipotermia (ou anapirexia se for regulada).",
+        "D": "Incorreta: são entidades fisiopatológicas totalmente distintas em etiologia, termodinâmica e abordagem farmacológica (antitérmicos agem na febre, mas não na hipertermia pura)."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "3",
+          "16"
+        ],
+        "fundamentacao": "Tópico 3 (Termorregulação), Questão 16.",
+        "trechos_apoio": [
+          "16. Diferencie hipotermia, hipertermia e febre quanto aos seus mecanismos fisiológicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q012",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 12,
+      "tema": "Termorregulação",
+      "subtema": "As Quatro Vias Físicas de Troca de Calor (Radiação, Condução, Convecção e Evaporação)",
+      "enunciado": "A Questão 17 indaga sobre a física das transferências térmicas entre o corpo e o meio. Qual alternativa associa corretamente cada mecanismo à sua descrição biofísica?",
+      "alternativas": {
+        "A": "Radiação: troca por emissão de ondas infravermelhas sem contato; Condução: transferência direta de energia cinética molecular entre corpos em contato físico; Convecção: transferência facilitada pelo movimento de fluidos (ar ou água); Evaporação: perda de calor latente pela mudança da água líquida para vapor.",
+        "B": "Radiação: transferência exclusiva por contato com ferro quente; Condução: emissão de ondas sonoras ultrassônicas; Convecção: congelamento rápido a -196 °C; Evaporação: fluxo laminar de sangue.",
+        "C": "Todas as quatro vias ocorrem exclusivamente no vácuo e dependem da quebra radiolítica do DNA.",
+        "D": "A condução responde por 95% da perda térmica basal em repouso no ar ambiente."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: define precisamente os 4 modos físicos: 1. Radiação (emissão eletromagnética infravermelha); 2. Condução (gradiente térmico em contato íntimo); 3. Convecção (correntes de convecção do ar/líquido circundante); e 4. Evaporação (perda de calor latente de vaporização, ~0,58 kcal/g de suor).",
+        "B": "Incorreta: inverte definições e inclui conceitos de ultrassom, crioterapia e hemodinâmica sem pertinência.",
+        "C": "Incorreta: condução, convecção e evaporação exigem meios materiais (átomos e moléculas) para ocorrerem, sendo impossíveis no vácuo.",
+        "D": "Incorreta: a via preponderante de perda de calor em repouso basal em ambiente termoneutro é a radiação (~60%), e não a condução (~3%)."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "3",
+          "17"
+        ],
+        "fundamentacao": "Tópico 3 (Termorregulação), Questão 17.",
+        "trechos_apoio": [
+          "17. Explique como ocorrem as trocas de calor por condução, convecção, radiação e evaporação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q013",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 13,
+      "tema": "Termorregulação",
+      "subtema": "Respostas Fisiológicas ao Frio Intenso",
+      "enunciado": "A Questão 18 explora as respostas orgânicas ao estresse térmico por frio severo. Quais mecanismos efetores são recrutados prioritariamente para conter a perda de calor e amplificar a termogênese?",
+      "alternativas": {
+        "A": "Vasodilatação periférica cutânea generalizada e sudorese profusa contínua.",
+        "B": "Vasoconstrição periférica simpática (desviando o sangue para o núcleo central térmico), termogênese por tremores musculares involuntários (calafrios) e termogênese metabólica sem tremor (estimulação do tecido adiposo marrom por desacoplamento mitocondrial via UCP-1).",
+        "C": "Inibição total do sistema simpático e desaceleração do metabolismo basal para níveis de morte aparente.",
+        "D": "Abertura de shunts arteriovenosos na pele para maximizar a troca de calor com a neve."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: vasodilatação e sudorese são mecanismos clássicos de perda de calor acionados em ambientes quentes (hipertermia).",
+        "B": "Correta: a resposta ao frio compreende: 1. Vasoconstrição cutânea (aumenta o isolamento e preserva a temperatura visceral profunda); 2. Calafrios (trabalho mecânico ineficiente que converte ATP diretamente em calor); e 3. Termogênese facultativa no tecido adiposo marrom (termogenina/UCP-1 que dissipa o gradiente de prótons mitocondrial em calor).",
+        "C": "Incorreta: o sistema nervoso simpático é ativado intensamente no frio, liberando noradrenalina para induzir vasoconstrição e queima metabólica.",
+        "D": "Incorreta: o corpo restringe a circulação cutânea para minimizar a dissipação térmica para o ambiente frio."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "3",
+          "18"
+        ],
+        "fundamentacao": "Tópico 3 (Termorregulação), Questão 18.",
+        "trechos_apoio": [
+          "18. Descreva as principais respostas fisiológicas ao frio intenso."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q014",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 14,
+      "tema": "Termorregulação",
+      "subtema": "Limitações da Evaporação em Ambientes com Alta Umidade Relativa",
+      "enunciado": "Durante a exposição prolongada ao calor ambiental associado ao exercício físico (Questão 19), a sudorese é o principal mecanismo compensatório. O que ocorre com a eficiência termorreguladora da evaporação quando a umidade relativa do ar aproxima-se de 100%?",
+      "alternativas": {
+        "A": "A taxa de evaporação torna-se máxima, resfriando o corpo com o dobro da velocidade usual.",
+        "B": "O suor continua a ser produzido pelas glândulas écrinas, mas não consegue evaporar eficientemente porque o ar ambiente já está saturado de vapor de água; o líquido escorre sem retirar calor latente do corpo, elevando o risco de colapso térmico e insolação (heatstroke).",
+        "C": "A água do suor converte-se espontaneamente em gelo pontiagudo que perfura a derme.",
+        "D": "O calor é transferido diretamente para a lua por radiação quântica de alta energia."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a evaporação é inversamente proporcional ao gradiente de pressão de vapor d'água entre a pele e o ar circundante; em 100% de umidade relativa, a evaporação líquida cessa.",
+        "B": "Correta: o resfriamento biológico exige que a gota de suor passe do estado líquido para o gasoso, absorvendo o calor latente de vaporização (~0,58 kcal/g); se o ar estiver saturado de umidade, o suor apenas goteja sem evaporar, inviabilizando a dissipação e precipitando hipertermia severa.",
+        "C": "Incorreta: o acúmulo de calor em ambiente úmido impede a perda térmica, não induzindo congelamento criogênico.",
+        "D": "Incorreta: a radiação térmica corporal é emitida no infravermelho de baixa energia, sendo absorvida e dispersada pela atmosfera ambiente."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "3",
+          "17",
+          "19",
+          "20"
+        ],
+        "fundamentacao": "Tópico 3 (Termorregulação), Questões 17, 19 e 20.",
+        "trechos_apoio": [
+          "17. (...) evaporação. / 19. Explique as adaptações fisiológicas do organismo durante exposição prolongada ao calor. / 20. Discuta a importância da termorregulação para a manutenção da homeostase."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q015",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 15,
+      "tema": "Termoterapia e Crioterapia",
+      "subtema": "Objetivos Terapêuticos e Efeitos Fisiológicos do Calor",
+      "enunciado": "O Módulo 4 do Estudo Dirigido aborda a aplicação da Termoterapia na prática clínica (Questões 21 a 23). Quais são as principais respostas fisiológicas e hemodinâmicas induzidas pela aplicação terapêutica controlada do calor tecidual?",
+      "alternativas": {
+        "A": "Vasoconstrição imediata, desaceleração enzimática extrema e enrijecimento do colágeno articular.",
+        "B": "Vasodilatação local (aumento do fluxo sanguíneo e aporte de oxigênio e nutrientes), aceleração do metabolismo celular tecidual, aumento da extensibilidade do colágeno e efeito analgésico por relaxamento muscular e modulação de nociceptores.",
+        "C": "Desnaturação completa de todas as proteínas musculares para gerar fibrose cicatricial rápida.",
+        "D": "Emissão de radiação gama ionizante para erradicação de bactérias anaeróbias."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: esses efeitos (vasoconstrição e diminuição metabólica) caracterizam a aplicação terapêutica do frio (crioterapia).",
+        "B": "Correta: a termoterapia utiliza o calor para promover vasodilatação arteriolar e capilar, hiperemia local, aumento do metabolismo enzimático tecidual, relaxamento de espasmos musculares, melhora da viscoelasticidade de tendões e alívio da dor musculoesquelética crônica.",
+        "C": "Incorreta: a temperatura deve ser rigorosamente dosada (abaixo de 45 °C) justamente para evitar a desnaturação proteica e queimaduras térmicas.",
+        "D": "Incorreta: termoterapia aplica energia térmica não ionizante por condução, convecção ou radiação infravermelha, sem radiação gama."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "4",
+          "21",
+          "23"
+        ],
+        "fundamentacao": "Tópico 4 (Termoterapia), Questões 21 e 23.",
+        "trechos_apoio": [
+          "21. Defina termoterapia e explique seus principais objetivos terapêuticos. / 23. Explique como o calor modifica o fluxo sanguíneo e o metabolismo dos tecidos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q016",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 16,
+      "tema": "Termoterapia e Crioterapia",
+      "subtema": "Comparação entre Efeitos Fisiológicos do Calor versus Frio",
+      "enunciado": "A Questão 22 solicita a diferenciação detalhada entre crioterapia e termoterapia. Em um quadro inflamatório musculoesquelético agudo recente (primeiras 24 a 48 horas pós-trauma com edema, rubor e calor), qual modalidade é a indicada e por qual mecanismo biofísico?",
+      "alternativas": {
+        "A": "A termoterapia profunda, pois o calor acelera o extravasamento de plasma e aumenta a hemorragia tecidual no local da lesão.",
+        "B": "A crioterapia (aplicação de frio), pois induz vasoconstrição local reflexa, reduz a permeabilidade capilar, diminui a formação de edema, desacelera o metabolismo celular (reduzindo a lesão hipóxica secundária) e eleva o limiar da dor.",
+        "C": "Nenhuma modalidade física, aplicando-se apenas eletrochoque de 220 V para restaurar o potencial de repouso.",
+        "D": "O congelamento instantâneo a -196 °C da articulação inteira com nitrogênio líquido em jato contínuo por duas horas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a aplicação de calor em traumas agudos (< 48h) é contraindicada porque a vasodilatação agrava o sangramento, o edema e o processo inflamatório.",
+        "B": "Correta: no trauma agudo, o frio (crioterapia a ~0 °C a 15 °C) promove vasoconstrição, reduz a exsudação plasmática inflamatória, deprime o metabolismo local (poupando tecidos limítrofes da hipóxia secundária) e reduz a velocidade de condução de fibras nervosas sensitivas (analgesia).",
+        "C": "Incorreta: eletrochoques residenciais de alta voltagem causam lesão térmica tecidual e arritmias cardíacas fatais.",
+        "D": "Incorreta: crioterapia por nitrogênio líquido a -196 °C é cirúrgica destrutiva para lesões tumorais de pele, sendo contraindicada para reabilitação musculoesquelética comum."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "4",
+          "22",
+          "24",
+          "26"
+        ],
+        "fundamentacao": "Tópico 4 (Termoterapia), Questões 22, 24 e 26.",
+        "trechos_apoio": [
+          "22. Diferencie crioterapia e termoterapia quanto aos seus efeitos fisiológicos. / 24. Cite indicações e contraindicações da aplicação terapêutica do calor."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q017",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 17,
+      "tema": "Termoterapia e Crioterapia",
+      "subtema": "Contraindicações Clínicas e Riscos da Termoterapia",
+      "enunciado": "As Questões 24 e 26 do estudo dirigido analisam as contraindicações e riscos da aplicação inadequada do calor terapêutico. Em qual condição clínica a termoterapia é formalmente contraindicada devido a graves riscos biofísicos de descompensação?",
+      "alternativas": {
+        "A": "Áreas com perda de sensibilidade térmica/dolorosa (como na neuropatia diabética avançada ou hanseníase), insuficiência vascular periférica grave, hemorragias ativas e regiões com neoplasias malignas em proliferação.",
+        "B": "Contraturas musculares crônicas estáveis no dorso de atletas sadios.",
+        "C": "Rigidez articular pós-imobilização sem sinais inflamatórios agudos.",
+        "D": "Espasmos por estresse mecânico cervical subagudo em adultos jovens."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: pacientes sem sensibilidade não percebem o limiar doloroso e sofrem queimaduras térmicas graves e necrose tecidual; na insuficiência vascular, os vasos rígidos não conseguem se dilatar para dissipar o calor, acumulando calor excessivo na derme; em tumores malignos, o aumento do fluxo sanguíneo e metabolismo estimula a angiogênese e a proliferação neoplásica.",
+        "B": "Incorreta: contraturas crônicas, rigidez fibrosa pós-imobilização e espasmos subagudos constituem indicações clássicas de termoterapia para ganho de extensibilidade e relaxamento miotendíneo.",
+        "C": "Incorreta: contraturas crônicas, rigidez fibrosa pós-imobilização e espasmos subagudos constituem indicações clássicas de termoterapia para ganho de extensibilidade e relaxamento miotendíneo.",
+        "D": "Incorreta: contraturas crônicas, rigidez fibrosa pós-imobilização e espasmos subagudos constituem indicações clássicas de termoterapia para ganho de extensibilidade e relaxamento miotendíneo."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "4",
+          "24",
+          "25",
+          "26"
+        ],
+        "fundamentacao": "Tópico 4 (Termoterapia), Questões 24, 25 e 26.",
+        "trechos_apoio": [
+          "24. Cite indicações e contraindicações da aplicação terapêutica do calor. / 25. Explique por que a temperatura deve ser cuidadosamente controlada (...) / 26. Discuta os riscos da aplicação inadequada da termoterapia em pacientes."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q018",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 18,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Parâmetros Determinantes da Pressão Arterial",
+      "enunciado": "No Módulo 5 (Questões 28 e 31), o estudo dirigido aborda a mecânica cardiovascular sistêmica. Qual equação física relaciona a Pressão Arterial Média (PAM) ao Débito Cardíaco (DC) e à Resistência Vascular Periférica (RVP), sob a ótica da Lei de Ohm adaptada à hemodinâmica?",
+      "alternativas": {
+        "A": "PAM = DC × RVP, na qual a pressão motriz média é determinada diretamente pelo produto do volume ejetado pelo coração por minuto pela resistência hidráulica oposta pelos vasos sanguíneos de resistência (arteríolas).",
+        "B": "PAM = (DC)/(RVP⁴), demonstrando que a pressão arterial é inversamente proporcional ao volume de sangue ejetado.",
+        "C": "PAM = ρ · g · h, aplicando-se apenas a tubos verticais preenchidos por mercúrio inorgânico.",
+        "D": "PAM = h · f, estabelecendo que a pressão arterial depende exclusivamente da constante de Planck da física quântica."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: pela analogia hemodinâmica da Lei de Ohm (U = R · i), o gradiente de pressão perfusional (Δ P ≈ PAM) é o produto do fluxo volumétrico (Débito Cardíaco, DC) pela resistência global ao escoamento (Resistência Vascular Periférica, RVP); se o débito subir ou as arteríolas sofrerem vasoconstrição (↑ RVP), a pressão arterial média eleva-se proporcionalmente.",
+        "B": "Incorreta: o aumento do débito cardíaco eleva a pressão arterial e não a reduz.",
+        "C": "Incorreta: ρ · g · h é a equação da pressão hidrostática decorrente do peso da coluna líquida (Aula 4), não refletindo a equação motriz do circuito dinâmico.",
+        "D": "Incorreta: E = h · f é a equação de Planck para energia de fótons (Aula 5)."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "5",
+          "28",
+          "31"
+        ],
+        "fundamentacao": "Tópico 5 (Biofísica da Circulação Sanguínea), Questões 28 e 31.",
+        "trechos_apoio": [
+          "28. Defina pressão arterial e explique os fatores que influenciam seus valores. / 31. Explique a relação entre débito cardíaco, pressão arterial e resistência periférica."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q019",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 19,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "A Lei de Hagen-Poiseuille e a Resistência Arteriolar",
+      "enunciado": "As Questões 29 e 30 exploram a Lei de Hagen-Poiseuille (Q = (π Δ P r⁴)/(8 η L)) no sistema vascular. Por que as alterações de diâmetro nas arteríolas exercem um impacto tão preponderante sobre a resistência vascular e o controle da pressão arterial?",
+      "alternativas": {
+        "A": "Porque a resistência vascular ao fluxo laminar é inversamente proporcional à quarta potência do raio (R ∝ (1)/(r⁴)), de modo que pequenas variações no calibre por vasoconstrição ou vasodilatação geram modificações exponenciais na resistência e no fluxo.",
+        "B": "Porque as arteríolas possuem maior comprimento anatômico do que todas as artérias e capilares somados.",
+        "C": "Porque o sangue perde a viscosidade ao penetrar nas arteríolas, tornando-se um fluido de densidade nula.",
+        "D": "Porque a musculatura lisa arteriolar emite feixes colimados de laser que aumentam a pressão do vaso."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na Lei de Poiseuille, a resistência hidráulica é proporcional a (1)/(r⁴); portanto, se uma arteríola reduz seu raio à metade (50% de constrição), sua resistência vascular periférica aumenta 16 vezes (2⁴), o que torna esses microvasos musculares as principais unidades reguladoras da resistência periférica total e da pressão arterial sistêmica.",
+        "B": "Incorreta: o comprimento vascular total é dominado pela malha capilar (~100.000 km) e permanece praticamente fixo no adulto, não sendo a variável de controle dinâmico.",
+        "C": "Incorreta: o sangue permanece viscoso, com aumento relativo do atrito nos pequenos calibres.",
+        "D": "Incorreta: contrações vasculares são mecânicas e decorrem de filamentos de actina e miosina ativados por cálcio, sem emissão de luz laser."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "5",
+          "29",
+          "30"
+        ],
+        "fundamentacao": "Tópico 5 (Biofísica da Circulação Sanguínea), Questões 29 e 30.",
+        "trechos_apoio": [
+          "29. Explique a Lei de Poiseuille e sua importância para o entendimento da circulação sanguínea. / 30. Descreva como o diâmetro dos vasos influencia a resistência vascular."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q020",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 20,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Viscosidade Sanguínea, Hematócrito e Implicações Clínicas",
+      "enunciado": "A Questão 33 indaga sobre o papel da viscosidade sanguínea (η) na dinâmica circulatória. Qual fator celular é o principal determinante da viscosidade do sangue e qual a repercussão clínica de uma elevação excessiva desse parâmetro (como na policitemia vera)?",
+      "alternativas": {
+        "A": "A concentração plasmática de sódio livre, que torna o sangue mais volátil que a água pura.",
+        "B": "A porcentagem volumétrica de eritrócitos (hematócrito); um aumento acentuado do hematócrito eleva a viscosidade e o atrito interno entre as lâminas de fluxo, aumentando a resistência vascular e a sobrecarga de trabalho cardíaco, predispondo à estase e à formação de trombos.",
+        "C": "A quantidade de ar alveolar dissolvido nos leucócitos polimorfonucleares.",
+        "D": "A espessura da túnica íntima da veia safena magna dos membros inferiores."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o sódio dita a osmolaridade plasmática extracelular, mas a viscosidade reológica do sangue total depende principalmente da fração de células figuradas suspensas.",
+        "B": "Correta: o hematócrito é o elemento crítico da viscosidade macroscópica sanguínea; quando ele sobe expressivamente (hiperviscosidade na policitemia vera ou desidratação severa), a resistência vascular eleva-se pela Lei de Poiseuille (R ∝ η), forçando o ventrículo a exercer maior pressão sistólica e reduzindo a velocidade microcirculatória, o que favorece eventos tromboembólicos.",
+        "C": "Incorreta: leucócitos não transportam ar livre gasoso em seu interior.",
+        "D": "Incorreta: a espessura da parede da safena afeta a complacência venosa, e não o coeficiente intrínseco de viscosidade reológica do sangue fluido."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "5",
+          "33"
+        ],
+        "fundamentacao": "Tópico 5 (Biofísica da Circulação Sanguínea), Questão 33.",
+        "trechos_apoio": [
+          "33. Explique a importância da viscosidade sanguínea para a circulação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q021",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 21,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Escoamento Laminar versus Turbulento e Ruídos Cardiovasculares",
+      "enunciado": "A Questão 32 do estudo dirigido aborda os tipos de escoamento sanguíneo nos vasos. Qual é a diferença biofísica entre o fluxo laminar e o fluxo turbulento, e como essa transição se relaciona com os ruídos auscultados no exame físico (sopros)?",
+      "alternativas": {
+        "A": "O fluxo laminar é caótico e barulhento; o fluxo turbulento é silencioso e desliza em camadas concêntricas sem atrito.",
+        "B": "No fluxo laminar, o sangue desliza em camadas cilíndricas paralelas e concêntricas (com velocidade máxima no eixo central do vaso), sendo silencioso; no fluxo turbulento, as lâminas se desorganizam em turbilhões transversais caóticos, gerando vibrações audíveis percebidas como sopros ou ruídos de Korotkoff.",
+        "C": "O fluxo turbulento só ocorre quando a temperatura corporal atinge 0 °C.",
+        "D": "O fluxo laminar transporta apenas linfa e o turbulento transporta apenas plaquetas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte totalmente as propriedades acústicas e hidrodinâmicas dos regimes de fluxo.",
+        "B": "Correta: no fluxo laminar as linhas de corrente são organizadas, o perfil de velocidades é parabólico e não há choque transversal entre camadas, sendo inaudível; quando a velocidade crítica é ultrapassada ou há estenose (elevando o Número de Reynolds), o escoamento torna-se turbulento, dissipando energia cinética em ondas sonoras acústicas (sopros estenóticos e ruídos na aferição da pressão).",
+        "C": "Incorreta: turbulência independe de congelamento criogênico e ocorre sob velocidades elevadas, estenoses ou baixa viscosidade em temperatura corpórea normal.",
+        "D": "Incorreta: ambos os tipos de escoamento ocorrem com sangue total no interior de artérias, veias e cavidades cardíacas."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "5",
+          "32"
+        ],
+        "fundamentacao": "Tópico 5 (Biofísica da Circulação Sanguínea), Questão 32.",
+        "trechos_apoio": [
+          "32. Diferencie fluxo laminar e fluxo turbulento e relacione-os aos ruídos auscultados no sistema cardiovascular."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q022",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 22,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Elasticidade Arterial e Amortecimento Pressórico",
+      "enunciado": "A Questão 34 analisa o papel da elasticidade arterial na dinâmica da circulação sistêmica. Qual função biofísica primordial é desempenhada pelas artérias elásticas (como a aorta) ao receberem a onda de ejeção do ventrículo esquerdo?",
+      "alternativas": {
+        "A": "Elas se comportam como canos de ferro rígidos para acelerar a queda da pressão diastólica a zero.",
+        "B": "Elas se distendem durante a sístole acumulando energia elástica potencial e retraem-se elasticamente durante a diástole, amortecendo os picos sistólicos lesivos e convertendo o fluxo cardíaco pulsátil intermitente em um fluxo contínuo para a microcirculação periférica.",
+        "C": "Elas realizam difusão simples de oxigênio diretamente para o miocárdio sem necessidade de coronárias.",
+        "D": "Elas filtram os eritrócitos por centrifugação hidrostática para reduzir o hematócrito."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: rigidez aórtica extrema é uma condição patológica (envelhecimento/aterosclerose) que sobrecarrega o coração e causa picos hipertensivos.",
+        "B": "Correta: descreve a propriedade biofísica de complacência/reservatório elástico arterial (mecanismo Windkessel): a expansão elástica sistólica poupa a parede dos vasos distais do estresse de cisalhamento excessivo e a retração diastólica empurra o sangue adiante durante o relaxamento ventricular, sustentando a pressão diastólica e a perfusão capilar.",
+        "C": "Incorreta: grandes artérias elásticas têm paredes espessas nutridas por vasa vasorum, não realizando difusão direta para a massa miocárdica.",
+        "D": "Incorreta: as artérias não atuam como centrífugas e não realizam separação mecânica de eritrócitos."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "5",
+          "34"
+        ],
+        "fundamentacao": "Tópico 5 (Biofísica da Circulação Sanguínea), Questão 34.",
+        "trechos_apoio": [
+          "34. Discuta a importância da elasticidade arterial para a manutenção do fluxo sanguíneo contínuo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q023",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 23,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Classificação Básica das Ondas e Meios de Propagação",
+      "enunciado": "O Módulo 6 do estudo dirigido introduz os fenômenos ondulatórios aplicados à área biomédica (Questão 35). Qual critério biofísico diferencia uma onda mecânica de uma onda eletromagnética quanto à necessidade de um meio material?",
+      "alternativas": {
+        "A": "Ondas mecânicas propagam-se livremente no vácuo interestelar, enquanto as eletromagnéticas exigem tecidos sólidos densos.",
+        "B": "Ondas mecânicas (como o som e o ultrassom) consistem em oscilações periódicas da matéria e exigem obrigatoriamente um meio material elástico para se propagarem; ondas eletromagnéticas (como raio X e luz) são perturbações auto-sustentadas de campos eletromagnéticos que se propagam tanto no vácuo quanto em meios transparentes.",
+        "C": "Ambas necessitam exclusivamente de fios condutores de cobre para transmitir qualquer tipo de energia.",
+        "D": "Ondas eletromagnéticas transportam massa sólida visível e ondas mecânicas transportam elétrons livres."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o som mecânico não se propaga no vácuo devido à ausência de moléculas para colidirem e transmitirem a perturbação.",
+        "B": "Correta: define a distinção física elementar: ondas mecânicas transmitem deformações elásticas de partículas materiais adjacentes (impossíveis no vácuo); ondas eletromagnéticas são sustentadas pelas equações de Maxwell entre campos elétricos e magnéticos variantes, atingindo a velocidade máxima c ≈ 3 × 10⁸ m/s no vácuo.",
+        "C": "Incorreta: propagação de ondas não se limita a fios metálicos condutores.",
+        "D": "Incorreta: ondas transmitem energia e momento linear sem transporte acumulativo líquido de matéria."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "35"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 35.",
+        "trechos_apoio": [
+          "35. Diferencie ondas mecânicas de ondas eletromagnéticas, exemplificando aplicações biomédicas de cada uma."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q024",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 24,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Parâmetros Ondulatórios Fundamentais (v = λ · f)",
+      "enunciado": "A Questão 36 solicita a definição dos parâmetros fundamentais de uma onda. Qual relação matemática une a velocidade de propagação (v), o comprimento de onda (λ) e a frequência (f), e o que expressa o período (T)?",
+      "alternativas": {
+        "A": "v = λ · f, sendo o período T = (1)/(f) o tempo necessário para que um ciclo completo da onda seja executado por uma partícula ou campo oscilante.",
+        "B": "v = (f)/(λ⁴), sendo o período a distância em metros entre dois vales sucessivos.",
+        "C": "v = ρ · g · h, sendo o período o produto da pressão pela constante elástica da artéria.",
+        "D": "v = h · f, sendo o período a energia expressa em elétron-volts do fóton."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a equação fundamental da ondulatória é v = λ · f; a frequência f mede o número de oscilações por segundo (Hz) e o período T = 1/f representa a duração temporal de um ciclo periódico completo.",
+        "B": "Incorreta: o comprimento de onda λ é a distância espacial entre cristas sucessivas, e não a definição do período temporal.",
+        "C": "Incorreta: essa é a fórmula da pressão hidrostática estática de líquidos corporais (Aula 4).",
+        "D": "Incorreta: E = h · f é a equação de quantização da energia do fóton de Planck (Aula 5)."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "36"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 36.",
+        "trechos_apoio": [
+          "36. Defina comprimento de onda, frequência, período e amplitude de uma onda."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q025",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 25,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Amplitude Ondulatória e Intensidade Energética",
+      "enunciado": "No estudo dos sinais biológicos e equipamentos hospitalares (Questão 36 e 37), o que representa a amplitude de uma onda e de que maneira ela se relaciona com a intensidade ou energia transportada?",
+      "alternativas": {
+        "A": "A amplitude é a velocidade com que a onda viaja no ar, não guardando relação com a energia.",
+        "B": "A amplitude é o deslocamento máximo da oscilação a partir da posição de equilíbrio basal; a intensidade e a energia transportada pela onda são diretamente proporcionais ao quadrado da amplitude (I ∝ A²).",
+        "C": "A amplitude mede a quantidade de cromóforos absorvedores presentes na membrana celular.",
+        "D": "A amplitude é sempre nula em ondas mecânicas longitudinais sonoras."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a velocidade é uma propriedade física determinada pelo meio material de propagação e não pela amplitude do sinal.",
+        "B": "Correta: a amplitude reflete a magnitude máxima da perturbação periódica (seja voltagem em um ECG/EMG, pressão acústica em decibéis ou intensidade de campo elétrico); na física das ondas, o fluxo de energia por unidade de área (intensidade) é proporcional ao quadrado da amplitude.",
+        "C": "Incorreta: cromóforos são pigmentos moleculares ópticos, conceito distinto do parâmetro de amplitude geométrica ondulatória.",
+        "D": "Incorreta: ondas mecânicas sonoras longitudinais possuem amplitude definida pela oscilação de pressão mecânica em torno da média."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "36"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 36.",
+        "trechos_apoio": [
+          "36. Defina comprimento de onda, frequência, período e amplitude de uma onda."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q026",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 26,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Fenômeno da Difração e Limite de Resolução Óptica",
+      "enunciado": "A Questão 38 solicita a explicação dos fenômenos de reflexão, refração, difração e interferência em instrumentos biomédicos. Em microscópios ópticos, o que caracteriza a difração e por que ela impõe um limite físico intransponível na resolução de imagens de estruturas subcelulares?",
+      "alternativas": {
+        "A": "A difração é a perda irreversível de velocidade da luz que ocorre apenas quando os fótons atravessam água destilada.",
+        "B": "A difração é a capacidade da onda de contornar obstáculos ou aberturas com dimensões comparáveis ao seu comprimento de onda; ela dispersa os raios luminosos ao passarem pelas lentes e fendas, criando padrões de manchas de Airy que impedem distinguir detalhes menores que aproximadamente a metade do comprimento de onda da luz utilizada (Limite de Difração de Abbe).",
+        "C": "A difração transforma ondas luminosas em elétrons pesados que queimam a lâmina histológica.",
+        "D": "A difração só se manifesta em espelhos planos perfeitos em ângulos de incidência iguais a zero."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: mudança de velocidade em meios materiais refrativos caracteriza a refração e não a difração.",
+        "B": "Correta: pela ótica física ondulatória, quando uma onda luminosa passa por aberturas ou bordas de diâmetro próximo a λ, ocorre espalhamento angular e interferência (difração); no microscópio óptico comum, isso estabelece o limite de resolução angular/espacial de Abbe (~200 nm para luz visível), demandando microscopia eletrônica para resolução atômica.",
+        "C": "Incorreta: difração é um espalhamento espacial de frentes de onda, sem transmutação de fótons em partículas com massa.",
+        "D": "Incorreta: espelhos planos operam pela lei da reflexão especular regular geométrica."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "38"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 38.",
+        "trechos_apoio": [
+          "38. Explique os fenômenos de reflexão, refração, difração e interferência, relacionando-os aos equipamentos biomédicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q027",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 27,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Interferência Construtiva versus Destrutiva",
+      "enunciado": "Quando duas ondas com a mesma frequência e comprimento de onda se superpõem em uma mesma região do espaço (Questão 38), manifesta-se o fenômeno da interferência. Como se diferenciam a interferência construtiva e a destrutiva?",
+      "alternativas": {
+        "A": "Na construtiva, as ondas chegam em fase (pico com pico), somando suas amplitudes e resultando em uma onda de maior intensidade; na destrutiva, as ondas chegam em oposição de fase (pico com vale), subtraindo-se e podendo se anular mutuamente.",
+        "B": "Na construtiva a frequência cai a zero; na destrutiva o comprimento de onda duplica.",
+        "C": "A interferência destrutiva quebra os átomos de DNA por ionização molecular.",
+        "D": "A interferência construtiva ocorre exclusivamente em condutores elétricos de alumínio."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o Princípio da Superposição linear estabelece que se duas ondas encontram-se em concordância de fase (Δ φ = 0, 2π), suas amplitudes somam-se (interferência construtiva); se estiverem em oposição de fase (Δ φ = π), há cancelamento parcial ou total das amplitudes (interferência destrutiva), base física usada em canceladores acústicos de ruído e tomógrafos de coerência óptica.",
+        "B": "Incorreta: frequências e comprimentos de onda de cada trem de onda permanecem inalterados no meio durante a superposição linear.",
+        "C": "Incorreta: interferência é recombinação mecânica ou eletromagnética geométrica clássica, não desencadeando ionização nuclear.",
+        "D": "Incorreta: a superposição de ondas ocorre em fluidos, no ar, no vácuo e em tecidos vivos."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "38"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 38.",
+        "trechos_apoio": [
+          "38. Explique os fenômenos de reflexão, refração, difração e interferência, relacionando-os aos equipamentos biomédicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q028",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 28,
+      "tema": "Fenômenos Ondulatórios Aplicados à Saúde",
+      "subtema": "Efeitos Biológicos das Radiações Não Ionizantes vs. Ionizantes",
+      "enunciado": "A Questão 40 do estudo dirigido exige a análise comparativa entre as radiações ionizantes e não ionizantes. Qual parâmetro biofísico intrínseco dita se uma onda do espectro eletromagnético possui potencial para ejetar elétrons dos átomos dos tecidos humanos?",
+      "alternativas": {
+        "A": "A intensidade em lúmens da lâmpada da sala de exame.",
+        "B": "A energia individual do fóton (E = h · f); se a frequência for suficientemente alta (como nos raios X e gama), a energia do quantum ultrapassa a energia de ligação dos elétrons nas órbitas moleculares (~10 a 12 eV), transformando o átomo em íon e quebrando ligações químicas.",
+        "C": "O volume de sangue do paciente medido pelo método de diluição por corante.",
+        "D": "A pressão atmosférica na altitude do laboratório de análises clínicas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o fluxo luminoso em lúmens mede a percepção visual fotométrica humana da luz visível, que é estritamente não ionizante.",
+        "B": "Correta: o limiar da ionização depende da energia do fóton unitário (E = h · f); frequências a partir do ultravioleta extremo, raios X e raios gama superam as energias de ionização atômica (~12 eV), conseguindo ejetar elétrons, formar radicais livres e romper o esqueleto covalente de fosfodiéster do DNA.",
+        "C": "Incorreta: volemia e pressão barométrica não alteram a frequência quântica ou a natureza ionizante da radiação eletromagnética incidente.",
+        "D": "Incorreta: volemia e pressão barométrica não alteram a frequência quântica ou a natureza ionizante da radiação eletromagnética incidente."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "6",
+          "40"
+        ],
+        "fundamentacao": "Tópico 6 (Fenômenos Ondulatórios), Questão 40.",
+        "trechos_apoio": [
+          "40. Discuta os efeitos biológicos das radiações ionizantes e não ionizantes nos tecidos vivos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q029",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 29,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Princípio do Ultrassom e Faixa de Frequência Diagnóstica",
+      "enunciado": "O Módulo 7 do estudo dirigido aborda a física do ultrassom (Questões 41 e 42). O que define o som como ultrassom e em qual faixa de frequência opera a ultrassonografia diagnóstica clínica convencional?",
+      "alternativas": {
+        "A": "Sons com frequência abaixo de 20 Hz, inaudíveis aos humanos.",
+        "B": "Ondas mecânicas sonoras longitudinais com frequências superiores ao limite auditivo humano máximo (> 20.000 Hz ou 20 kHz); na prática diagnóstica médica, operam habitualmente na faixa de 1 MHz a 20 MHz (megahertz).",
+        "C": "Ondas de rádio de 100 kHz que transmitem música estéreo para o cérebro.",
+        "D": "Feixes de radiação gama colimada de 1000 GHz para matar bactérias."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: frequências abaixo de 20 Hz definem os infrassons.",
+        "B": "Correta: o espectro audível humano vai de 20 Hz a 20.000 Hz; acima de 20 kHz temos o ultrassom; os aparelhos diagnósticos utilizam frequências muito superiores (1 a 20 MHz) para obter comprimentos de onda submilimétricos nos tecidos (λ = v/f), permitindo a resolução de pequenas estruturas anatômicas.",
+        "C": "Incorreta: ultrassom é onda mecânica de pressão elástica e não onda eletromagnética de radiofrequência.",
+        "D": "Incorreta: radiação gama pertence ao espectro nuclear ionizante de altíssima frequência, sem relação com transdutores acústicos de ultrassom."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "41",
+          "42"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questões 41 e 42.",
+        "trechos_apoio": [
+          "41. Defina ultrassom e explique o princípio físico utilizado na ultrassonografia. / 42. Explique como a frequência da onda ultrassônica influencia a resolução e a profundidade de penetração da imagem."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q030",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 30,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "O Compromisso Resolução Espacial versus Penetração Tecidual",
+      "enunciado": "A Questão 42 explora a relação crítica entre frequência, profundidade de penetração e resolução da imagem ecográfica. O que ocorre quando um biomédico seleciona um transdutor de alta frequência (ex.: 12 a 15 MHz) para examinar um paciente?",
+      "alternativas": {
+        "A": "O feixe ganha penetração profunda para examinar fígados em pacientes obesos, mas perde toda a resolução.",
+        "B": "A resolução espacial da imagem melhora significativamente (comprimento de onda λ menor), mas a profundidade de penetração diminui drasticamente devido à maior atenuação e absorção acústica nos tecidos superficiais.",
+        "C": "A onda se transforma em radiação ionizante provocando mutação de DNA.",
+        "D": "A velocidade do som dobra nos tecidos moles, subindo para 3080 m/s."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: frequências altas sofrem atenuação severa e não penetram órgãos profundos; o abdome requer baixas frequências (2 a 5 MHz).",
+        "B": "Correta: existe uma correlação biofísica inversa na ultrassonografia: quanto maior a frequência (f), menor o comprimento de onda (λ = v/f), o que aprimora a resolução axial de detalhes; em contrapartida, a taxa de atenuação acústica tecidual é proporcional à frequência, impedindo que o sinal alcance planos anatômicos profundos (indicado para tireoide, vasos e pele).",
+        "C": "Incorreta: o ultrassom é uma onda de pressão mecânica não ionizante em qualquer faixa de frequência médica.",
+        "D": "Incorreta: a velocidade do som depende das propriedades elásticas e da densidade do meio (média de ~1540 m/s em tecidos moles), não sendo duplicada pela frequência da fonte."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "42",
+          "46"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questões 42 e 46.",
+        "trechos_apoio": [
+          "42. Explique como a frequência da onda ultrassônica influencia a resolução e a profundidade de penetração da imagem. / 46. Diferencie absorção, atenuação e dispersão da onda ultrassônica nos tecidos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q031",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 31,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "O Efeito Piezoelétrico Direto e Inverso no Transdutor",
+      "enunciado": "As Questões 43 e 44 do estudo dirigido detalham o funcionamento dos cristais piezoelétricos no transdutor ultrassônico. Qual a distinção funcional entre o efeito piezoelétrico inverso e o efeito piezoelétrico direto durante o ciclo de aquisição da imagem?",
+      "alternativas": {
+        "A": "O inverso quebra as moléculas de água; o direto coagula o sangue carotídeo.",
+        "B": "O efeito inverso converte pulsos de voltagem elétrica aplicados ao cristal em deformações mecânicas vibratórias que emitem o feixe de ultrassom; o efeito direto converte a pressão mecânica dos ecos refletidos que retornam do corpo em pulsos elétricos decodificados pelo computador do aparelho.",
+        "C": "O efeito direto ocorre exclusivamente em tubos de vácuo sem presença de cristais.",
+        "D": "Ambos emitem elétrons beta para aquecer a pele por convecção térmica direta."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o efeito piezoelétrico diagnóstico opera em regimes elásticos que preservam a integridade molecular e histológica.",
+        "B": "Correta: na emissão (efeito inverso), um sinal elétrico periódico faz a cerâmica (PZT) oscilar elasticamente gerando ondas de som de alta frequência; na recepção (efeito direto), os ecos mecânicos comprimem o cristal, induzindo polarização elétrica em suas faces, gerando os milivolts que formam a escala de cinzas da imagem no monitor.",
+        "C": "Incorreta: cristais piezoelétricos (como titanato zirconato de chumbo) são os elementos sólidos fundamentais do transdutor.",
+        "D": "Incorreta: transdutores acústicos não emitem partículas nucleares beta."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "43",
+          "44"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questões 43 e 44.",
+        "trechos_apoio": [
+          "43. Descreva o funcionamento básico de um transdutor ultrassônico. / 44. Explique o efeito piezoelétrico e sua importância para a produção e detecção de ondas ultrassônicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q032",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 32,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Impedância Acústica (Z = ρ · v) e Geração de Ecos",
+      "enunciado": "A Questão 45 aborda a física da formação de ecos nos limites anatômicos. Como a impedância acústica (Z = ρ · v) determina a intensidade com que uma onda ultrassônica é refletida ou transmitida na interface entre dois tecidos adjacentes?",
+      "alternativas": {
+        "A": "A reflexão ocorre somente se as duas estruturas tiverem exatamente a mesma impedância acústica (Z₁ = Z₂).",
+        "B": "A fração de energia acústica refletida depende da diferença (descontinuidade) de impedância entre os dois meios; quanto maior a diferença entre Z₁ e Z₂, maior é a intensidade do eco refletido de volta para o transdutor.",
+        "C": "A impedância acústica mede a resistência arterial contra o fluxo laminar de Poiseuille.",
+        "D": "Em meios com impedâncias acústicas distintas, a velocidade da luz anula o feixe mecânico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: se as impedâncias forem idênticas (Z₁ = Z₂), o coeficiente de reflexão é zero e 100% da onda é transmitida sem gerar eco.",
+        "B": "Correta: o coeficiente de reflexão de pressão é dado por R = (Z₂ - Z₁)/(Z₂ + Z₁); portanto, a geração de ecos brilhantes (hiperecoicos) nas fronteiras teciduais exige um salto na densidade ou na velocidade acústica entre tecidos vizinhos.",
+        "C": "Incorreta: a resistência arterial hemodinâmica é calculada pela relação entre pressão e débito cardíaco (Aula 4), conceito distinto da impedância acústica tecidual (Z).",
+        "D": "Incorreta: o ultrassom é governado pelas leis da acústica mecânica nos tecidos biológicos, e não pela velocidade da luz no vácuo."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "45"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 45.",
+        "trechos_apoio": [
+          "45. Explique como ocorre a reflexão das ondas ultrassônicas nos diferentes tecidos e sua relação com a formação da imagem."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q033",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 33,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "A Interface Osso-Tecido Mole e a Sombra Acústica Posterior",
+      "enunciado": "O osso cortical possui impedância acústica muito superior à dos tecidos moles circundantes (como músculo e gordura). Qual padrão de imagem ecográfica surge na tela abaixo da superfície óssea ou de um cálculo biliar denso?",
+      "alternativas": {
+        "A": "Imagem intensamente hipoecoica com reforço acústico brilhante no fundo da tela.",
+        "B": "Uma interface hiperecoica muito brilhante na superfície de transição devido à reflexão quase total do feixe, seguida por uma sombra acústica posterior (área escura/anecoica), pois pouca ou nenhuma energia acústica consegue ser transmitida para as estruturas situadas atrás do osso.",
+        "C": "A conversão da imagem em cores com visualização imediata do DNA bacteriano.",
+        "D": "A tela entra em combustão fototérmica instantânea de 100 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: reforço acústico posterior ocorre após estruturas líquidas anecoicas de baixa atenuação (como cistos simples ou bexiga cheia), e não atrás de osso denso.",
+        "B": "Correta: a enorme descontinuidade de impedância entre tecido mole e osso/cálculo reflete a maior parte da onda de som e absorve o restante com alta atenuação; quase nenhuma onda atinge planos anatômicos mais profundos, formando a clássica faixa preta de ausência de ecos denominada \"sombra acústica posterior\".",
+        "C": "Incorreta: exames de ultrassom anatômico em escala de cinzas não ampliam até a escala molecular de ácidos nucleicos.",
+        "D": "Incorreta: a física do diagnóstico por ultrassom opera em potências ultrabaixas seguras que não queimam equipamentos nem tecidos."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "45",
+          "46"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questões 45 e 46.",
+        "trechos_apoio": [
+          "45. Explique como ocorre a reflexão (...) 46. Diferencie absorção, atenuação e dispersão da onda ultrassônica nos tecidos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q034",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 34,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Atenuação, Absorção Térmica e Dispersão (Scattering)",
+      "enunciado": "À medida que a onda de ultrassom viaja pelas camadas teciduais, sua amplitude e intensidade diminuem progressivamente (Questão 46). Quais são os três mecanismos biofísicos que compõem essa atenuação acústica total?",
+      "alternativas": {
+        "A": "Aceleração estocástica de nêutrons, fissão fria e colimação de Zernike.",
+        "B": "Absorção (conversão direta da energia mecânica em calor tecidual por viscosidade e relaxação molecular), Reflexão (retorno de parte da onda nas interfaces) e Dispersão ou Scattering (espalhamento da energia em múltiplas direções ao interagir com refletores microscópicos menores que o feixe, como eritrócitos e parênquimas celulares).",
+        "C": "Convecção hipotalâmica, vasoconstrição simpática e sudorese ácida.",
+        "D": "Anapirexia celular, crioterapia por nitrogênio e evaporação de colágeno."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: termos de física quântica e óptica de aberrometria sem relação com a mecânica acústica tecidual.",
+        "B": "Correta: atenuação é a redução da intensidade da onda ao longo da profundidade; é a soma da absorção viscosa (transformada em calor térmico tecidual), reflexões nas interfaces anatômicas e dispersão difusa (scattering) causada pelas microestruturas teciduais celulares, que gera a ecotextura característica dos órgãos.",
+        "C": "Incorreta: reúnem mecanismos de termorregulação sistêmica (Aulas 1 e 3) e criogenia alheios à perda de intensidade do feixe ecográfico.",
+        "D": "Incorreta: reúnem mecanismos de termorregulação sistêmica (Aulas 1 e 3) e criogenia alheios à perda de intensidade do feixe ecográfico."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "46"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 46.",
+        "trechos_apoio": [
+          "46. Diferencie absorção, atenuação e dispersão da onda ultrassônica nos tecidos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q035",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 35,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Efeito Doppler e Análise Hemodinâmica do Fluxo",
+      "enunciado": "A Questão 47 explora o Efeito Doppler aplicado à ultrassonografia. Como o desvio de frequência do som refletido (Δ f) é utilizado para mensurar a velocidade e o sentido do fluxo de sangue nos vasos cardíacos e periféricos?",
+      "alternativas": {
+        "A": "O sangue emite luz vermelha quando está rápido e luz azul quando está lento pela Lei de Wien.",
+        "B": "Quando as hemácias em movimento se aproximam do transdutor, os ecos retornam com frequência maior que a emitida; quando se afastam, retornam com frequência menor; o aparelho processa essa diferença de frequência (Δ f = (2 f₀ v cosθ)/(c)) para calcular a velocidade e a direção do fluxo sanguíneo.",
+        "C": "O efeito Doppler mede a temperatura do sangue através de termografia infravermelha.",
+        "D": "As hemácias entram em colapso gravitacional e param completamente de circular durante o exame."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: no mapeamento Doppler colorido, o vermelho e o azul são convenções arbitrárias de codificação digital de direção (fluxo aproximando-se ou afastando-se do transdutor) e não radiação óptica de corpo negro de Wien.",
+        "B": "Correta: o desvio de frequência Doppler clássico é provocado pelo movimento dos refletores (eritrócitos): aproximação encurta o comprimento de onda aparente (aumentando a frequência percebida, Δ f > 0); o afastamento alonga o comprimento de onda aparente (reduzindo a frequência, Δ f < 0), permitindo traçar espectros de velocidade, laminaridade ou turbulência.",
+        "C": "Incorreta: o Doppler acústico mede ondas mecânicas sonoras e não radiação térmica infravermelha.",
+        "D": "Incorreta: o sangue mantém seu escoamento contínuo fisiológico sem retenção física pelo transdutor."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "47"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 47.",
+        "trechos_apoio": [
+          "47. Explique o princípio do efeito Doppler e suas aplicações na avaliação do fluxo sanguíneo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q036",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 36,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Modos de Exibição de Imagem (Modo A, Modo B e Modo M)",
+      "enunciado": "A Questão 48 do estudo dirigido diferencia os modos de exibição de imagem em ultrassom. Como se caracterizam operacionalmente o Modo B (Brightness) e o Modo M (Motion) na rotina clínica?",
+      "alternativas": {
+        "A": "Modo B exibe a imagem anatômica bidimensional em escala de cinzas onde o brilho do ponto representa a intensidade do eco; Modo M exibe o movimento de estruturas móveis (como valvas cardíacas e paredes ventriculares) ao longo do tempo em um gráfico unidimensional.",
+        "B": "Modo B mede a radiação ultravioleta da pele; Modo M mede o peso do paciente em quilogramas.",
+        "C": "Modo B é silencioso e o Modo M emite sons de sopros aórticos sintéticos em alto volume.",
+        "D": "Ambos consistem no registro de potenciais elétricos de ação de neurônios motores em repouso."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: no Modo B (brilho), uma matriz de transdutores gera uma fatia anatômica transversal 2D, em que cada eco é posicionado espacialmente com brilho proporcional à sua amplitude acústica; no Modo M (movimento), uma única linha acústica é repetidamente amostrada no tempo, gerando um traçado contínuo do deslocamento de estruturas dinâmicas, amplamente utilizado na ecocardiografia valvar e fetal.",
+        "B": "Incorreta: os modos ultrassônicos operam exclusivamente com ondas mecânicas acústicas sem radiação UV ou pesagem corporal.",
+        "C": "Incorreta: não se trata de síntese de áudio para sopros, mas de mapeamento gráfico e espacial de ecos.",
+        "D": "Incorreta: potenciais de ação de neurônios são captados por eletroneuromiografia e eletroencefalografia, e não por ultrassom."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "48"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 48.",
+        "trechos_apoio": [
+          "48. Diferencie modo A, modo B e modo M na formação da imagem ultrassonográfica."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q037",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 37,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Função do Gel Acoplador na Interface Acústica",
+      "enunciado": "A Questão 49 exige a justificativa física para o uso obrigatório do gel condutor durante o exame de ultrassom. O que ocorreria com o feixe ultrassônico se o exame fosse realizado com a pele seca e uma fina camada de ar interposta?",
+      "alternativas": {
+        "A": "O ar transmitiria o feixe perfeitamente porque tem densidade muito superior à da água e do músculo.",
+        "B": "Quase 100% da onda ultrassônica seria refletida imediatamente na interface transdutor-ar antes de penetrar no paciente, devido à drástica descontinuidade de impedância acústica entre a cerâmica do transdutor (Z ~ 30 × 10⁶ Rayls) e o ar (Z ~ 400 Rayls), tornando o exame inviável.",
+        "C": "O feixe ultrassônico se transformaria em chamas térmicas na pele do indivíduo.",
+        "D": "A pele absorveria o nitrogênio atmosférico para resfriar a epiderme a -196 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a densidade do ar é aproximadamente mil vezes menor que a dos tecidos moles.",
+        "B": "Correta: pela equação do coeficiente de reflexão (R = [(Z₂ - Z₁)/(Z₂ + Z₁)]²), a disparidade extrema de impedância entre o transdutor e o ar causa reflexão de mais de 99,9% da energia na superfície exterior do equipamento; o gel aquoso possui impedância próxima à dos tecidos moles (~1,5 × 10⁶ Rayls), eliminando a interface de ar e viabilizando a transmissão do feixe acústico para o corpo.",
+        "C": "Incorreta: reflexão em interface de ar não gera combustão espontânea.",
+        "D": "Incorreta: o ar ambiente atua como barreira acústica passiva e não como refrigerante de nitrogênio líquido."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "49"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 49.",
+        "trechos_apoio": [
+          "49. Explique por que o gel é utilizado durante a realização do exame de ultrassom e qual sua importância biofísica."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q038",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 38,
+      "tema": "Biofísica do Ultrassom",
+      "subtema": "Biossegurança e Efeitos Biológicos do Ultrassom",
+      "enunciado": "Embora o ultrassom diagnóstico seja considerado um método seguro e não ionizante, ele transfere energia mecânica para os tecidos. Quais são os dois principais efeitos biofísicos potenciais monitorados pelos índices térmico (TI) e mecânico (MI) no aparelho?",
+      "alternativas": {
+        "A": "Mutações estocásticas por quebra atômica de DNA e geração de raios gama endógenos.",
+        "B": "Efeito Térmico (aquecimento tecidual decorrente da absorção da energia acústica) e Efeito Não Térmico/Mecânico (principalmente a cavitação, que é a formação e oscilação de microbolhas de gás nos fluidos corporais).",
+        "C": "Congelamento tecidual espontâneo e desacoplamento do termostato hipotalâmico.",
+        "D": "Deslocamento de ossos longos por empuxo hidrostático antigravitacional."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o ultrassom utiliza ondas mecânicas sonoras não ionizantes, não provocando ejeção de elétrons ou emissão de raios gama.",
+        "B": "Correta: os riscos biofísicos do ultrassom dividem-se em: 1. Efeitos térmicos (dissipação de energia absorvida em calor, quantificada pelo Índice Térmico - TI, crítico em obstetrícia); e 2. Efeitos mecânicos (cavitação estável ou transitória e estresse de cisalhamento em microbolhas gasosas, quantificados pelo Índice Mecânico - MI), o que exige operação sob o princípio de prudência ALARA (As Low As Reasonably Achievable).",
+        "C": "Incorreta: a energia mecânica absorvida converte-se em calor (e não em frio criogênico) e não danifica o termostato encefálico sob níveis diagnósticos.",
+        "D": "Incorreta: potências diagnósticas são da ordem de miliwatts por centímetro quadrado, sem força mecânica para luxar esqueletos ósseos."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "7",
+          "41",
+          "8",
+          "50"
+        ],
+        "fundamentacao": "Tópico 7 (Biofísica do Ultrassom), Questão 41; Tópico 8, Questão 50.",
+        "trechos_apoio": [
+          "41. (...) princípio físico utilizado na ultrassonografia. / 50. Como os princípios da Biofísica integram os métodos diagnósticos e terapêuticos na prática biomédica?"
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q039",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 39,
+      "tema": "Integração e Aplicação Interdisciplinar",
+      "subtema": "O Princípio ALARA na Prática Diagnóstica Biomédica",
+      "enunciado": "No exercício profissional do biomédico que atua com radiações e tecnologias médicas de imagem (Módulo 8, Questão 50), o que estabelece o princípio ético e técnico de radioproteção denominado ALARA (As Low As Reasonably Achievable)?",
+      "alternativas": {
+        "A": "A regra de que a dose de radiação aplicada deve ser sempre a máxima suportada antes de o paciente desmaiar.",
+        "B": "O princípio segundo o qual todas as exposições a agentes diagnósticos energéticos (radiações ionizantes, lasers e até potências de ultrassom) devem ser mantidas tão baixas quanto razoavelmente exequíveis, conciliando a qualidade indispensável da informação diagnóstica com a minimização de riscos biológicos.",
+        "C": "A proibição definitiva do uso de qualquer tipo de onda eletromagnética em hospitais.",
+        "D": "A imposição de que todos os pacientes permaneçam em jejum de 72 horas antes de aferir a pressão arterial."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o princípio ALARA visa exatamente ao oposto: reduzir a exposição e a dose ao menor patamar seguro viável.",
+        "B": "Correta: o princípio ALARA norteia a biossegurança biomédica: preconiza otimização dos protocolos para utilizar o menor tempo de exposição, maior distância e blindagem adequadas, bem como a menor dosimetria necessária para garantir o laudo diagnóstico fidedigno, prevenindo efeitos determinísticos e reduzindo a probabilidade de efeitos estocásticos.",
+        "C": "Incorreta: radiações eletromagnéticas são ferramentas insubstituíveis em radiografias, tomografias, ressonâncias e fototerapias.",
+        "D": "Incorreta: o princípio ALARA destina-se à segurança radiológica e controle de energia das ondas diagnósticas, não ao manejo dietético da esfigmomanometria."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "8",
+          "50"
+        ],
+        "fundamentacao": "Tópico 8 (Integração e Aplicação Interdisciplinar), Questão 50.",
+        "trechos_apoio": [
+          "50. Analise um caso clínico ou método diagnóstico, explicando como os princípios da Biofísica integram a prática biomédica."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_estudo_dirigido_2026_2_q040",
+      "slide_id": "biofisica_estudo_dirigido_2026_2",
+      "slide_nome": "Estudo Dirigido - Biofísica 2026.2",
+      "arquivo_origem": "ED BIOFÍSICA 2026 2 (1)_260917_185651.pdf",
+      "numero": 40,
+      "tema": "Integração e Aplicação Interdisciplinar",
+      "subtema": "Síntese Global dos Fundamentos Biofísicos na Biomedicina",
+      "enunciado": "A Questão 50 do estudo dirigido propõe uma análise integrativa de como as leis físicas fundamentam as ciências biológicas. Assinale a alternativa que expressa corretamente a síntese dessa interdependência biofísica:",
+      "alternativas": {
+        "A": "Os sistemas vivos obedecem às leis da física: a termodinâmica explica a entropia celular e a termorregulação; a mecânica dos fluidos (Poiseuille, Bernoulli, Laplace e elasticidade) rege a pressão e o escoamento sanguíneo; e a ondulatória (espectro eletromagnético e acústica) viabiliza métodos terapêuticos e diagnósticos fundamentais como o ultrassom, os lasers e as radiações em saúde.",
+        "B": "A fisiologia celular e a medicina moderna independem de leis físicas, fundamentando-se exclusivamente em descrições anatômicas sem bases matemáticas ou de conservação de energia.",
+        "C": "Todas as doenças humanas decorrem unicamente da contaminação do sangue por ondas de rádio e Wi-Fi de baixa frequência.",
+        "D": "A pressão hidrostática arterial, a temperatura do hipotálamo e as imagens de ultrassom dependem exclusivamente da quebra nuclear de urânio enriquecido no fígado."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: resume perfeitamente toda a matriz curricular do Estudo Dirigido de Biofísica: os seres vivos são governados pela termodinâmica (energia livre de Gibbs, conservação, entropia e homeostase térmica hipotalâmica), pela física dos fluidos (calibre arteriolar de Poiseuille, velocidade de Bernoulli, tensão parietal de Laplace e amortecimento elétrico/hemodinâmico) e pela ondulatória física (transdução sensorial, física do laser, bioeletricidade e ecografia por ultrassom piezoelétrico).",
+        "B": "Incorreta: os processos biológicos são manifestações de princípios físicos e químicos integrados, cuja quantificação matemática e mecânica é essencial à prática biomédica.",
+        "C": "Incorreta: ondas de rádio e Wi-Fi são radiações não ionizantes que não representam causa universal de patologias somáticas.",
+        "D": "Incorreta: urânio não participa da bioquímica ou fisiologia humana normal."
+      },
+      "referencia": {
+        "apostila": "Estudo Dirigido - Biofísica 2026.2",
+        "paginas": [
+          "8",
+          "50",
+          "1",
+          "1",
+          "4"
+        ],
+        "fundamentacao": "Tópico 8 (Integração e Aplicação Interdisciplinar), Questão 50; Tópico 1, Questões 1 e 4.",
+        "trechos_apoio": [
+          "1. Defina Biofísica (...) / 4. (...) essencial para a compreensão dos métodos diagnósticos modernos. / 50. Analise um caso clínico ou método diagnóstico, explicando como os princípios da Biofísica integram a prática biomédica."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1350 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_aula_05_q001",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 1,
+      "tema": "Estrutura da Biofísica Médica Ondulatória",
+      "subtema": "Os Três Grandes Eixos da Interação Energética",
+      "enunciado": "O estudo dos fenômenos ondulatórios aplicados à área da saúde organiza-se em três eixos principais que interligam física e fisiologia clínica. De acordo com a apresentação inicial da apostila, quais são esses três pilares fundamentais?",
+      "alternativas": {
+        "A": "Radiação (Ondas Eletromagnéticas e Saúde), Lasers (Fototerapia e Interação Tecidual) e Bioeletricidade (Eletromiografia e Sinais).",
+        "B": "Radiação Gravitacional, Termorregulação Hipotalâmica e Hidrostática Venosa dos Membros Inferiores.",
+        "C": "Ultrassom Piezoelétrico, Cristalografia Molecular e Polinômios de Zernike de Alta Ordem.",
+        "D": "Emissão Térmica Infravermelha, Congelamento Criogênico e Efeito Windkessel Aórtico."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a apostila divide a biofísica médica ondulatória em três domínios centrais: 1. Radiação (ondas eletromagnéticas e seus impactos biológicos); 2. Lasers (propriedades fotônicas e mecanismos de interação tecidual); e 3. Bioeletricidade (sinais elétricos biológicos e eletromiografia).",
+        "B": "Incorreta: termorregulação e hidrostática são os temas das aulas 3 e 4, não compondo os eixos da aula 5.",
+        "C": "Incorreta: polinômios de Zernike pertencem à aula 6 (visão humana); a introdução da aula 5 não elenca cristalografia ou ondas gravitacionais.",
+        "D": "Incorreta: crioterapia (-196 °C) e efeito Windkessel são conceitos estudados nas aulas 3 e 4."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "RADIAÇÃO: Ondas Eletromagnéticas e Saúde / LASERS: Fototerapia e Interação Tecidual / BIOELETRICIDADE: Eletromiografia e Sinais\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q002",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 2,
+      "tema": "Espectro Eletromagnético e Energia",
+      "subtema": "A Equação Fundamental de Planck (E = h · f)",
+      "enunciado": "A física quântica estabelece que a energia carregada por um fóton depende exclusivamente de parâmetros ondulatórios específicos. Qual relação matemática rege a energia do fóton e qual parâmetro determina diretamente o seu potencial energético?",
+      "alternativas": {
+        "A": "E = m · c², dependendo unicamente da massa atômica em repouso da hemoglobina.",
+        "B": "E = h · f, estabelecendo que a energia (E) é diretamente proporcional à frequência (f) da onda eletromagnética, multiplicada pela constante de Planck (h).",
+        "C": "E = (P · R)/(h), demonstrando que a energia depende da tensão elástica na parede arterial.",
+        "D": "E = ρ · g · h, provando que a energia de uma onda depende da altura da coluna hidrostática de mercúrio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a equivalência massa-energia de Einstein (E = mc²) aplica-se à física relativística nuclear e não à quantização direta da energia fotônica de feixes eletromagnéticos cotidianos.",
+        "B": "Correta: a Equação de Planck (E = h · f) demonstra que a energia transportada por cada quantum de luz é diretamente proporcional à sua frequência; frequências maiores implicam energias fotônicas superiores.",
+        "C": "Incorreta: essa relação adapta a Lei de Laplace para tensão circunferencial vascular (Aula 4).",
+        "D": "Incorreta: essa é a equação da pressão hidrostática de fluidos estáticos (Aula 4)."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "A ENERGIA DEPENDE DA FREQUÊNCIA. E = h.f / Ondas Longas (Rádio, WiFi) → Baixa Energia / Ondas Curtas (Raios X, Gama) → Alta Energia\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q003",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 3,
+      "tema": "Espectro Eletromagnético e Energia",
+      "subtema": "Ondas Longas versus Ondas Curtas",
+      "enunciado": "Considerando a velocidade de propagação constante da luz no vácuo (c = λ · f), ondas com comprimentos de onda longos possuem frequências baixas, enquanto comprimentos de onda curtos associam-se a frequências altas. Com base nisso, como se comparam as ondas de rádio/Wi-Fi e os raios X/gama quanto à energia?",
+      "alternativas": {
+        "A": "Ondas de rádio e Wi-Fi são ondas longas de baixa frequência e, portanto, carregam baixa energia; Raios X e Gama são ondas curtas de altíssima frequência e, por isso, carregam alta energia.",
+        "B": "Ondas de rádio carregam energia infinitamente superior aos raios gama porque possuem comprimentos de onda de muitos metros.",
+        "C": "Ambas possuem rigorosamente a mesma energia, diferenciando-se apenas pelo meio material onde se propagam.",
+        "D": "Raios X são classificados como ondas mecânicas sonoras longitudinais de baixa energia."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: como a energia é proporcional à frequência (E = h · f) e inversamente proporcional ao comprimento de onda (λ), ondas longas (rádio/Wi-Fi) contêm baixa energia, ao passo que ondas ultracurtas (raios X e gama) apresentam altíssima frequência e extrema concentração energética por fóton.",
+        "B": "Incorreta: o comprimento de onda longo significa menor frequência e, consequentemente, menor energia por fóton.",
+        "C": "Incorreta: as radiações ocupam faixas espectrais com energias por quantum que variam por muitas ordens de magnitude.",
+        "D": "Incorreta: raios X são ondas eletromagnéticas transversais e não ondas sonoras mecânicas."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Ondas Longas (Rádio, WiFi) → Baixa Energia / Ondas Curtas (Raios X, Gama) → Alta Energia\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q004",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 4,
+      "tema": "Radiação Não Ionizante",
+      "subtema": "Efeito Biológico Térmico e Ausência de Quebra Genética",
+      "enunciado": "As radiações eletromagnéticas não ionizantes ocupam a porção de menor frequência do espectro. Qual é o efeito biofísico primário produzido por essas ondas nos tecidos biológicos e qual seu impacto na saúde?",
+      "alternativas": {
+        "A": "Produzem efeito puramente térmico (geração de calor por agitação molecular), não existindo danos genéticos diretos comprovados em condições normais de uso.",
+        "B": "Arrancam elétrons da fita dupla de DNA, desencadeando mutações cancerígenas imediatas.",
+        "C": "Provocam congelamento espontâneo do citoplasma a temperaturas próximas de -196 °C.",
+        "D": "Impedem a condução de impulsos nervosos por neutralizarem o potássio intracelular."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a radiação não ionizante não possui energia por quantum suficiente para ejetar elétrons dos átomos ou romper ligações covalentes químicas; sua interação tecidual dissipa-se predominantemente como calor (efeito térmico), sem mutagênese ou quebra direta comprovada de DNA.",
+        "B": "Incorreta: o rompimento de ligações químicas e ionização do DNA constituem o mecanismo patognomônico da radiação ionizante.",
+        "C": "Incorreta: ondas eletromagnéticas térmicas aquecem a matéria (vibração dielétrica/rotacional), não induzindo congelamento.",
+        "D": "Incorreta: radiações não ionizantes cotidianas não desintegram íons fisiológicos do organismo."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "NÃO IONIZANTE / Efeito: Térmico (Calor) / Exemplos: Rádio, WiFi, Infravermelho. / Saúde: Sem danos genéticos comprovados."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q005",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 5,
+      "tema": "Radiação Não Ionizante",
+      "subtema": "Exemplos Clínicos e Cotidianos",
+      "enunciado": "Assinale a alternativa que reúne exclusivamente exemplos de radiações classificadas no material didático como não ionizantes:",
+      "alternativas": {
+        "A": "Ondas de rádio, sinais de Wi-Fi e radiação infravermelha.",
+        "B": "Raios X diagnósticos, raios gama e radiação alfa.",
+        "C": "Raios cósmicos primários e nêutrons de fissão nuclear.",
+        "D": "Radiação gama do Cobalto-60 e elétrons acelerados por betátron."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: rádio, Wi-Fi e infravermelho possuem frequências abaixo da faixa ionizante ultravioleta extrema, enquadrando-se expressamente na categoria não ionizante.",
+        "B": "Incorreta: raios X e raios gama são radiações ionizantes de alta frequência.",
+        "C": "Incorreta: raios cósmicos e nêutrons livres são agentes ionizantes de altíssima energia.",
+        "D": "Incorreta: o Cobalto-60 emite raios gama ionizantes aplicados em radioterapia oncológica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "NÃO IONIZANTE (...) Exemplos: Rádio, WiFi, Infravermelho."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q006",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 6,
+      "tema": "Radiação Ionizante",
+      "subtema": "Mecanismo de Ionização e Quebra Atômica",
+      "enunciado": "O que define biofisicamente uma radiação como \"ionizante\" e qual é a consequência primária de sua interação com os átomos da matéria biológica?",
+      "alternativas": {
+        "A": "A radiação atua apenas alinhando as órbitas dos eritrócitos com o campo magnético da Terra.",
+        "B": "A radiação transporta alta energia capaz de remover elétrons orbitais dos átomos (formando íons) e romper ligações químicas moleculares fundamentais.",
+        "C": "A radiação dissipa energia exclusivamente como ondas de pressão mecânica inofensivas.",
+        "D": "A radiação induz síntese proteica acelerada sem consumo de aminoácidos celulares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: não há alinhamento magnético de hemácias como mecanismo da ionização por fótons de alta energia.",
+        "B": "Correta: as radiações ionizantes possuem fótons com energia superior ao potencial de ionização dos átomos celulares; ao colidirem com os tecidos, ejetam elétrons das camadas atômicas, gerando íons livres reativos, radicais livres e quebra de cadeias moleculares (como o DNA).",
+        "C": "Incorreta: esse comportamento descreve a mecânica de ultrassom ou ondas acústicas de choque, não a física da ionização.",
+        "D": "Incorreta: a radiação ionizante danifica o maquinário de síntese e replicação celular, provocando senescência, mutação ou apoptose."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "IONIZANTE / Efeito: Quebra de Átomos (Íons) / Exemplos: Raios X, Raios Gama."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q007",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 7,
+      "tema": "Radiação Ionizante e Saúde",
+      "subtema": "Efeitos Determinísticos (Danos Teciduais)",
+      "enunciado": "A exposição biológica às radiações ionizantes manifesta dois grandes grupos de efeitos clínicos. O que caracteriza os efeitos determinísticos segundo os fundamentos da radiobiologia médica?",
+      "alternativas": {
+        "A": "Ocorrem de forma totalmente aleatória, mesmo em doses nulas de radiação.",
+        "B": "São danos teciduais diretos cuja severidade é proporcional à dose e que exigem um limiar de dose mínimo para ocorrerem (como necrose tecidual, radiodermite e queimações).",
+        "C": "Consistem exclusivamente em alterações genéticas transmitidas aos descendentes sem causar lesão celular somática.",
+        "D": "Manifestam-se apenas através do resfriamento instantâneo da pele para -196 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: os efeitos puramente probabilísticos sem limiar absoluto são os efeitos estocásticos.",
+        "B": "Correta: os efeitos determinísticos decorrem da morte massiva de populações celulares e exibem limiar de dose; uma vez ultrapassado o limiar, a severidade do dano (ex.: perda tecidual, cataratogênese, eritema) aumenta com a dose absorvida.",
+        "C": "Incorreta: os efeitos determinísticos atingem primordialmente os tecidos somáticos expostos.",
+        "D": "Incorreta: queimações por radiação ionizante causam necrose inflamatória térmica/química e não criogenia."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "IONIZANTE (...) Saúde: Efeitos Determinísticos (Danos Teciduais) e Estocásticos (Câncer)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q008",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 8,
+      "tema": "Radiação Ionizante e Saúde",
+      "subtema": "Efeitos Estocásticos (Câncer e Mutações)",
+      "enunciado": "Em contraposição aos danos teciduais agudos com limiar, as radiações ionizantes podem desencadear efeitos estocásticos. Qual é a característica biofísica e epidemiológica desses efeitos?",
+      "alternativas": {
+        "A": "Possuem natureza probabilística, na qual a probabilidade de ocorrência (e não a severidade da doença) aumenta com a dose acumulada, não existindo dose limiar segura (exemplo: carcinogênese e mutagênese).",
+        "B": "Ocorrem somente se o paciente estiver exposto a ondas de rádio e Wi-Fi simultaneamente.",
+        "C": "Caracterizam-se por cura espontânea instantânea de lesões pré-existentes.",
+        "D": "Causam exclusivamente hipertermia sistêmica transitória que cede após sudorese intensa."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: nos efeitos estocásticos (como o câncer radioinduzido e danos hereditários), qualquer dose, por menor que seja, carrega uma probabilidade finita de transformar uma célula de modo mutagênico; a gravidade do câncer não depende da dose, mas a chance de ele surgir sim.",
+        "B": "Incorreta: ondas de rádio e Wi-Fi são não ionizantes e não desencadeiam efeitos estocásticos de quebra atômica de DNA.",
+        "C": "Incorreta: o câncer radioinduzido é uma patologia oncológica grave, crônica e progressiva.",
+        "D": "Incorreta: a febre e sudorese são mecanismos da termorregulação (Aula 3), não definindo a mutagênese estocástica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "Saúde: Efeitos Determinísticos (Danos Teciduais) e Estocásticos (Câncer)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q009",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 9,
+      "tema": "Física dos Lasers",
+      "subtema": "A Monocromaticidade da Luz Laser",
+      "enunciado": "A luz solar e as lâmpadas comuns emitem uma ampla gama de comprimentos de onda misturados. O que torna a emissão do laser monocromática?",
+      "alternativas": {
+        "A": "A emissão de feixes brancos que contêm todas as cores do arco-íris perfeitamente balanceadas.",
+        "B": "O fato de emitir uma cor pura com um único comprimento de onda espectral estritamente definido.",
+        "C": "A alternância rítmica entre radiação ionizante e ondas mecânicas sonoras a cada microssegundo.",
+        "D": "A absorção obrigatória por pigmentos de melanina sem que ocorra refração nos meios dióptricos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: feixe com todas as cores misturadas é luz policromática branca e não monocromática.",
+        "B": "Correta: monocromaticidade significa que os fótons gerados por transição eletrônica estimulada no meio ativo possuem rigorosamente a mesma energia e, portanto, um único comprimento de onda (λ) e frequência, traduzindo-se em uma radiação de cor pura.",
+        "C": "Incorreta: o laser é uma emissão puramente óptica eletromagnética transversal, sem alternância com ondas mecânicas.",
+        "D": "Incorreta: a absorção depende do cromóforo-alvo e não define o conceito de pureza espectral."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "O QUE FAZ O LASER SER ÚNICO? 1. MONOCROMÁTICO (Cor pura, comprimento de onda único)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q010",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 10,
+      "tema": "Física dos Lasers",
+      "subtema": "A Coerência Espacial e Temporal do Feixe",
+      "enunciado": "A coerência é uma das propriedades mais notáveis da radiação laser. Do ponto de vista ondulatório, como essa propriedade é conceituada?",
+      "alternativas": {
+        "A": "As frentes de onda propagam-se em direções completamente aleatórias gerando interferência destrutiva difusa.",
+        "B": "Todas as ondas eletromagnéticas individuais encontram-se perfeitamente sincronizadas em fase no tempo e no espaço, com seus picos e vales alinhados.",
+        "C": "A radiação perde velocidade ao atravessar o vácuo, tornando-se mais lenta que o som.",
+        "D": "O feixe dissipa sua energia na forma de turbulência acústica e sopros vasculares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: emissão em direções aleatórias fora de fase é a luz incoerente de fontes térmicas comuns (como lâmpadas incandescentes).",
+        "B": "Correta: coerência significa que os trens de ondas oscilam com relação de fase constante e sincronizada; os picos coincidem com picos e vales com vales, propiciando interferência construtiva de altíssima eficiência biológica.",
+        "C": "Incorreta: ondas eletromagnéticas mantêm a velocidade da luz (c ≈ 3 × 10⁸ m/s) no vácuo, muito superior à velocidade do som (~340 m/s no ar).",
+        "D": "Incorreta: sopros e turbulência ocorrem em mecânica dos fluidos vasculares (Aula 4)."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "2. COERENTE (Ondas perfeitamente sincronizadas)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q011",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 11,
+      "tema": "Física dos Lasers",
+      "subtema": "A Colimação e a Baixa Divergência do Feixe",
+      "enunciado": "Ao contrário de uma lanterna comum, cujo facho luminoso se espalha rapidamente à medida que se afasta da fonte, o feixe do laser é colimado. Qual a consequência prática dessa propriedade para os procedimentos médicos?",
+      "alternativas": {
+        "A": "O feixe mantém-se paralelo com divergência angular mínima, permitindo focalizar altíssimas densidades de energia em pontos microscópicos do tecido-alvo.",
+        "B": "A energia é uniformemente distribuída por todo o corpo do paciente, evitando que atinja o local da lesão.",
+        "C": "O laser não consegue penetrar além do estrato córneo devido à reflexão total nas hemácias.",
+        "D": "O feixe quebra-se em ondas sonoras audíveis que funcionam como estetoscópio acústico."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: feixe colimado consiste em raios que viajam rigorosamente paralelos com dispersão quase nula; isso permite ao operador guiar a radiação por longas distâncias ou concentrá-la com lentes em diâmetros micrométricos, atingindo densidades de potência elevadas para cortes ou terapias pontuais.",
+        "B": "Incorreta: a colimação evita a dispersão de energia pelo corpo, assegurando focalização seletiva.",
+        "C": "Incorreta: a penetração tecidual é controlada pelo comprimento de onda e não impedida pela colimação.",
+        "D": "Incorreta: lasers não emitem ondas acústicas contínuas primárias para ausculta estetoscópica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "3. COLIMADO (Feixe paralelo, focaliza a energia)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q012",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 12,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "O Efeito Fotoquímico (Fotobiomodulação)",
+      "enunciado": "Quando a luz laser de baixa potência é absorvida por cromóforos celulares (como o citocromo c oxidase mitocondrial), ocorre uma interação não térmica denominada efeito fotoquímico. Qual é o objetivo biológico dessa modalidade na prática clínica?",
+      "alternativas": {
+        "A": "Elevar a temperatura do tecido acima de 100 °C para carbonizar o epitélio.",
+        "B": "Estimular reações bioquímicas celulares fisiológicas sem aquecimento lesivo, promovendo a fotobiomodulação celular, reparação tecidual e alívio da dor.",
+        "C": "Gerar microtrombos intraluminais que interrompam o fluxo sanguíneo local.",
+        "D": "Fragmentar cálculos renais por ondas de choque de alta pressão mecânica."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a carbonização térmica tecidual é um efeito fototérmico de alta potência (> 100 °C), oposto da fotobiomodulação.",
+        "B": "Correta: o efeito fotoquímico atua por bioestimulação metabólica direta em baixa intensidade: os fótons são absorvidos por fotorreceptores celulares, modulando a síntese de ATP, óxido nítrico e espécies reativas de oxigênio sem gerar aumento térmico macroscópico.",
+        "C": "Incorreta: a fototrombose induzida é fototérmica cirúrgica, enquanto o efeito fotoquímico melhora a microcirculação.",
+        "D": "Incorreta: fragmentação de cálculos através de ondas acústicas de choque caracteriza o efeito fotomecânico."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "FOTOQUÍMICO: Baixa potência. Estimula reações celulares (Fotobiomodulação)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q013",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 13,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "O Efeito Fototérmico e o Bisturi a Laser",
+      "enunciado": "O efeito fototérmico baseia-se na conversão direta da energia luminosa absorvida em energia térmica nos tecidos. Em procedimentos cirúrgicos com lasers de alta potência (bisturi a laser), quais transformações físicas ocorrem no tecido-alvo?",
+      "alternativas": {
+        "A": "A luz induz congelamento imediato a -196 °C por convecção superficial.",
+        "B": "A absorção da alta densidade de potência eleva rapidamente a temperatura tecidual, permitindo coagular vasos (hemostasia) ou vaporizar a água intracelular (incisão e corte cirúrgico preciso).",
+        "C": "O tecido converte a luz em frequências de rádio de baixa amplitude para neutralizar bactérias.",
+        "D": "Ocorre exclusivamente a divisão mitótica acelerada de células cancerígenas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: crioterapia utiliza nitrogênio líquido (-196 °C), ao passo que o laser cirúrgico fototérmico utiliza calor extremo.",
+        "B": "Correta: lasers de alta potência concentram fótons no tecido; a absorção converte luz em calor térmico elevado, promovendo desnaturação proteica com hemostasia/coagulação (em temperaturas moderadas) ou ebulição explosiva da água intracelular com ablação/vaporização tecidual (corte cirúrgico limpo).",
+        "C": "Incorreta: a interação é termocinética direta e não por emissão de radiofrequência tecidual.",
+        "D": "Incorreta: o bisturi a laser destrói, desseca e abla o tecido doente, impedindo proliferação celular no local da incisão."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "FOTOTÉRMICO: Alta potência. Gera calor para coagular ou vaporizar (Bisturi a Laser)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q014",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 14,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "O Efeito Fotomecânico e a Fragmentação de Cálculos",
+      "enunciado": "Determinados lasers médicos de pulso ultracurto atuam por meio do efeito fotomecânico. Qual mecanismo físico governa essa interação e qual sua aplicação médica destacada no material?",
+      "alternativas": {
+        "A": "Aumento gradual da temperatura corporal para gerar vasodilatação hipotalâmica.",
+        "B": "Produção de ondas de choque acústicas mecânicas e microcavitação através de pulsos rápidos de alta energia, utilizadas na fragmentação de cálculos renais (litotripsia a laser).",
+        "C": "Emissão contínua de luz difusa para tratar cáries dentárias através de fotossíntese animal.",
+        "D": "Neutralização de campos elétricos cerebrais por refração em prismas de vidro."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a vasodilatação hipotalâmica é uma resposta da termorregulação central (Aula 3), não um efeito fotomecânico de pulsos de laser.",
+        "B": "Correta: no efeito fotomecânico (fotoacústico/fotodisruptivo), pulsos de radiação de curtíssima duração geram expansão térmica rápida ou quebra dielétrica com formação de plasma; a expansão súbita gera ondas de choque mecânicas de alta pressão que fragmentam estruturas rígidas, como cálculos no trato urinário.",
+        "C": "Incorreta: humanos não realizam fotossíntese e cálculos renais demandam ondas mecânicas disruptivas.",
+        "D": "Incorreta: o efeito não envolve neutralização de ondas cerebrais por prismas ópticos."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "FOTOMECÂNICO: Ondas de choque. Quebra estruturas (Fragmentação de cálculos)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q015",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 15,
+      "tema": "Dosimetria em Fototerapia",
+      "subtema": "A Lei de Arndt-Schulz e a Curva Bifásica de Resposta",
+      "enunciado": "A dosimetria do laser na prática terapêutica não segue o princípio empírico de que \"quanto maior a dose, melhor o resultado\". Qual lei biológica governa essa resposta e o que ela preconiza sobre a janela de bioestimulação?",
+      "alternativas": {
+        "A": "A Lei de Hagen-Poiseuille, afirmando que a dose cresce com a quarta potência do comprimento de onda.",
+        "B": "A Lei de Arndt-Schulz, prevendo que doses baixas não geram efeito, a dose ideal situa-se em uma janela terapêutica de bioestimulação positiva, e doses excessivas provocam inibição e citotoxicidade celular.",
+        "C": "A Lei de Laplace, que postula que doses altas diminuem a tensão na parede da bexiga.",
+        "D": "O Efeito Windkessel, que transforma feixes pulsáteis em radiação contínua por amortecimento elástico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a Lei de Hagen-Poiseuille aborda hidrodinâmica vascular laminar (Aula 4).",
+        "B": "Correta: a Lei de Arndt-Schulz (curva em formato de sino/bifásica) é o pilar da fotobiomodulação: abaixo de um limiar mínimo a dose é ineficaz; na faixa intermediária alcança-se a janela terapêutica bioestimuladora ideal; acima dela, o excesso de energia satura o maquinário celular, causando inibição metabólica, estresse oxidativo e dano citotóxico.",
+        "C": "Incorreta: a Lei de Laplace trata de tensão parietal em vasos e aneurismas (Aula 4).",
+        "D": "Incorreta: o efeito Windkessel relaciona-se à complacência da raiz aórtica (Aula 4)."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "A DOSE IMPORTA: LEI DE ARNDT-SCHULZ / Dose Baixa (Sem Efeito) / DOSE IDEAL (Janela Terapêutica / Bioestimulação) / Dose Alta (Inibição / Citotoxicidade)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q016",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 16,
+      "tema": "Dosimetria em Fototerapia",
+      "subtema": "Consequências Biofísicas da Sobredose em Fotobiomodulação",
+      "enunciado": "Durante um protocolo de laserterapia de baixa potência para cicatrização de feridas, o profissional inadvertidamente aplica uma dose de energia dez vezes superior ao limite da janela terapêutica. Com base na curva de Arndt-Schulz, qual será a resposta tecidual obtida?",
+      "alternativas": {
+        "A": "O tecido cicatrizará dez vezes mais rápido devido à bioestimulação superacelerada.",
+        "B": "Ocorrerá inibição biológica e citotoxicidade celular, retardando ou bloqueando a regeneração do tecido lesado.",
+        "C": "O paciente sofrerá emissão espontânea de raios gama pelos queratinócitos.",
+        "D": "A radiação transformará o leito da ferida em um meio perfeitamente condutor de eletricidade estática."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: doses excessivas não aumentam a velocidade biológica; o sistema satura e sofre bloqueio funcional.",
+        "B": "Correta: segundo a Lei de Arndt-Schulz, ultrapassar a dose ideal conduz o tecido para a zona de inibição funcional e dano citotóxico (sobredosagem deletéria), anulando o ganho terapêutico da bioestimulação.",
+        "C": "Incorreta: lasers de baixa potência emitem fótons não ionizantes no espectro visível/infravermelho, incapazes de originar reações nucleares de raios gama.",
+        "D": "Incorreta: tecidos biológicos mantêm sua impedância e características reológicas sem conversão em supercondutores elétricos."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Dose Alta (Inibição / Citotoxicidade) / DOSE DE ENERGIA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q017",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 17,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Odontologia e o Laser Er:YAG (2940 nm)",
+      "enunciado": "O laser de Er:YAG (Érbio:YAG, comprimento de onda de 2940 nm) possui aplicação consagrada na odontologia restauradora. Qual característica de absorção óptica desse laser viabiliza o preparo de cavidades sem causar necrose da polpa dentária?",
+      "alternativas": {
+        "A": "Baixa absorção pela matéria, atravessando o dente sem interagir com nenhum componente.",
+        "B": "Altíssima afinidade e absorção por moléculas de água (H₂O), o que permite microablação precisa do tecido cariado sem transferir calor excessivo para a polpa dentária adjacente.",
+        "C": "Emissão pura de raios X que desmineralizam o esmalte por ionização do cálcio.",
+        "D": "Ativação térmica do tecido adiposo marrom no interior da mandíbula."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o laser precisa ser fortemente absorvido para promover a termoablação mecânica localizada do tecido doente.",
+        "B": "Correta: o comprimento de onda de 2940 nm coincide com o pico máximo de absorção da água; como a cárie e os tecidos dentários contêm água, a energia é absorvida em uma camada superficial microscópica e vaporiza instantaneamente as moléculas sem condução térmica lesiva para a polpa dentária.",
+        "C": "Incorreta: o Er:YAG emite no infravermelho médio (2940 nm), sendo radiação puramente não ionizante (não emite raios X).",
+        "D": "Incorreta: o dente humano é composto por esmalte, dentina e polpa, sem presença de tecido adiposo marrom."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "ODONTOLOGIA: Er:YAG (2940 nm) / Alta absorção por água. Prepara cáries sem aquecer a polpa."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q018",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 18,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Medicina Cirúrgica: Nd:YAG (1064 nm) e Ho:YAG",
+      "enunciado": "Na prática médica cirúrgica, os sistemas de laser Nd:YAG (Neodímio:YAG, 1064 nm) e Ho:YAG (Hólmio:YAG) são amplamente empregados. Quais indicações cirúrgicas principais foram associadas a essas tecnologias no material?",
+      "alternativas": {
+        "A": "Tratamento exclusivo de miopia com frentes de onda de Zernike.",
+        "B": "Cirurgias vasculares (fotocoagulação seletiva) e quebra de cálculos renais (litotripsia endoscópica).",
+        "C": "Resfriamento criogênico de melanomas com nitrogênio líquido gasoso.",
+        "D": "Eletromiografia de agulha para diagnóstico de distrofias musculares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a modelagem corneana para miopia utiliza habitualmente o Excimer Laser no ultravioleta (193 nm).",
+        "B": "Correta: o Nd:YAG (1064 nm) penetra profundamente nos tecidos e tem afinidade por hemoglobina e pigmentos, sendo ideal para coagulação hemostática em cirurgias vasculares; o Ho:YAG, por sua vez, é a ferramenta padrão-ouro para litotripsia a laser (fragmentação fotomecânica de cálculos no trato urinário).",
+        "C": "Incorreta: o uso de nitrogênio líquido (-196 °C) pertence à crioterapia dermatológica (Aula 3), não sendo função de lasers de érbio ou neodímio.",
+        "D": "Incorreta: a eletromiografia é um método bioelétrico de registro de potenciais musculares e não uma intervenção fotônica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "MEDICINA: Nd:YAG (1064 nm) / Ho:YAG / Cirurgias vasculares e quebra de cálculos renais."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q019",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 19,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Fisioterapia e a Faixa da Janela Terapêutica Óptica (600 a 1100 nm)",
+      "enunciado": "Na reabilitação física e fisioterapia, utilizam-se lasers de baixa potência operando na faixa espectral de 600 nm a 1100 nm. Quais são os objetivos clínicos centrais dessa abordagem terapêutica e por que essa faixa espectral é denominada \"janela óptica biológica\"?",
+      "alternativas": {
+        "A": "Reduzir a temperatura do membro a 0 °C para cessar o fluxo laminar nas artérias.",
+        "B": "Promover a fotobiomodulação celular para alívio da dor (analgesia), controle da inflamação e aceleração da reparação tecidual, aproveitando a faixa de maior penetração na pele sem absorção precoce por água ou hemoglobina.",
+        "C": "Provocar ablação de tecidos ósseos profundos através de efeito fototérmico destrutivo.",
+        "D": "Realizar angiografia por emissão de pósitrons dentro dos capilares linfáticos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a fotobiomodulação fisioterapêutica atua em normotermia e não reduz o membro a 0 °C.",
+        "B": "Correta: os lasers de baixa potência (vermelho e infravermelho próximo, 600–1100 nm) situam-se na \"janela terapêutica óptica\", onde a absorção combinada por água e hemoglobina é mínima, permitindo penetração tecidual suficiente para atuar na cascata anti-inflamatória, analgesia e cicatrização mitocondrial.",
+        "C": "Incorreta: lasers de baixa intensidade são atérmicos e não destrutivos, sendo incapazes de queimar ou ablacionar ossos.",
+        "D": "Incorreta: a fotobiomodulação utiliza fótons de baixa energia do espectro óptico, não utilizando pósitrons da física nuclear (PET scan)."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "FISIOTERAPIA: Baixa Potência (600 a 1100 nm) / Fotobiomodulação para dor, inflamação e reparação tecidual."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q020",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 20,
+      "tema": "Síntese Biofísica da Interação Radiação-Matéria",
+      "subtema": "Seleção Racional de Comprimento de Onda e Potência",
+      "enunciado": "A eficácia e a segurança de qualquer intervenção clínica baseada em ondas eletromagnéticas dependem da correta seleção dos parâmetros biofísicos. Assinale a alternativa que resume de forma integrada os princípios apresentados na aula:",
+      "alternativas": {
+        "A": "A energia fotônica depende da frequência (E = h · f); o laser destaca-se por ser monocromático, coerente e colimado; e sua resposta tecidual depende estritamente do tipo de efeito (fotoquímico, fototérmico ou fotomecânico) e da dosimetria (Arndt-Schulz).",
+        "B": "Toda radiação eletromagnética gera quebra de átomos e câncer, independentemente da frequência ou da potência do emissor.",
+        "C": "A potência de um laser define sua cor, enquanto o comprimento de onda dita apenas se ele produz som ou silêncio.",
+        "D": "Quanto maior for a dose de laser aplicada em uma ferida, mais rápido ela cicatrizará, pois a curva biológica é exponencialmente crescente infinita."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: sintetiza todos os eixos fundamentais da apostila: a equação de Planck (E = h · f) divide o espectro entre ionizante e não ionizante; as três propriedades exclusivas do laser (monocromático, coerente, colimado) viabilizam efeitos específicos (fotoquímico, térmico e mecânico); e a janela de dose ideal obedece à Lei de Arndt-Schulz.",
+        "B": "Incorreta: as radiações não ionizantes (rádio, Wi-Fi, infravermelho e lasers de baixa potência) não provocam quebra de átomos e não causam danos genéticos diretos comprovados.",
+        "C": "Incorreta: o comprimento de onda dita a cor e energia do fóton, enquanto a potência mede a taxa de entrega de energia por segundo.",
+        "D": "Incorreta: a resposta biológica segue a Lei de Arndt-Schulz (curva em sino); sobredoses causam inibição e morte celular citotóxica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "fundamentacao": "Slides 3, 5, 6, 7 e 8.",
+        "trechos_apoio": [
+          "A ENERGIA DEPENDE DA FREQUÊNCIA. E = h.f\" / \"O QUE FAZ O LASER SER ÚNICO? 1. Monocromático, 2. Coerente, 3. Colimado\" / \"INTERAÇÃO LASER-TECIDO: Fotoquímico, Fototérmico, Fotomecânico\" / \"A DOSE IMPORTA: LEI DE ARNDT-SCHULZ\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q021",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 21,
+      "tema": "Bioeletricidade e Eletromiografia",
+      "subtema": "A Origem dos Sinais Bioelétricos Musculares",
+      "enunciado": "O terceiro grande pilar anunciado no Slide 2 é a Bioeletricidade (Eletromiografia e Sinais). Sob a ótica biofísica, qual fenômeno celular gera os sinais elétricos captados no exame de eletromiografia (EMG)?",
+      "alternativas": {
+        "A": "A emissão contínua de feixes de laser colimado pelos núcleos das células endoteliais.",
+        "B": "A propagação de potenciais de ação pelas membranas das fibras musculares esqueléticas decorrentes de fluxos iônicos rápidos (despolarização e repolarização por canais iônicos).",
+        "C": "A quebra radiolítica de átomos de DNA pela radiação ionizante basal.",
+        "D": "O atrito mecânico viscoso das hemácias contra os capilares venosos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o organismo não produz emissão estimulada de radiação laser.",
+        "B": "Correta: os sinais bioelétricos musculares registrados na EMG resultam da soma temporal e espacial dos potenciais de ação das unidades motoras; esses potenciais derivam dos influxos de Na⁺ (despolarização) e efluxos de K⁺ (repolarização) através dos canais iônicos da membrana celular das fibras musculares.",
+        "C": "Incorreta: a quebra de DNA refere-se aos efeitos biológicos de radiações ionizantes de alta frequência, e não ao potencial de membrana celular fisiológico.",
+        "D": "Incorreta: o atrito viscoso é uma grandeza hidrodinâmica circulatória, sem gerar o traçado elétrico neuromuscular clássico."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "2",
+          "1",
+          "22"
+        ],
+        "fundamentacao": "Slide 2; Aula 1 (Slide 22).",
+        "trechos_apoio": [
+          "BIOELETRICIDADE: Eletromiografia e Sinais\"; \"A tradução elétrica: alteração do potencial de membrana (...) convertida em pulsos elétricos nervosos\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q022",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 22,
+      "tema": "Espectro Eletromagnético",
+      "subtema": "Radiação Infravermelha vs. Ultravioleta",
+      "enunciado": "A radiação infravermelha e a radiação ultravioleta situam-se em lados opostos do espectro visível. Considerando a Equação de Planck (E = h · f), qual a distinção biofísica fundamental entre essas duas faixas de radiação?",
+      "alternativas": {
+        "A": "O infravermelho tem maior frequência e quebra ligações de DNA; o ultravioleta tem menor frequência e produz apenas calor.",
+        "B": "O infravermelho possui comprimento de onda mais longo, menor frequência e produz efeitos essencialmente térmicos; o ultravioleta possui comprimento de onda mais curto, maior frequência e carrega energia suficiente para provocar alterações fotoquímicas e quebras atômicas.",
+        "C": "Ambas são radiações ionizantes de alta energia com comportamento idêntico ao dos raios gama.",
+        "D": "Nenhuma das duas interage com os tecidos humanos por serem ondas mecânicas puras."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte as frequências: o infravermelho possui menor frequência que o visível e o UV possui maior frequência.",
+        "B": "Correta: pela relação c = λ · f e E = h · f, o infravermelho (λ > 700 nm) tem menor frequência e atua por agitação térmica molecular (não ionizante); o ultravioleta (λ < 400 nm) possui alta frequência e energia por fóton capaz de induzir dímeros de timina e ionização celular.",
+        "C": "Incorreta: o infravermelho é estritamente não ionizante; apenas o UV distante atinge o limiar ionizante, diferindo dos raios gama.",
+        "D": "Incorreta: ambas são ondas eletromagnéticas transversais que interagem intensamente com a matéria biológica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3",
+          "4"
+        ],
+        "fundamentacao": "Slides 3 e 4.",
+        "trechos_apoio": [
+          "Ondas Longas (...) Baixa Energia / Ondas Curtas (...) Alta Energia. E = h.f\" / \"NÃO IONIZANTE: Efeito Térmico (...) Infravermelho\" / \"IONIZANTE: Quebra de Átomos\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q023",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 23,
+      "tema": "Radiobiologia",
+      "subtema": "Radiólise da Água e Ação Indireta da Radiação Ionizante",
+      "enunciado": "A quebra de átomos e moléculas promovida pela radiação ionizante (Slide 4) pode ocorrer por mecanismo direto ou indireto. Em sistemas biológicos compostos por mais de 70% de água, qual fenômeno biofísico intermediário responde pela maior parte das lesões ao DNA celular?",
+      "alternativas": {
+        "A": "A condensação instantânea da água em gelo a -196 °C.",
+        "B": "A radiólise da água, na qual a radiação ionizante ejeta elétrons das moléculas de H₂O, formando radicais livres altamente reativos (como a hidroxila OH^•) que atacam oxidativamente as fitas de DNA.",
+        "C": "O aumento da condutância acústica da queratina cutânea.",
+        "D": "A inibição pura da síntese de ATP por aumento da pressão hidrostática arterial."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a criogenia requer agentes externos e não resulta de radiação ionizante.",
+        "B": "Correta: na ação indireta da radiação ionizante, os fótons de alta frequência ionizam a água celular (radiólise da água); os radicais livres de oxigênio e hidroxila gerados difundem-se e rompem ligações fosfodiéster e bases nitrogenadas do DNA.",
+        "C": "Incorreta: queratina e condutância acústica pertencem ao estudo do ultrassom e barreira epidérmica.",
+        "D": "Incorreta: a ação citotóxica da radiação ocorre por quebra molecular e dano cromossômico, não por aumento de pressão arterial hidrostática."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4",
+          "1",
+          "26"
+        ],
+        "fundamentacao": "Slide 4; Aula 1 (Slide 26).",
+        "trechos_apoio": [
+          "IONIZANTE: Quebra de Átomos (Íons) (...) Saúde: Efeitos Determinísticos e Estocásticos\"; \"Possui energia letal capaz de arrancar elétrons e quebrar ligações de DNA\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q024",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 24,
+      "tema": "Radioproteção",
+      "subtema": "Limiares de Dose nos Efeitos Determinísticos",
+      "enunciado": "Os efeitos determinísticos da radiação ionizante (como catarata, esterilidade temporária e radiodermite) possuem uma característica dosimétrica crucial para a biossegurança hospitalar. Qual é essa característica?",
+      "alternativas": {
+        "A": "A ausência de qualquer dose mínima, ocorrendo até mesmo com ondas de rádio e Wi-Fi.",
+        "B": "A existência de uma dose limiar (threshold), abaixo da qual o efeito clínico não se manifesta, e acima da qual a gravidade da lesão aumenta proporcionalmente com a dose absorvida.",
+        "C": "A dependência exclusiva do comprimento de onda do laser Nd:YAG cirúrgico.",
+        "D": "O fato de ocorrerem apenas se o paciente estiver em repouso absoluto em decúbito dorsal horizontal."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a ausência de limiar caracteriza os efeitos estocásticos (como o câncer); ondas de rádio são não ionizantes.",
+        "B": "Correta: os efeitos determinísticos ocorrem quando uma quantidade massiva de células é destruída, exigindo uma dose limiar mínima para ultrapassar a capacidade compensatória do tecido; superado o limiar, a severidade do dano clínico é dose-dependente.",
+        "C": "Incorreta: lasers cirúrgicos emitem radiação óptica não ionizante e não provocam efeitos determinísticos nucleares por radiação ionizante.",
+        "D": "Incorreta: os efeitos da radiação dependem da dose absorvida e da radiosensibilidade tecidual, e não da postura do corpo."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "Saúde: Efeitos Determinísticos (Danos Teciduais) e Estocásticos (Câncer)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q025",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 25,
+      "tema": "Propriedades dos Lasers",
+      "subtema": "Geração por Emissão Estimulada de Radiação",
+      "enunciado": "O acrônimo LASER (Light Amplification by Stimulated Emission of Radiation) resume o princípio quântico que viabiliza suas características ópticas únicas. O que ocorre durante o processo de emissão estimulada no interior do meio ativo?",
+      "alternativas": {
+        "A": "Um elétron excitado é induzido por um fóton incidente a decair para um nível de menor energia, emitindo um segundo fóton com a mesma frequência, fase, polarização e direção do fóton estimulador.",
+        "B": "Fótons colidem com nêutrons no núcleo atômico gerando fissão atômica espontânea.",
+        "C": "A luz branca comum é filtrada através de uma fenda mecânica de difração de Zernike.",
+        "D": "As moléculas de água entram em ebulição térmica para gerar vapor sob alta pressão hidrodinâmica."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na emissão estimulada, um fóton incidente estimula um átomo excitado em inversão de população a descer de nível energético; o fóton emitido é uma cópia idêntica do primeiro em frequência (monocromaticidade), fase (coerência) e vetor espacial (colimação).",
+        "B": "Incorreta: a emissão de laser é um fenômeno eletrônico orbital atômico/molecular, e não fissão nuclear.",
+        "C": "Incorreta: filtros e máscaras de difração produzem feixes incoerentes convencionais e não emissão estimulada.",
+        "D": "Incorreta: a ebulição por vaporização pode ser consequência tecidual de alta potência, mas não o processo de geração do feixe no meio ativo."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "O QUE FAZ O LASER SER ÚNICO? 1. Monocromático, 2. Coerente, 3. Colimado\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q026",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 26,
+      "tema": "Propriedades dos Lasers",
+      "subtema": "Coerência Temporal versus Coerência Espacial",
+      "enunciado": "O Slide 5 define a coerência do laser como \"ondas perfeitamente sincronizadas\". Como a biofísica diferencia a coerência temporal da coerência espacial do feixe fotônico?",
+      "alternativas": {
+        "A": "A coerência temporal correlaciona-se à pureza de frequência e capacidade de manter a fase ao longo do tempo de propagação; a espacial refere-se à correlação de fase constante entre diferentes pontos transversais da frente de onda.",
+        "B": "A coerência temporal mede a temperatura do paciente; a espacial mede a distância da Terra à Lua.",
+        "C": "Coerência espacial significa que o laser viaja no vácuo; temporal significa que ele viaja no ar.",
+        "D": "Ambas descrevem a velocidade com que o tecido queima durante o corte cirúrgico."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a coerência temporal reflete a monocromaticidade do feixe (fase mantida ao longo do eixo de propagação temporal); a coerência espacial reflete a uniformidade transversal da frente de onda, viabilizando a colimação e focalização extrema em áreas mínimas.",
+        "B": "Incorreta: são grandezas estritamente ondulatórias ópticas, sem relação com termometria clínica geral ou astronomia.",
+        "C": "Incorreta: a luz propaga-se no vácuo e em meios materiais transparentes independentemente da definição teórica de coerência.",
+        "D": "Incorreta: a queima tecidual depende da densidade de potência e do tempo de exposição (efeito fototérmico), e não da definição das variáveis de coerência."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "2. COERENTE (Ondas perfeitamente sincronizadas)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q027",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 27,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "Os Cromóforos Biológicos Primários",
+      "enunciado": "Para que ocorra qualquer interação laser-tecido (fotoquímica, fototérmica ou fotomecânica), a energia dos fótons precisa ser primeiramente absorvida (Primeira Lei da Fotobiologia). Quais são os principais cromóforos teciduais endógenos que absorvem a radiação laser no corpo humano?",
+      "alternativas": {
+        "A": "Moléculas de água (H₂O), hemoglobina (oxi e desoxi-hemoglobina) e melanina.",
+        "B": "Fibras de amianto inaladas e fragmentos de sílica cristalina.",
+        "C": "Cristais de gelo pontiagudos produzidos pelo nitrogênio líquido.",
+        "D": "Válvulas semilunares aórticas calcificadas."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: cromóforos são moléculas que absorvem comprimentos de onda de luz específicos; na biologia humana, a água (infravermelho), a hemoglobina (visível verde/amarelo) e a melanina (ultravioleta e visível) são os três cromóforos absorvedores primários que determinam a penetração e o efeito clínico do laser.",
+        "B": "Incorreta: são partículas inorgânicas tóxicas ambientais e não cromóforos funcionais fisiológicos do corpo.",
+        "C": "Incorreta: cristais de gelo ocorrem na crioterapia física (Aula 3), não sendo cromóforos da absorção óptica padrão.",
+        "D": "Incorreta: válvulas aórticas calcificadas são estruturas macroscópicas anatômicas e não cromóforos moleculares."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6",
+          "8"
+        ],
+        "fundamentacao": "Slides 6 e 8.",
+        "trechos_apoio": [
+          "ODONTOLOGIA: Er:YAG (2940 nm) / Alta absorção por água (...)\" / \"MEDICINA: Nd:YAG (1064 nm) / Cirurgias vasculares (absorção por hemoglobina)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q028",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 28,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "Mecanismo Mitocondrial da Fotobiomodulação (Efeito Fotoquímico)",
+      "enunciado": "O Slide 6 destaca o efeito fotoquímico em baixa potência, responsável pela fotobiomodulação celular. Qual organela e qual enzima fotorreceptora são ativadas na célula para acelerar a síntese de ATP e modular o estresse oxidativo?",
+      "alternativas": {
+        "A": "O complexo de Golgi, ativando a enzima amilase salivar.",
+        "B": "A mitocôndria, onde a enzima Citocromo c Oxidase da cadeia respiratória absorve os fótons da faixa do vermelho/infravermelho próximo, aumentando a fosforilação oxidativa e o ATP celular.",
+        "C": "O lisossomo, promovendo a ruptura da membrana celular para liberação de enzimas necróticas.",
+        "D": "O retículo sarcoplasmático, forçando o congelamento dos íons cálcio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a amilase é uma enzima digestória salivar/pancreática e não atua na cadeia respiratória fotossensível.",
+        "B": "Correta: a Citocromo c Oxidase (Unidade IV da cadeia de transporte de elétrons na crista mitocondrial) possui centros de cobre e ferro que absorvem na faixa de 600–1000 nm; isso desloca o óxido nítrico inibitório, reativa o fluxo de elétrons e amplifica a síntese de ATP mitocondrial.",
+        "C": "Incorreta: lise lisossomal induz autodigestão e necrose celular, contrariando o propósito terapêutico da fotobiomodulação.",
+        "D": "Incorreta: não há congelamento intracelular no efeito fotoquímico em baixa intensidade."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6",
+          "8",
+          "1",
+          "21"
+        ],
+        "fundamentacao": "Slides 6 e 8; Aula 1 (Slide 21).",
+        "trechos_apoio": [
+          "FOTOQUÍMICO: Baixa potência. Estimula reações celulares (Fotobiomodulação)\"; \"Ordem local contínua através da síntese e quebra constante de moléculas de ATP\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q029",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 29,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "Efeito Fototérmico — Coagulação versus Vaporização",
+      "enunciado": "No efeito fototérmico (bisturi a laser), o aumento de temperatura tecidual dita a resposta histopatológica. Quais faixas de temperatura provocam, respectivamente, a coagulação de proteínas teciduais (hemostasia) e a vaporização da água intracelular (corte e incisão)?",
+      "alternativas": {
+        "A": "Coagulação: ~60 °C a 80 °C (desnaturação de proteínas e colapso vascular); Vaporização: ≥ 100°C (ebulição e rompimento mecânico das células).",
+        "B": "Coagulação: 0 °C; Vaporização: 37 °C.",
+        "C": "Coagulação: 1000 °C; Vaporização: 5000 °C.",
+        "D": "Ambos ocorrem obrigatoriamente a -196 °C por convecção térmica direta."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a termoterapia ablativa e o bisturi a laser operam sob limiares clássicos: em torno de 60 °C a 80 °C ocorre a desnaturação proteica térmica que coagula pequenos vasos e estanca sangramentos (hemostasia); ao atingir 100 °C, a água celular ferve, vaporiza-se e expande-se abruptamente, provocando a incisão cirúrgica limpa.",
+        "B": "Incorreta: 0 °C e 37 °C correspondem, respectivamente, ao congelamento da água e à temperatura basal humana corporal (eutermia).",
+        "C": "Incorreta: temperaturas de milhares de graus causariam carbonização profunda descontrolada e queima grave de estruturas nobres.",
+        "D": "Incorreta: -196 °C é a temperatura do nitrogênio líquido na crioterapia dermatológica."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "FOTOTÉRMICO: Alta potência. Gera calor para coagular ou vaporizar (Bisturi a Laser)\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q030",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 30,
+      "tema": "Interação Laser-Tecido",
+      "subtema": "O Efeito Fotomecânico na Litotripsia a Laser",
+      "enunciado": "O Slide 6 destaca o efeito fotomecânico na fragmentação de cálculos renais. Por que lasers como o Ho:YAG (Hólmio:YAG) e pulsos ultracurtos conseguem pulverizar cálculos rígidos no ureter sem queimar a mucosa vizinha?",
+      "alternativas": {
+        "A": "Porque o laser emite nitrogênio líquido gasoso que trinca o cálculo pelo choque térmico frio.",
+        "B": "Porque a rápida absorção de pulsos de altíssima energia gera microcavitação mecânica e ondas acústicas de choque na interface do cálculo, fragmentando a estrutura mineral por estresse tensional e de cisalhamento.",
+        "C": "Porque o feixe atua convertendo o cálculo em glicose livre por fotossíntese.",
+        "D": "Porque ele desacelera os elétrons atômicos até o repouso absoluto."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: lasers utilizam radiação óptica eletromagnética e não injeção de agentes criogênicos fluídos.",
+        "B": "Correta: na litotripsia por Ho:YAG, a absorção na água superficial e no cálculo mineral cria uma microbolha de vapor que colapsa violentamente (microcavitação); esse colapso gera ondas de choque acústicas mecânicas de alta pressão que estilhaçam o cálculo sem necessidade de aquecimento térmico prolongado da parede ureteral.",
+        "C": "Incorreta: a fotossíntese é um processo anabólico vegetal e não mecanismo de pulverização de cálculos no corpo humano.",
+        "D": "Incorreta: a física da litotripsia é fotoacústica clássica e não desaceleração quântica ao zero absoluto."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "6",
+          "8"
+        ],
+        "fundamentacao": "Slides 6 e 8.",
+        "trechos_apoio": [
+          "FOTOMECÂNICO: Ondas de choque. Quebra estruturas (Fragmentação de cálculos)\" / \"Ho:YAG / (...) quebra de cálculos renais\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q031",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 31,
+      "tema": "Dosimetria em Fototerapia",
+      "subtema": "Parâmetros de Fluência e Densidade de Potência",
+      "enunciado": "Para aplicar a Lei de Arndt-Schulz e garantir a permanência na Janela Terapêutica (Slide 7), o biomédico deve ajustar a dosimetria fotônica. Qual grandeza física quantifica a dose de energia entregue por unidade de área tecidual no protocolo clínico?",
+      "alternativas": {
+        "A": "O hematócrito venoso central em porcentagem.",
+        "B": "A Fluência ou Densidade de Energia, calculada em Joules por centímetro quadrado (J/cm²), resultante da multiplicação da potência e do tempo de exposição pela área de aplicação.",
+        "C": "A velocidade de propagação do som nos ossos em metros por segundo.",
+        "D": "A pressão arterial sistólica aórtica medida em milímetros de mercúrio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o hematócrito é a proporção de eritrócitos no sangue (Aula 4), não se relacionando com a dosimetria óptica.",
+        "B": "Correta: a dose radiante entregue ao tecido é expressa em densidade de energia (fluência), medida em J/cm² (onde Energia (J) = Potência (W) × Tempo (s)); modular essa fluência é o que permite situar a terapia dentro da janela de bioestimulação de Arndt-Schulz.",
+        "C": "Incorreta: a velocidade do som é uma propriedade elástica do meio na propagação acústica (Aula 5/6), não correspondendo à dose do feixe óptico.",
+        "D": "Incorreta: mmHg é a unidade de pressão mecânica hemodinâmica hidrostática."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "A DOSE IMPORTA: LEI DE ARNDT-SCHULZ / RESPOSTA BIOLÓGICA / DOSE DE ENERGIA / Janela Terapêutica\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q032",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 32,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Odontologia e o Comprimento de Onda de 2940 nm",
+      "enunciado": "O Slide 8 destaca o laser Er:YAG operando a 2940 nm na Odontologia. Qual fenômeno biofísico de transmissão de calor é prevenido pela altíssima absorção em água desse laser, protegendo a polpa dentária contra necrose térmica?",
+      "alternativas": {
+        "A": "Condução térmica prolongada para a dentina profunda, uma vez que a energia luminosa é integralmente convertida em microexplosão e ablação da camada de água superficial antes que o calor se propague.",
+        "B": "A absorção exclusiva por raios cósmicos de alta altitude.",
+        "C": "A circulação turbulenta de ar gerada pelo sopro aórtico.",
+        "D": "O congelamento da coroa dentária por dissipação radiante negativa."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: como o coeficiente de absorção da água é extremo em 2940 nm, o tempo de relaxamento térmico é respeitado e a energia é confinada à lesão de cárie; a água vaporiza instantaneamente e remove o tecido doente mecanicamente, sem tempo para o calor difundir-se por condução para a câmara pulpar vascularizada.",
+        "B": "Incorreta: raios cósmicos são radiações ionizantes espaciais alheias ao procedimento odontológico rotineiro.",
+        "C": "Incorreta: sopros e turbulência ocorrem em hemodinâmica vascular (Aula 4).",
+        "D": "Incorreta: a ablação odontológica é termomecânica por calor concentrado, não ocorrendo criogenia."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "ODONTOLOGIA: Er:YAG (2940 nm) / Alta absorção por água. Prepara cáries sem aquecer a polpa\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q033",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 33,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Cirurgia Vascular e o Laser Nd:YAG (1064 nm)",
+      "enunciado": "O laser de Nd:YAG opera a 1064 nm no infravermelho próximo e é utilizado em cirurgias vasculares. Qual mecanismo de ação seletivo permite a esse laser fechar vasos anômalos (como telangiectasias e malformações vasculares)?",
+      "alternativas": {
+        "A": "A fototermólise seletiva, na qual o comprimento de onda atravessa a epiderme com baixa dispersão e é absorvido pela hemoglobina do sangue, convertendo luz em calor focal para coagular o endotélio do vaso sem queimar a pele superficial.",
+        "B": "A indução de mutações estocásticas no DNA das hemácias desoxigenadas.",
+        "C": "O bloqueio de ondas de rádio do ambiente na derme papilar.",
+        "D": "O colapso do vaso pelo Efeito Bernoulli por aumento da velocidade do fluxo acima de 300 cm/s."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a 1064 nm, a luz penetra profundamente e atinge os plexos vasculares da derme; a hemoglobina atua como cromóforo-alvo, absorvendo a energia fotônica e gerando dano térmico confinado à parede vascular (fotocoagulação/colapso vascular) sem queimar os queratinócitos da epiderme superficial (fototermólise seletiva).",
+        "B": "Incorreta: eritrócitos maduros anucleados não realizam divisão celular e a luz de 1064 nm é não ionizante, não induzindo mutações.",
+        "C": "Incorreta: o laser emite fótons infravermelhos monocromáticos e não filtros de radiofrequência externos.",
+        "D": "Incorreta: a coagulação ocorre por aquecimento fototérmico estático luminal e não por aceleração mecânica fluida de Bernoulli."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "MEDICINA: Nd:YAG (1064 nm) / Cirurgias vasculares e quebra de cálculos renais\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q034",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 34,
+      "tema": "Aplicações Clínicas dos Lasers",
+      "subtema": "Fisioterapia e a Janela Óptica de 600 nm a 1100 nm",
+      "enunciado": "No tratamento de tendinites, artrites e contraturas musculares em Fisioterapia, o Slide 8 recomenda a faixa de 600 a 1100 nm. Por que lasers fora dessa faixa (como os de ultravioleta curto ou infravermelho distante) são inadequados para a fotobiomodulação de tecidos profundos?",
+      "alternativas": {
+        "A": "Porque o UV e o infravermelho distante são absorvidos de forma imediata e massiva nas camadas mais superficiais da pele (melanina e água superficial), impedindo que os fótons alcancem os tendões e músculos profundos.",
+        "B": "Porque lasers fora dessa faixa não contêm fótons com velocidade constante no vácuo.",
+        "C": "Porque o infravermelho distante transforma o tecido muscular em tecido adiposo marrom.",
+        "D": "Porque a luz vermelha perde sua cor e transforma-se em corrente alternada de 60 Hz."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a faixa de 600 a 1100 nm constitui a \"janela óptica terapêutica dos tecidos biológicos\", caracterizada por absorção moderada da melanina/hemoglobina e baixa absorção pela água; abaixo de 600 nm a dispersão e a melanina barram a luz na epiderme, e acima de 1200 nm a água absorve a energia na superfície, inviabilizando o tratamento de estruturas articulares e musculares profundas.",
+        "B": "Incorreta: todas as ondas eletromagnéticas viajam na velocidade da luz (c) no vácuo.",
+        "C": "Incorreta: o tecido adiposo marrom é uma linhagem celular especializada na termogênese (Aula 3), não sendo induzido por fótons infravermelhos.",
+        "D": "Incorreta: luz é onda eletromagnética óptica e não corrente elétrica alternada de tomadas residenciais."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "FISIOTERAPIA: Baixa Potência (600 a 1100 nm) / Fotobiomodulação para dor, inflamação e reparação tecidual\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q035",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 35,
+      "tema": "Bioeletricidade",
+      "subtema": "Eletromiografia de Superfície vs. Agulha",
+      "enunciado": "O Slide 2 aponta a Eletromiografia como ferramenta diagnóstica fundamental da bioeletricidade. Qual é a diferença na captação do sinal elétrico entre a eletromiografia de superfície e a eletromiografia invasiva com eletrodo de agulha?",
+      "alternativas": {
+        "A": "A eletromiografia de superfície capta a atividade global e somada de grandes grupos musculares de forma não invasiva pela pele, enquanto a de agulha insere um microeletrodo no ventre muscular para analisar o potencial de ação de unidades motoras individuais e fibras microscópicas isoladas.",
+        "B": "A eletromiografia de superfície quebra os átomos da pele e a de agulha emite raios laser ultravioleta.",
+        "C": "A eletromiografia mede a temperatura do músculo através de ondas infravermelhas passivas.",
+        "D": "A eletromiografia de agulha mede exclusivamente a pressão arterial da artéria braquial em mmHg."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a EMG de superfície utiliza placas de prata/cloreto de prata sobre a pele para registrar padrões cinesiológicos amplos; a EMG de agulha penetra na intimidade do músculo, permitindo identificar desnervação, fibrilações, miopatias e alterações qualitativas de unidades motoras individuais.",
+        "B": "Incorreta: a EMG não utiliza radiação ionizante nem emite feixes de laser.",
+        "C": "Incorreta: captação infravermelha passiva é o princípio da termografia médica (Aula 3) e não da bioeletricidade.",
+        "D": "Incorreta: pressão arterial de pulso é aferida por esfigmomanometria ou cateterismo (Aula 4)."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "2",
+          "6",
+          "7"
+        ],
+        "fundamentacao": "Slide 2; Roteiro ED Biofísica (Módulos 6 e 7).",
+        "trechos_apoio": [
+          "BIOELETRICIDADE: Eletromiografia e Sinais\"; \"Alteração do potencial de membrana (...) pulsos elétricos nervosos\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q036",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 36,
+      "tema": "Fenômenos Ondulatórios Gerais",
+      "subtema": "Ondas Mecânicas versus Eletromagnéticas",
+      "enunciado": "A disciplina divide os fenômenos ondulatórios aplicados à biomedicina entre ondas mecânicas e eletromagnéticas. Qual critério físico define categoricamente a distinção entre esses dois tipos de ondas?",
+      "alternativas": {
+        "A": "Ondas mecânicas (como o ultrassom e os sons audíveis) exigem um meio material elástico para se propagarem; ondas eletromagnéticas (como raios X e luz laser) consistem em campos elétricos e magnéticos oscilantes e propagam-se no vácuo.",
+        "B": "Ondas mecânicas viajam sempre mais rápido que as ondas eletromagnéticas no vácuo.",
+        "C": "Ondas eletromagnéticas transportam matéria sólida e as mecânicas transportam apenas temperatura.",
+        "D": "Ondas mecânicas são sempre ionizantes e provocam quebra atômica imediata."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: as ondas mecânicas transmitem perturbações por deformação e choque de partículas de um meio elástico material (líquido, sólido ou gás), não existindo no vácuo; as ondas eletromagnéticas são auto-sustentadas por oscilações entre campos elétricos e magnéticos perpendiculares, propagando-se tanto em meios materiais transparentes quanto no vácuo com velocidade c.",
+        "B": "Incorreta: a velocidade da luz eletromagnética no vácuo (3 × 10⁸ m/s) é centenas de milhares de vezes superior à do som nos tecidos (~1540 m/s).",
+        "C": "Incorreta: ondas transmitem energia e momento sem transportar matéria sólida de forma permanente.",
+        "D": "Incorreta: ondas mecânicas sonoras não provocam ionização eletrônica atômica primária."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3",
+          "35"
+        ],
+        "fundamentacao": "Slide 3; Roteiro ED Biofísica (Questão 35).",
+        "trechos_apoio": [
+          "Ondas Eletromagnéticas e Saúde\" / \"E = h.f\"; \"Diferencie ondas mecânicas de ondas eletromagnéticas\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q037",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 37,
+      "tema": "Fenômenos Ondulatórios Gerais",
+      "subtema": "Reflexão, Refração e Interferência em Equipamentos Médicos",
+      "enunciado": "O comportamento ondulatório manifesta fenômenos físicos fundamentais na instrumentação biomédica (como microscópios, sensores e transdutores). O que ocorre no fenômeno da refração quando uma onda passa de um meio biológico para outro com densidade diferente?",
+      "alternativas": {
+        "A": "A onda é 100% destruída por anapirexia hipotalâmica.",
+        "B": "Ocorre alteração na velocidade de propagação e no comprimento de onda, frequentemente acompanhada de desvio na trajetória angular da frente de onda, mantendo-se a frequência inalterada.",
+        "C": "A onda converte-se em feixe colimado de laser com emissão de prótons.",
+        "D": "O meio absorve todo o sangue circulante gerando isquemia tecidual instantânea."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: anapirexia é a reprogramação para baixo do termostato hipotalâmico (Aula 3), sem relação com ondas ópticas/acústicas.",
+        "B": "Correta: a refração consiste na mudança de velocidade experimentada pela onda ao transitar entre meios de índices de refração ou impedâncias acústicas distintas; como a frequência (f) é determinada pela fonte emissora e permanece constante, o comprimento de onda (λ) e a direção de propagação sofrem alteração de acordo com as leis geométricas da onda.",
+        "C": "Incorreta: a refração não cria meio ativo de laser nem sintetiza prótons nucleares.",
+        "D": "Incorreta: a refração é um fenômeno ondulatório físico e não um evento hemodinâmico obstrutivo vascular."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "3",
+          "38"
+        ],
+        "fundamentacao": "Slide 3; Roteiro ED Biofísica (Questão 38).",
+        "trechos_apoio": [
+          "Explique os fenômenos de reflexão, refração, difração e interferência, relacionando-os aos equipamentos biomédicos\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q038",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 38,
+      "tema": "Princípios de Ultrassom e Ondas",
+      "subtema": "O Efeito Piezoelétrico no Transdutor",
+      "enunciado": "Nos aparelhos de diagnóstico por ultrassonografia, a emissão e a detecção de ecos baseiam-se no efeito piezoelétrico. Qual transformação energética ocorre nos cristais de quartzo ou cerâmicas sintéticas (PZT) desse transdutor?",
+      "alternativas": {
+        "A": "A conversão mútua e reversível entre energia elétrica e energia mecânica oscilatória (vibração sonora acústica de alta frequência).",
+        "B": "A quebra do núcleo de urânio para liberação de radiação gama ionizante.",
+        "C": "A evaporação de água intracelular para produzir vácuo absoluto nos tecidos.",
+        "D": "A centrifugação mecânica de eritrócitos para medir a pressão arterial sistólica."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o efeito piezoelétrico permite que pulsos de voltagem deformem mecanicamente a cerâmica piezoelétrica gerando ondas de ultrassom (efeito piezoelétrico inverso); ao receber os ecos refletidos dos tecidos, a deformação mecânica gera pulsos de corrente elétrica proporcionais (efeito piezoelétrico direto), que são processados pelo computador para formar a imagem.",
+        "B": "Incorreta: o ultrassom opera com ondas sonoras mecânicas não ionizantes, sem elementos combustíveis ou fissão nuclear.",
+        "C": "Incorreta: ultrassom diagnóstico opera abaixo do limiar de cavitação destrutiva ou vaporização de tecidos.",
+        "D": "Incorreta: centrifugação de sangue ocorre em tubos de hematócrito laboratoriais e não no transdutor piezoelétrico."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "7",
+          "43",
+          "44"
+        ],
+        "fundamentacao": "Roteiro ED Biofísica (Módulo 7, Questões 43 e 44).",
+        "trechos_apoio": [
+          "Descreva o funcionamento básico de um transdutor ultrassônico. Explique o efeito piezoelétrico e sua importância...\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q039",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 39,
+      "tema": "Princípios de Ultrassom e Ondas",
+      "subtema": "Impedância Acústica e a Necessidade do Gel Acoplador",
+      "enunciado": "Durante o exame ecográfico, o operador aplica obrigatoriamente uma camada de gel aquoso sobre a pele do paciente. Qual o fundamento biofísico dessa prática à luz da reflexão das ondas mecânicas nas interfaces?",
+      "alternativas": {
+        "A": "Eliminar a camada de ar interposta entre o transdutor e a pele, igualando as impedâncias acústicas e impedindo que mais de 99% do feixe ultrassônico seja refletido precocemente antes de penetrar no corpo.",
+        "B": "Esterilizar a epiderme do paciente contra vírus através da absorção de fótons ultravioleta.",
+        "C": "Resfriar o membro para -196 °C para impedir o aparecimento de artefatos de movimento.",
+        "D": "Reduzir o raio dos vasos sanguíneos em 50% para facilitar o fluxo laminar."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a impedância acústica (Z = ρ · v) do ar é ordens de magnitude menor que a dos tecidos moles biológicos; uma fresta microscópica de ar criaria uma descontinuidade de impedância com reflexão de quase 100% da onda; o gel atua como casador de impedância acústica, garantindo a transmissão do feixe para o interior do paciente.",
+        "B": "Incorreta: o gel não emite luz ultravioleta germicida.",
+        "C": "Incorreta: criogenia com nitrogênio líquido é privativa da crioterapia ablativa.",
+        "D": "Incorreta: a redução do raio vascular à metade decorre de vasoconstrição ou aterosclerose (Aula 4), não da aplicação do gel."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "7",
+          "45",
+          "49"
+        ],
+        "fundamentacao": "Roteiro ED Biofísica (Módulo 7, Questões 45 e 49).",
+        "trechos_apoio": [
+          "Explique como ocorre a reflexão das ondas ultrassônicas nos diferentes tecidos (...) Explique por que o gel é utilizado durante a realização do exame de ultrassom\"."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_05_q040",
+      "slide_id": "biofisica_aula_05",
+      "slide_nome": "Aula 05 - Fenômenos Ondulatórios",
+      "arquivo_origem": "Aula 5 - Fenomenos ondulatórios_261005_141003.pdf",
+      "numero": 40,
+      "tema": "Síntese Biofísica dos Fenômenos Ondulatórios",
+      "subtema": "Integração Clínica das Ondas na Saúde",
+      "enunciado": "O estudo dos fenômenos ondulatórios, radiações e bioeletricidade permite integrar os princípios da física moderna à segurança e eficácia das terapias biomédicas. Qual afirmação expressa a síntese correta das correlações apresentadas no material?",
+      "alternativas": {
+        "A": "Ondas de rádio causam quebra imediata do DNA mitocondrial por serem radiações ionizantes de alta frequência.",
+        "B": "A física das radiações separa as ondas pela frequência (E = h · f) entre efeitos térmicos não ionizantes e quebras atômicas ionizantes; o laser oferece precisão pela monocromaticidade, coerência e colimação; e a dosimetria fotônica segue estritamente a janela biológica de Arndt-Schulz.",
+        "C": "Lasers cirúrgicos de Nd:YAG operam em 2940 nm para fragmentar cálculos renais por emissão contínua de ondas de som puro.",
+        "D": "A aplicação de doses elevadas de laser em qualquer condição garante a regeneração instantânea dos tecidos biológicos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: ondas de rádio são não ionizantes de baixa energia e produzem efeitos puramente térmicos.",
+        "B": "Correta: resume de forma exata e integrada todo o conteúdo da apostila da Aula 5: classificação energética pelo espectro quântico de Planck (E = h · f), tríade de propriedades exclusivas do laser (monocromático, coerente, colimado) e aplicação dosimétrica dependente da curva bifásica de Arndt-Schulz.",
+        "C": "Incorreta: o Er:YAG opera em 2940 nm (água/odontologia) e o Nd:YAG em 1064 nm (cirurgias vasculares); o laser é radiação eletromagnética óptica e não onda sonora pura.",
+        "D": "Incorreta: doses altas causam citotoxicidade e inibição celular metabólica segundo a Lei de Arndt-Schulz."
+      },
+      "referencia": {
+        "apostila": "Aula 05 - Fenômenos Ondulatórios",
+        "paginas": [
+          "2",
+          "3",
+          "5",
+          "7",
+          "8"
+        ],
+        "fundamentacao": "Slides 2, 3, 5, 7 e 8.",
+        "trechos_apoio": [
+          "RADIAÇÃO, LASERS, BIOELETRICIDADE\" / \"E = h.f\" / \"Monocromático, Coerente, Colimado\" / \"Lei de Arndt-Schulz\"."
+        ]
+      }
+    }
+  ]
+}

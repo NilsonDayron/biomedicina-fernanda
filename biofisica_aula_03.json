@@ -1,0 +1,1388 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_aula_03_q001",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 1,
+      "tema": "O Centro de Comando",
+      "subtema": "O Papel do Hipotálamo como Termostato Central",
+      "enunciado": "A manutenção da temperatura corporal em torno de níveis homeostáticos depende de um sistema integrado de controle térmico. Qual região anatômica atua como a \"CPU\" e termostato do corpo humano e qual é o seu valor de referência (set point) padrão?",
+      "alternativas": {
+        "A": "A medula espinhal sacral, defendendo um ponto de ajuste estrito em 35,0 °C.",
+        "B": "O hipotálamo (especificamente a área pré-óptica), definindo o set point em aproximadamente 37 °C.",
+        "C": "O córtex pré-frontal motor, mantendo um ajuste térmico exclusivo de 41 °C.",
+        "D": "As glândulas sudoríparas axilares, operando com um ponto fixo de 36,0 °C por retroalimentação puramente local."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a medula espinhal conduz impulsos nervosos periféricos, mas o controle termostático central situa-se no encéfalo (hipotálamo); 35 °C já configura limite de hipotermia.",
+        "B": "Correta: a área pré-óptica do hipotálamo atua como a unidade de processamento central (CPU) e termostato biológico, definindo e defendendo o set point em aproximadamente 37 °C.",
+        "C": "Incorreta: o córtex pré-frontal participa do planejamento de ações conscientes (como vestir agasalhos), mas não funciona como o termostato autonômico central; 41 °C é nível crítico de hipertermia/insolação.",
+        "D": "Incorreta: as glândulas sudoríparas são órgãos efetores periféricos de dissipação de calor e não o centro regulador de comando."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "2",
+          "37"
+        ],
+        "fundamentacao": "Slides 2 e 37.",
+        "trechos_apoio": [
+          "Hipotálamo (Área Pré-óptica): Funciona como a CPU e o termostato central do corpo. Ele define o Set Point em ~37°C (o valor de referência que o corpo busca defender)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q002",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 2,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "Respostas Efetoras ao Frio (Vasoconstrição e Tremores)",
+      "enunciado": "Quando os termorreceptores detectam uma queda na temperatura ambiente, o hipotálamo dispara sinais eferentes para reter e produzir calor. Como a vasoconstrição periférica e os tremores musculares operam nessa resposta compensatória?",
+      "alternativas": {
+        "A": "A vasoconstrição dilata os vasos da derme para aquecer o ar adjacente, e os tremores promovem resfriamento por convecção.",
+        "B": "A vasoconstrição estreita os vasos da pele para reduzir o sangue na superfície e reter calor no núcleo corporal; os tremores consistem em movimentos involuntários que convertem energia mecânica e metabólica diretamente em calor.",
+        "C": "A vasoconstrição interrompe a oxigenação do encéfalo, enquanto os tremores reduzem o consumo mitocondrial de ATP a zero.",
+        "D": "Ambos aumentam a taxa de suor para gerar uma camada de vapor aquecido ao redor da epiderme."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a vasoconstrição diminui (em vez de dilatar) os vasos periféricos, e tremores musculares produzem calor térmico, não resfriamento.",
+        "B": "Correta: a vasoconstrição reduz o fluxo sanguíneo superficial preservando o calor no compartimento central (órgãos vitais), e os tremores musculares involuntários dissipam calor diretamente a partir do metabolismo contrátil.",
+        "C": "Incorreta: o fluxo sanguíneo central (inclusive o cerebral) é estritamente preservado durante a resposta ao frio; ademais, o tremor eleva o consumo de ATP para gerar calor.",
+        "D": "Incorreta: o suor é um mecanismo de perda de calor ativado em resposta ao calor (vasodilatação e sudorese), sendo inibido na exposição ao frio."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "38",
+          "39"
+        ],
+        "fundamentacao": "Slides 3 e 38-39.",
+        "trechos_apoio": [
+          "Vasoconstrição: Estreita os vasos da pele para diminuir o sangue na superfície e reter o calor no centro do corpo. / Tremores Musculares: Movimentos rápidos e involuntários dos músculos que convertem energia em calor direto."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q003",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 3,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "Tecido Adiposo Marrom e Termogênese sem Tremores",
+      "enunciado": "O organismo dispõe de vias metabólicas especializadas para a produção de calor sem a necessidade de contrações musculares esqueléticas. Esse mecanismo biofísico é denominado:",
+      "alternativas": {
+        "A": "Termogênese associada ao tremor muscular em fibras de contração rápida.",
+        "B": "Metabolismo do tecido adiposo marrom, que realiza a queima especializada de gordura para produzir calor sem tremer (termogênese não associada a tremores).",
+        "C": "Exaustão térmica induzida pela vasodilatação capilar esplâncnica.",
+        "D": "Dissipação radiante passiva mediada por ondas ultravioleta tipo C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o mecanismo citado no enunciado é explicitamente sem contração/tremores musculares.",
+        "B": "Correta: o tecido adiposo marrom é metabolicamente especializado na produção de calor direto pela oxidação lipídica, constituindo a termogênese não associada a tremores.",
+        "C": "Incorreta: a exaustão térmica é um distúrbio decorrente do estresse por calor e desidratação, não um mecanismo fisiológico de retenção/produção de calor.",
+        "D": "Incorreta: o corpo humano emite calor sob a forma de radiação infravermelha (dissipação) e não gera radiação UVC."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "39"
+        ],
+        "fundamentacao": "Slides 3 e 39.",
+        "trechos_apoio": [
+          "Metabolismo (Tecido Adiposo Marrom): Queima especializada de gordura para produzir calor sem necessidade de tremer (termogênese não associada a tremores)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q004",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 4,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "A Radiação Infravermelha como Principal Via de Perda Térmica",
+      "enunciado": "O corpo humano perde calor continuamente para o ambiente por meio de diferentes processos físicos. Em condições basais, qual via representa a maior parcela percentual dessa perda e por meio de qual fenômeno ondulatório ela ocorre?",
+      "alternativas": {
+        "A": "Condução direta com o solo, respondendo por 80% das perdas térmicas corporais.",
+        "B": "Radiação, responsável por cerca de 60% da perda térmica basal, ocorrendo pela emissão contínua de ondas na faixa do infravermelho.",
+        "C": "Evaporação cutânea, que responde obrigatoriamente por 90% do calor eliminado em repouso.",
+        "D": "Emissão de micro-ondas acústicas pelas artérias musculares profundas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: condução e convecção somadas respondem por apenas 18% da perda de calor e dependem de gradientes e contato com ar/meio.",
+        "B": "Correta: a radiação térmica é a principal via basal de perda de calor, perfazendo 60% do total dissipado por meio da emissão contínua de ondas eletromagnéticas infravermelhas.",
+        "C": "Incorreta: a evaporação basal responde por cerca de 22% das perdas térmicas, só assumindo o papel predominante em ambientes muito quentes ou durante exercício físico intenso.",
+        "D": "Incorreta: o calor corporal radiante é emitido como ondas eletromagnéticas infravermelhas e não na forma de micro-ondas sonoras/mecânicas."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "39"
+        ],
+        "fundamentacao": "Slides 3 e 39.",
+        "trechos_apoio": [
+          "Radiação (60% da perda): Principal via de perda térmica basal; ocorre pela emissão contínua de calor na forma de ondas infravermelhas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q005",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 5,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "Biofísica da Sudorese e Calor Latente de Evaporação",
+      "enunciado": "A evaporação do suor na superfície da pele é um recurso termorregulatório vital para impedir o superaquecimento. Do ponto de vista biofísico, por que o suor precisa evaporar para refrigerar o corpo e quanto calor é consumido nesse processo?",
+      "alternativas": {
+        "A": "A refrigeração decorre da saída mecânica do líquido da glândula; cada grama de suor consome 10 kcal ao atingir o poro.",
+        "B": "A refrigeração só ocorre com a mudança de estado físico de líquido para vapor na pele, processo que consome 0,58 kcal por cada grama de água evaporada (responsável por cerca de 22% da perda basal).",
+        "C": "O suor drena o calor porque congela o estrato córneo epitelial imediatamente após ser secretado.",
+        "D": "A água do suor atua unicamente como condutora pura de elétrons para anular o potencial de repouso das fibras motoras."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a perda de calor depende criticamente da mudança de fase (evaporação) e o valor calórico consumido é de 0,58 kcal/g (e não 10 kcal).",
+        "B": "Correta: o mecanismo de resfriamento depende do calor latente de vaporização, consumindo exatamente 0,58 kcal para cada grama de água evaporada da superfície da pele (perfazendo cerca de 20% a 22% da perda de calor).",
+        "C": "Incorreta: o suor é expelido à temperatura da pele/sangue e não sofre congelamento durante a termólise fisiológica.",
+        "D": "Incorreta: o mecanismo da sudorese é termodinâmico (troca de calor por mudança de estado) e não um condutor galvânico para anular potenciais musculares."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "39"
+        ],
+        "fundamentacao": "Slides 3 e 39.",
+        "trechos_apoio": [
+          "Evaporação / Sudorese (22% - 0,58 kcal/g): Eliminação de calor pela transformação do suor líquido em vapor na pele, consumindo 0,58 kcal por cada grama de água evaporada."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q006",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 6,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "Mecânica da Condução e Convecção Térmica",
+      "enunciado": "Condução e convecção representam juntas aproximadamente 18% da perda térmica do corpo humano. O que diferencia fisicamente esses dois mecanismos na termorregulação?",
+      "alternativas": {
+        "A": "A condução ocorre por ondas eletromagnéticas no vácuo, enquanto a convecção depende de reações enzimáticas no fígado.",
+        "B": "A condução é a transferência de calor por contato direto com superfícies ou objetos mais frios; a convecção dá-se pela circulação de massas fluidas (como o ar ou a água) ao redor do corpo.",
+        "C": "A condução exige obrigatoriamente a presença de ar em alta velocidade, e a convecção ocorre exclusivamente pelo contato com sólidos.",
+        "D": "A condução e a convecção ocorrem apenas em indivíduos que apresentam hiperpirexia acima de 42 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a transferência por ondas eletromagnéticas é radiação; convecção é transporte mecânico de calor por fluidos, não reação hepática.",
+        "B": "Correta: condução é a troca térmica molecular por contato direto entre corpos com diferença de temperatura, e convecção envolve a movimentação de fluidos (correntes de ar ou fluxo de água) que removem o calor adjacente à pele.",
+        "C": "Incorreta: inverte as definições físicas dos dois fenômenos.",
+        "D": "Incorreta: são processos biofísicos universais e contínuos que ocorrem na faixa fisiológica normal (eutermia)."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "40"
+        ],
+        "fundamentacao": "Slides 3 e 40.",
+        "trechos_apoio": [
+          "Condução e Convecção (18%): Transferência direta de calor por contato com objetos/superfícies frias (condução) ou pela circulação do ar ou água ao redor do corpo (convecção)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q007",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 7,
+      "tema": "O Espectro Térmico",
+      "subtema": "Febre versus Hipertermia",
+      "enunciado": "Embora ambas se manifestem por elevação da temperatura corporal, a febre e a hipertermia possuem mecanismos fisiopatológicos inteiramente distintos. Qual critério biofísico diferencia essas duas condições?",
+      "alternativas": {
+        "A": "Na febre ocorre um aumento descontrolado por falha total dos efetores; na hipertermia há redução proposital do set point.",
+        "B": "A febre é um aumento regulado da temperatura comandado pela elevação do set point no hipotálamo; a hipertermia é um aumento descontrolado que sobrepuja a dissipação sem alteração do set point (frequentemente > 41 °C).",
+        "C": "A febre não responde a antipiréticos e a hipertermia é rapidamente revertida pelo uso de anti-inflamatórios inibidores da COX-2.",
+        "D": "A hipertermia ocorre exclusivamente entre 36,7 °C e 37,1 °C, e a febre só existe quando a temperatura cai abaixo de 35 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte os conceitos fundamentais; a febre é o aumento regulado (novo set point), e a hipertermia é o ganho descontrolado sem regulação central.",
+        "B": "Correta: a febre é uma resposta fisiológica regulada em que o hipotálamo reprograma o set point para um nível superior; a hipertermia consiste em elevação térmica descontrolada por falha na termólise ou sobrecarga ambiental extrema, mantendo o set point inalterado.",
+        "C": "Incorreta: a febre responde a antipiréticos porque envolve a via das prostaglandinas; a hipertermia clássica não responde aos inibidores de COX porque o set point hipotalâmico não foi alterado.",
+        "D": "Incorreta: 36,7 °C a 37,1 °C define a eutermia basal, e temperatura abaixo de 35 °C configura hipotermia."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "4",
+          "40",
+          "41"
+        ],
+        "fundamentacao": "Slides 4 e 40-41.",
+        "trechos_apoio": [
+          "Febre: Trata-se de um aumento regulado da temperatura corporal, ocorrendo quando o hipotálamo define um novo ponto de ajuste (set point) superior. / Hipertermia: Representa um aumento descontrolado da temperatura corporal, ocorrendo tipicamente acima de 41°C."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q008",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 8,
+      "tema": "O Espectro Térmico",
+      "subtema": "Anapirexia versus Hipotermia",
+      "enunciado": "No espectro dos estados térmicos corporais, a anapirexia e a hipotermia cursam com valores térmicos reduzidos. Como a biofísica clínica distingue esses dois quadros clínicos?",
+      "alternativas": {
+        "A": "A anapirexia é uma elevação súbita do set point e a hipotermia é o equilíbrio basal do corpo.",
+        "B": "A anapirexia consiste em uma queda regulada da temperatura corporal (novo ajuste central mais baixo), enquanto a hipotermia é uma queda não regulada decorrente de perdas térmicas que sobrepujam a produção, caindo para menos de 35 °C.",
+        "C": "Ambas representam aumentos descontrolados da temperatura cerebral acima de 42 °C.",
+        "D": "A hipotermia é mediada pela liberação de interleucina-6 (IL-6), e a anapirexia resulta da inibição mecânica do tecido ósseo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a anapirexia é um estado de redução (não elevação) da temperatura regulada centralmente; a eutermia é que constitui o equilíbrio basal.",
+        "B": "Correta: a anapirexia é uma redução regulada e coordenada pelo sistema nervoso (queda do set point), enquanto a hipotermia é uma queda não regulada (< 35 °C) em que o organismo é sobrepujado pelo frio.",
+        "C": "Incorreta: define quadros de hipotermia como aumentos térmicos extremos, o que é um contrassenso conceitual.",
+        "D": "Incorreta: IL-6 é uma citocina pirogênica pró-inflamatória causadora de febre, e o tecido ósseo não comanda a anapirexia."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "4",
+          "40",
+          "41"
+        ],
+        "fundamentacao": "Slides 4 e 40-41.",
+        "trechos_apoio": [
+          "Anapirexia: Consiste em uma queda regulada da temperatura corporal. / Hipotermia: Queda não regulada (< 35°C)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q009",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 9,
+      "tema": "A Cascata da Febre",
+      "subtema": "Via Bioquímica e o Reset do Hipotálamo",
+      "enunciado": "A febre é desencadeada por uma cascata de sinalização precisa em resposta a agentes agressores. Assinale a sequência cronológica correta dos intermediários envolvidos no aumento febril:",
+      "alternativas": {
+        "A": "Vasoconstrição cutânea → Produção de nitrogênio líquido → Queda do set point → Eutermia.",
+        "B": "Pirógenos Exógenos (infecção) → Citocinas Pró-inflamatórias (IL-1, IL-6) → Indução de COX-2 / Prostaglandina E2 (PGE₂) → Reset do Hipotálamo com elevação do set point.",
+        "C": "Prostaglandina E2 → Invasão bacteriana → Neutralização de IL-1 → Sudorese profusa imediata.",
+        "D": "Tremores musculares primários → Formação de cristais pontiagudos de gelo → Relaxamento vascular hipotalâmico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: nitrogênio líquido é um agente artificial de crioterapia (-196 °C), sem qualquer relação com a gênese biológica da febre.",
+        "B": "Correta: a cascata fisiopatológica inicia com pirógenos exógenos microbianos, os quais induzem a secreção de citocinas pró-inflamatórias (IL-1, IL-6), ativando a enzima COX-2 para sintetizar PGE₂, resultando no reset do termostato hipotalâmico para um patamar mais alto.",
+        "C": "Incorreta: inverte os eventos ao colocar a PGE₂ antes da infecção e pirógenos exógenos.",
+        "D": "Incorreta: formação de cristais de gelo intracelulares é o mecanismo lesivo da crioterapia e não da febre infecciosa."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "5",
+          "41",
+          "43"
+        ],
+        "fundamentacao": "Slides 5 e 41-43.",
+        "trechos_apoio": [
+          "1. Pirógenos Exógenos (Infecção) → 2. Citocinas Pró-inflamatórias (IL-1, IL-6) → 3. COX-2 / Prostaglandina E2 (PGE₂) → 4. Reset do Hipotálamo (Elevação do Set Point)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q010",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 10,
+      "tema": "Precisão da Medida Central",
+      "subtema": "Classificação dos Locais Anatômicos de Aferição",
+      "enunciado": "Na prática biomédica e hospitalar, a escolha do sítio anatômico determina a confiabilidade do registro da temperatura central. Com base na classificação de precisão apresentada na apostila, assinale a opção correta:",
+      "alternativas": {
+        "A": "A axila e a cavidade oral são consideradas padrão-ouro devido à ausência de interferências externas.",
+        "B": "A artéria pulmonar e o esôfago são classificados como os melhores locais (padrão-ouro); a axila e a cavidade oral são consideradas medidas pobres.",
+        "C": "O reto é o local mais dinâmico e rápido, não apresentando qualquer tipo de latência temporal.",
+        "D": "A membrana timpânica não tem relação com a temperatura central, sendo desprovida de valor clínico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: axila e cavidade oral são classificadas na apostila como sítios de aferição \"pobres\", vulneráveis a sudorese, fluxo aéreo e contato superficial.",
+        "B": "Correta: artéria pulmonar e esôfago distal são o padrão-ouro (\"melhor\"), ao passo que membrana timpânica, bexiga e reto são \"bons\", e axila e cavidade oral figuram na categoria \"pobre\".",
+        "C": "Incorreta: a aferição retal apresenta alta latência (demora para refletir variações térmicas agudas do núcleo central).",
+        "D": "Incorreta: a membrana timpânica é classificada como um \"bom\" sítio de aferição porque compartilha suprimento arterial que permite estimar a temperatura encefálica."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "6",
+          "43"
+        ],
+        "fundamentacao": "Slides 6 e 43.",
+        "trechos_apoio": [
+          "MELHOR: Artéria Pulmonar (Padrão-Ouro), Esôfago / BOM: Membrana Timpânica (Estima temp. cerebral), Bexiga, Reto (Alta latência) / POBRE: Axila, Cavidade Oral."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q011",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 11,
+      "tema": "O Limite: Competição por Sangue",
+      "subtema": "Sobrecarga Cardiovascular em Exercício Intenso sob Calor",
+      "enunciado": "Durante a prática de exercícios físicos intensos em ambientes com temperatura elevada, ocorre um dilema hemodinâmico crítico entre a demanda metabólica e a dissipação de calor. Esse conflito fisiológico caracteriza-se por:",
+      "alternativas": {
+        "A": "Os músculos exigirem oxigênio para sustentar o esforço e a pele exigir fluxo sanguíneo para dissipar calor por suor e radiação; quando essa dupla demanda excede o volume central, ocorre sobrecarga cardiovascular e neurológica.",
+        "B": "O sangue deixar de transportar oxigênio e passar a conduzir exclusivamente gás nitrogênio sob alta pressão.",
+        "C": "Os vasos da pele sofrerem vasoconstrição máxima, acumulando todo o volume sanguíneo no córtex occipital.",
+        "D": "A eliminação completa do débito cardíaco como estratégia reflexa de proteção contra infartos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o exercício sob calor intenso gera disputa pelo volume circulante: a musculatura esquelética requisita perfusão/O₂ para contração, enquanto o sistema termorregulador requer vasodilatação cutânea para transferir calor à pele; se a demanda combinada ultrapassar a capacidade hemodinâmica central, deflagram-se sobrecarga cardíaca e colapso neurológico.",
+        "B": "Incorreta: a hemoglobina continua transportando oxigênio e gás carbônico; não há geração de gás nitrogênio fisiológico no sangue.",
+        "C": "Incorreta: no calor e esforço, os vasos cutâneos se dilatam para favorecer a termólise superficial, e não se fecham por vasoconstrição.",
+        "D": "Incorreta: o coração responde elevando o débito cardíaco (taquicardia) para tentar suprir as duas frentes; a anulação do débito levaria à parada circulatória imediata."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "7",
+          "44",
+          "45"
+        ],
+        "fundamentacao": "Slides 7 e 44-45.",
+        "trechos_apoio": [
+          "Demanda Muscular: Músculo exige O₂ (para sustentar metabolismo intenso). / Demanda Cutânea: Pele exige fluxo sanguíneo (para dissipar calor). / Sobrecarga Cardiovascular e Neurológica: Ocorre quando a demanda dupla excede o volume central."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q012",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 12,
+      "tema": "Exaustão vs. Insolação",
+      "subtema": "Quadro Clínico e Gravidade da Insolação por Esforço (EHS)",
+      "enunciado": "A diferenciação entre Exaustão Térmica e Insolação por Esforço (Exertional Heat Stroke — EHS) é indispensável para a conduta médica de urgência. Quais parâmetros clínicos definem a Insolação por Esforço segundo o quadro comparativo da aula?",
+      "alternativas": {
+        "A": "Temperatura central menor que 40 °C, pele sempre encharcada de suor, estado mental intacto e prognóstico sem risco à vida.",
+        "B": "Temperatura central superior a 41 °C, pele seca ou com sudorese variável, comprometimento do estado mental (confusão, delírio, síncope) e condição de emergência clínica potencialmente fatal.",
+        "C": "Temperatura retal constante de 36,8 °C e ausência completa de sobrecarga cardíaca.",
+        "D": "Febre com aumento de calafrios que reage imediatamente a compressas com gelo na axila."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: temperatura < 40 °C, sudorese intensa, estado mental lúcido (apenas tontura) e rápida recuperação definem o quadro mais brando de Exaustão Térmica.",
+        "B": "Correta: a Insolação por Esforço é uma emergência médica gravíssima e potencialmente fatal, caracterizada por temperatura central > 41 °C, desregulação da sudorese (pele seca ou suor variável) e dano neurológico evidente (confusão mental, delírio ou síncope).",
+        "C": "Incorreta: 36,8 °C situa-se na faixa de normalidade basal (eutermia), incompatível com insolação.",
+        "D": "Incorreta: confunde insolação por esforço (falha termolítica severa com hipertermia descontrolada) com uma reação febril comum."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "8",
+          "45"
+        ],
+        "fundamentacao": "Slides 8 e 45.",
+        "trechos_apoio": [
+          "INSOLAÇÃO POR ESFORÇO (EHS): TEMP CENTRAL: > 41°C / PELE: Seca ou sudorese variável / ESTADO MENTAL: Confusão, delírio, síncope / GRAVIDADE: EMERGÊNCIA CLÍNICA FATAL."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q013",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 13,
+      "tema": "Anatomia da Crioterapia",
+      "subtema": "As Três Fases da Destruição Tecidual pelo Frio Extremo (-196 °C)",
+      "enunciado": "A crioterapia utiliza frio extremo com nitrogênio líquido a -196 °C para erradicar tecidos anômalos através de três fases biofísicas sequenciais. Qual evento ocorre tipicamente na Fase 2 desse processo ablativo?",
+      "alternativas": {
+        "A": "Aumento abrupto da proliferação celular de melanócitos funcionais.",
+        "B": "Congelamento rápido da água intracelular gerando cristais pontiagudos de gelo que rasgam a membrana, acompanhado de microtrombos vasculares que causam isquemia e necrose.",
+        "C": "Irradiação do tumor com fótons ionizantes de alta frequência para quebrar o DNA.",
+        "D": "Aquecimento tecidual acima de 50 °C por fricção mecânica controlada."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o congelamento destrói as células e não induz proliferação celular.",
+        "B": "Correta: a Fase 2 (Isquemia e Necrose) caracteriza-se pela formação de cristais de gelo pontiagudos que rompem mecanicamente a membrana plasmática, associada à formação de trombos microvasculares locais que interrompem o fluxo (isquemia) e consolidam a necrose.",
+        "C": "Incorreta: a crioterapia baseia-se em temperatura criogênica líquida (-196 °C) e não na emissão de radiações ionizantes (radioterapia).",
+        "D": "Incorreta: a crioterapia opera pelo frio extremo e não por elevação de calor/fricção térmica."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "9",
+          "46",
+          "47"
+        ],
+        "fundamentacao": "Slides 9 e 46-47.",
+        "trechos_apoio": [
+          "Fase 2: Isquemia e Necrose: A água intracelular congela rapidamente, formando cristais pontiagudos de gelo que rasgam a membrana celular. Simultaneamente, formam-se microtrombos nos vasos microscópicos ao redor, interrompendo a passagem de sangue (isquemia) e matando as células (necrose)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q014",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 14,
+      "tema": "Alvos Oncológicos do Frio",
+      "subtema": "O Mnemônico BCL e a Sensibilidade dos Melanócitos",
+      "enunciado": "O mnemônico BCL sintetiza os três tumores cutâneos tratáveis por crioterapia. Em relação ao componente \"L\" (Lentigo Maligno), qual fundamento biofísico-celular justifica a alta eficácia da ablação pelo frio nessa neoplasia?",
+      "alternativas": {
+        "A": "Os melanócitos são células extremamente resistentes ao frio, exigindo radiação ultravioleta paralela para morrerem.",
+        "B": "O tratamento aproveita a extrema sensibilidade térmica dos melanócitos, os quais sofrem morte celular com temperaturas menos negativas do que as demais células da pele.",
+        "C": "O Lentigo Maligno prolifera exclusivamente no tecido adiposo marrom profundo.",
+        "D": "O frio catalisa a síntese acelerada de melanina espessa que bloqueia a passagem de hemoglobina arterial."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: os melanócitos caracterizam-se por sua alta fragilidade e vulnerabilidade térmica perante o congelamento, e não por resistência.",
+        "B": "Correta: o sucesso da crioterapia no Lentigo Maligno decorre da marcante vulnerabilidade dos melanócitos ao frio, que sofrem destruição térmica letal em temperaturas menos severas que queratinócitos e fibroblastos.",
+        "C": "Incorreta: o lentigo maligno é uma neoplasia epitelial fotoexposta da pele e não uma afecção do tecido adiposo marrom.",
+        "D": "Incorreta: a finalidade oncológica da criocirurgia é necrosar e promover a ablação total da lesão, e não estimular produção de pigmento protetor."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "10",
+          "48",
+          "49"
+        ],
+        "fundamentacao": "Slides 10 e 48-49.",
+        "trechos_apoio": [
+          "L - Lentigo Maligno: Uma forma inicial/superficial de melanoma comum em áreas expostas ao sol. O tratamento tem sucesso porque aproveita a extrema sensibilidade térmica dos melanócitos, que morrem com temperaturas menos negativas do que as outras células da pele."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q015",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 15,
+      "tema": "A Lente Térmica e Aplicações Clínicas da Termografia",
+      "subtema": "Princípio do Termograma e Mapeamento Diagnóstico",
+      "enunciado": "A termografia diagnóstica capta a radiação infravermelha emitida pela microcirculação (a 1-2 mm da pele) e a traduz em mapas térmicos coloridos. Assinale a alternativa que associa corretamente as áreas clínicas às suas respectivas aplicações diagnósticas citadas na aula:",
+      "alternativas": {
+        "A": "Na Medicina Forense estima-se o tempo de morte (algor mortis) pela curva de resfriamento corporal; na Oncologia detecta-se a neovascularização tumoral por zonas de hipertermia assimétrica.",
+        "B": "Na Desportiva aplica-se o método para congelar ligamentos rompidos; na Angiologia a termografia mapeia a dilatação pupilar.",
+        "C": "Em Ortopedia o exame mede o diâmetro da fita dupla de DNA no sangue periférico.",
+        "D": "A termografia substitui a dosimetria radioterápica ao emitir raios X de baixa frequência diretamente na medula óssea."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a termografia forense afere as curvas de perda de calor (algor mortis) para cálculo do tempo de óbito, enquanto na oncologia identifica áreas de calor anormal (hipertermia local/assimétrica) induzidas pela angiogênese e metabolismo dos tumores.",
+        "B": "Incorreta: termografia é um método de diagnóstico por imagem infravermelha não invasivo (sem contato); congelar tecidos é crioterapia, e dilatação pupilar é exame oftalmológico.",
+        "C": "Incorreta: o termograma mapeia gradientes térmicos cutâneos e não dimensões atômicas ou moleculares de ácidos nucleicos.",
+        "D": "Incorreta: a câmera termográfica é puramente receptora passiva da radiação infravermelha emitida pelo paciente, não emitindo raios X ou qualquer feixe ionizante."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "11",
+          "12",
+          "50",
+          "53"
+        ],
+        "fundamentacao": "Slides 11, 12, 50-53.",
+        "trechos_apoio": [
+          "Medicina Forense: Estimativa do tempo de óbito (algor mortis) mediante a análise da curva de resfriamento corporal em relação à temperatura ambiente. / Oncologia: Identificação de lesões malignas através do mapeamento da neovascularização tumoral (tumores produzem novos vasos e consomem mais glicose, gerando zonas de calor assimétrico)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q016",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 16,
+      "tema": "O Centro de Comando",
+      "subtema": "Vias Aferentes e Eferentes no Arco Reflexo Térmico",
+      "enunciado": "O arco reflexo termorregulatório integra a detecção periférica e visceral com o centro integrador e os efetores. Como se organizam os sinais aferentes e eferentes nesse circuito?",
+      "alternativas": {
+        "A": "Sinais aferentes saem do hipotálamo em direção à pele para evaporar o suor; sinais eferentes captam a temperatura externa nos ossos longos.",
+        "B": "Termorreceptores na pele e vísceras detectam variações térmicas e enviam sinais aferentes ao hipotálamo; este processa a informação e emite ordens eferentes (motoras e autonômicas) para os efetores realizarem o ajuste térmico.",
+        "C": "O controle térmico opera exclusivamente por via endócrina humoral, sem participação de potenciais de ação ou vias neurais aferentes.",
+        "D": "Os sinais eferentes dilatam permanentemente as artérias pulmonares para anular a troca gasosa durante o frio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: inverte o fluxo do arco reflexo; sinais aferentes são sensoriais (periferia → centro) e eferentes são motores/efetores (centro → periferia).",
+        "B": "Correta: termorreceptores cutâneos e viscerais transmitem a informação térmica pelas vias aferentes até a área pré-óptica do hipotálamo; o centro integrador envia ordens motoras e autonômicas via sinais eferentes para os órgãos efetores executarem a resposta compensatória.",
+        "C": "Incorreta: o reflexo térmico é primordialmente neurovegetativo rápido, utilizando fibras nervosas e potenciais de ação somáticos e autonômicos.",
+        "D": "Incorreta: a resposta eferente não anula as trocas gasosas pulmonares vitais, modulando sim o tônus vascular periférico e muscular."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "2",
+          "36",
+          "38"
+        ],
+        "fundamentacao": "Slides 2 e 36-38.",
+        "trechos_apoio": [
+          "Termorreceptores (Pele e Vísceras): Sensores biológicos espalhados pelo corpo detectam variações térmicas externas e internas. / Sinais Aferentes: Essas informações são enviadas em direção ao Sistema Nervoso Central. / Sinais Eferentes: O cérebro envia ordens motoras e autonômicas para a periferia. / Resposta Efetora (Ajuste Térmico): Execução de mecanismos biológicos..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q017",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 17,
+      "tema": "O Centro de Comando",
+      "subtema": "Respostas Efetoras ao Calor (Vasodilatação Cutânea e Sudorese)",
+      "enunciado": "Quando a temperatura central sobe acima do set point, o hipotálamo dispara mecanismos compensatórios de termólise. Quais são as respostas efetoras primárias ativadas para reduzir a carga térmica do corpo?",
+      "alternativas": {
+        "A": "Vasoconstrição da derme profunda e ativação imediata de tremores musculares vigorosos.",
+        "B": "Dilatação dos vasos da pele (vasodilatação periférica) para desviar sangue aquecido para a superfície e ativação das glândulas sudoríparas para dissipação por evaporação.",
+        "C": "Estímulo ao metabolismo mitocondrial do tecido adiposo marrom para queima de lipídios.",
+        "D": "Diminuição abrupta da frequência respiratória para reter o vapor aquecido nos alvéolos pulmonares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: vasoconstrição e tremores musculares são respostas efetoras típicas de defesa contra o frio (ganho/retenção de calor).",
+        "B": "Correta: a perda de calor no estresse térmico ocorre pela vasodilatação cutânea (que aumenta o fluxo sanguíneo na superfície para perdas radiantes e convectivas) combinada à sudorese ativa (resfriamento evaporativo).",
+        "C": "Incorreta: o tecido adiposo marrom atua na termogênese (produção de calor no frio), devendo ser inibido no calor excessivo.",
+        "D": "Incorreta: a retenção de calor não é o objetivo fisiológico frente ao superaquecimento; o organismo promove dissipação ativa."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "2",
+          "3",
+          "38",
+          "39"
+        ],
+        "fundamentacao": "Slides 2, 3 e 38-39.",
+        "trechos_apoio": [
+          "Resposta Efetora (Ajuste Térmico): Execução de mecanismos biológicos (suor, tremores, dilatação ou constrição de vasos) para recolocar a temperatura no Set Point. / Perda de Calor / Dissipação: Radiação (...) Evaporação / Sudorese..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q018",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 18,
+      "tema": "O Espectro Térmico",
+      "subtema": "Faixa de Eutermia e Homeostase Basal",
+      "enunciado": "A normotermia ou eutermia representa a faixa de equilíbrio dinâmico térmico ideal no ser humano. De acordo com os valores quantitativos descritos no material, qual é a faixa de temperatura basal normal?",
+      "alternativas": {
+        "A": "Exatamente de 34,0 °C a 35,0 °C.",
+        "B": "Variação aproximada de 36,7 °C a 37,1 °C.",
+        "C": "Oscilação estrita entre 38,5 °C e 40,0 °C.",
+        "D": "Ponto imutável de 41,2 °C fixado pela área pré-óptica."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: valores abaixo de 35,0 °C caracterizam hipotermia não regulada.",
+        "B": "Correta: a eutermia basal fisiológica no ser humano situa-se na faixa aproximada de 36,7 °C a 37,1 °C.",
+        "C": "Incorreta: temperaturas entre 38,5 °C e 40,0 °C configuram estado de febre ou hipertermia moderada.",
+        "D": "Incorreta: 41,2 °C é um nível crítico de hipertermia/insolação com risco iminente de dano neurológico e morte."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "4",
+          "40"
+        ],
+        "fundamentacao": "Slides 4 e 40.",
+        "trechos_apoio": [
+          "EUTERMIA: Equilíbrio basal (~36,7°C a 37,1°C). É o estado de equilíbrio basal do corpo..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q019",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 19,
+      "tema": "A Cascata da Febre",
+      "subtema": "O Papel dos Pirógenos Exógenos e Citocinas Pró-inflamatórias",
+      "enunciado": "O desenvolvimento da febre depende de mensageiros biológicos que iniciam a comunicação com o encéfalo. Qual é o papel dos pirógenos exógenos e quais mediadores inflamatórios são liberados pelos leucócitos em resposta a essa invasão?",
+      "alternativas": {
+        "A": "Pirógenos exógenos são toxinas ou componentes microbianos externos que induzem as células de defesa a secretarem citocinas pró-inflamatórias, destacando-se a Interleucina-1 (IL-1) e a Interleucina-6 (IL-6).",
+        "B": "São hormônios secretados exclusivamente pela glândula tireoide para reduzir a densidade do tecido ósseo.",
+        "C": "Consistem em enzimas que degradam a água extracelular para impedir a formação de suor.",
+        "D": "São moléculas de nitrogênio líquido produzidas na pele em resposta à exposição solar prolongada."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: os pirógenos exógenos (como lipopolissacarídeos bacterianos e partículas virais) estimulam células imunes a liberarem citocinas pró-inflamatórias (pirógenos endógenos), em especial IL-1 e IL-6, iniciando a cascata da febre.",
+        "B": "Incorreta: pirógenos exógenos são de origem externa/microbiana e não hormônios tireoidianos.",
+        "C": "Incorreta: a secreção de pirógenos visa alertar o sistema imune e central, não degradar água extracelular.",
+        "D": "Incorreta: o nitrogênio líquido (-196 °C) é um agente criogênico externo industrial e não um mediador biológico cutâneo."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "5",
+          "41",
+          "42"
+        ],
+        "fundamentacao": "Slides 5 e 41-42.",
+        "trechos_apoio": [
+          "1. Pirógenos Exógenos (Infecção): São substâncias externas vindas de microrganismos invasores (como bactérias ou vírus) que entram no organismo. / 2. Citocinas Pró-inflamatórias (IL-1, IL-6): O sistema de defesa detecta o invasor e libera sinais químicos de alerta (as interleucinas IL-1 e IL-6)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q020",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 20,
+      "tema": "A Cascata da Febre",
+      "subtema": "Mecanismo Molecular da COX-2 e Prostaglandina E2 (PGE₂)",
+      "enunciado": "No processo febril, a ação das citocinas pró-inflamatórias no endotélio vascular hipotalâmico induz a síntese de mediadores lipídicos. Qual enzima e qual molécula mensageira final desencadeiam a elevação do set point no hipotálamo?",
+      "alternativas": {
+        "A": "A enzima ATPase de sódio-potássio, produzindo ácido lático intracelular.",
+        "B": "A enzima Ciclo-oxigenase 2 (COX-2), que sintetiza a Prostaglandina E2 (PGE₂), atuando no reset do termostato central.",
+        "C": "A enzima amilase salivar, gerando monóxido de carbono no líquido cefalorraquidiano.",
+        "D": "A fosforilase de glicogênio muscular, que converte glicose livre em cristais pontiagudos de gelo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a Na⁺/K⁺-ATPase mantém gradientes iônicos de membrana e não atua na cascata hormonal central da febre.",
+        "B": "Correta: as citocinas ativam a via da COX-2 para sintetizar PGE₂; esta atravessa a barreira hematoencefálica e sinaliza na área pré-óptica hipotalâmica, reajustando o set point para um nível superior.",
+        "C": "Incorreta: a amilase atua na digestão de amido no trato digestório e não na regulação hipotalâmica.",
+        "D": "Incorreta: cristais de gelo pontiagudos formam-se na crioterapia (-196 °C) e não na fisiopatologia da febre."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "5",
+          "42",
+          "43"
+        ],
+        "fundamentacao": "Slides 5 e 42-43.",
+        "trechos_apoio": [
+          "3. COX-2 / Prostaglandina E2 (PGE₂): A enzima COX-2 converte sinais químicos em Prostaglandina E2 (PGE₂), a molécula mensageira que chega ao cérebro. / 4. Reset do Hipotálamo (Elevação do Set Point)..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q021",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 21,
+      "tema": "Precisão da Medida Central",
+      "subtema": "Monitoramento Central Padrão-Ouro e Esofágico",
+      "enunciado": "Em unidades de terapia intensiva e cirurgias complexas, a temperatura deve ser monitorada com a maior fidelidade possível. Quais sítios de aferição são classificados na aula como os melhores (padrão-ouro) e por que apresentam essa acurácia?",
+      "alternativas": {
+        "A": "A cavidade oral e a axila, por não sofrerem interferência do fluxo aéreo externo.",
+        "B": "A artéria pulmonar (padrão-ouro) e o esôfago distal, pois refletem diretamente a temperatura do sangue eferente do núcleo térmico central do organismo.",
+        "C": "O leito ungueal das mãos, pois reflete o tônus dos esfíncteres pré-capilares periféricos.",
+        "D": "A pele da fronte aferida por fita plástica termocrômica descartável."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: axila e cavidade oral são classificadas como \"pobres\" pela alta vulnerabilidade a fatores ambientais e fluxo periférico instável.",
+        "B": "Correta: a artéria pulmonar (aferida por cateter de Swan-Ganz) é o padrão-ouro e o esôfago distal figura na categoria \"melhor\", medindo fidedignamente o núcleo visceral profundo sem latência significativa.",
+        "C": "Incorreta: as extremidades refletem a circulação periférica sujeita a intensa vasoconstrição no frio, distanciando-se da temperatura central.",
+        "D": "Incorreta: fitas termocrômicas cutâneas possuem baixa precisão e sofrem interferência da evaporação e temperatura da sala."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "6",
+          "43"
+        ],
+        "fundamentacao": "Slides 6 e 43.",
+        "trechos_apoio": [
+          "MELHOR: ARTÉRIA PULMONAR (Padrão-Ouro), ESÔFAGO. (...) Esta imagem classifica os locais anatômicos de aferição de temperatura de acordo com a sua capacidade de refletir a real temperatura central."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q022",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 22,
+      "tema": "Precisão da Medida Central",
+      "subtema": "Membrana Timpânica versus Reto",
+      "enunciado": "Na classificação intermediária (\"BOM\") dos locais de aferição, constam a membrana timpânica e o reto. O que fundamenta a utilidade da membrana timpânica e qual a principal limitação fisiológica da aferição retal?",
+      "alternativas": {
+        "A": "A membrana timpânica mede a pressão do tímpano; o reto é o método mais ágil em variações térmicas súbitas.",
+        "B": "A membrana timpânica estima a temperatura cerebral por compartilhar vascularização próxima à artéria carótida; o reto apresenta alta latência temporal para refletir alterações rápidas da temperatura central.",
+        "C": "O reto é o padrão-ouro absoluto hospitalar, superando o cateter de artéria pulmonar.",
+        "D": "A membrana timpânica reflete apenas a temperatura do ar que circula no pavilhão auditivo externo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a membrana timpânica afere radiação térmica infravermelha (não pressão auditiva), e o reto tem alta latência (demora para responder a mudanças térmicas rápidas).",
+        "B": "Correta: a artéria carótida irriga o encéfalo e emite ramos que nutrem o leito timpânico, tornando o tímpano um bom estimador da temperatura cerebral; por sua vez, a massa fecal e o fluxo sanguíneo retal lentificam as respostas (alta latência).",
+        "C": "Incorreta: o padrão-ouro hospitalar é a artéria pulmonar, não a via retal.",
+        "D": "Incorreta: o termômetro timpânico afere a emissão radiante da própria membrana timpânica vascularizada, e não a convecção do ar externo."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "6",
+          "43"
+        ],
+        "fundamentacao": "Slides 6 e 43.",
+        "trechos_apoio": [
+          "BOM: MEMBRANA TIMPÂNICA (Estima temp. cerebral), BEXIGA, RETO (Alta latência)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q023",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 23,
+      "tema": "Precisão da Medida Central",
+      "subtema": "Vulnerabilidades da Medida Axilar e Oral",
+      "enunciado": "A aferição axilar e a oral são comumente utilizadas na rotina clínica ambulatorial, mas são classificadas na apostila como \"pobres\" para estimar o núcleo central. A razão biofísica dessa limitação reside em:",
+      "alternativas": {
+        "A": "Ambas sofrerem interferências locais severas, tais como sudorese, tônus vasomotor periférico, fluxo de ar ambiente e ingestão recente de líquidos, afastando-se da temperatura dos órgãos vitais.",
+        "B": "A boca e a axila emitirem raios gama que descalibram os sensores térmicos eletrônicos.",
+        "C": "Não existirem termômetros capazes de registrar temperaturas inferiores a 37 °C na cavidade oral.",
+        "D": "A axila ter temperatura sempre 3 °C mais elevada do que o sangue da artéria pulmonar."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: as medidas axilar e oral sofrem grandes interferências do ambiente: o ar inspirado/líquidos resfriam ou aquecem a cavidade oral, e o fechamento incompleto da axila e o suor cutâneo falseiam a estimativa do núcleo central profundo.",
+        "B": "Incorreta: tecidos biológicos sadios não emitem radiação ionizante gama.",
+        "C": "Incorreta: termômetros clínicos operam perfeitamente na faixa de 32 °C a 42 °C.",
+        "D": "Incorreta: a temperatura periférica da axila é habitualmente mais baixa (e não 3 °C mais alta) que a temperatura central da artéria pulmonar."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "6",
+          "43"
+        ],
+        "fundamentacao": "Slides 6 e 43.",
+        "trechos_apoio": [
+          "POBRE: AXILA, CAVIDADE ORAL. (...) capacidade de refletir a real temperatura central."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q024",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 24,
+      "tema": "O Limite: Competição por Sangue",
+      "subtema": "Demanda Metabólica Muscular vs. Demanda Cutânea",
+      "enunciado": "O desempenho termorregulatório humano encontra um limite biofísico no chamado \"dilema hemodinâmico\" durante o exercício no calor. Em relação às demandas concorrentes do sistema circulatório, é correto afirmar:",
+      "alternativas": {
+        "A": "O músculo em atividade exige fluxo sanguíneo para suprimento de oxigênio e nutrientes, enquanto o superaquecimento exige fluxo para a pele dissipar calor por suor e radiação.",
+        "B": "A circulação esplâncnica aumenta em dez vezes para absorver a água do estômago em menos de um segundo.",
+        "C": "O coração para de contrair para evitar o atrito viscoso do sangue nas paredes da aorta.",
+        "D": "A pele consome todo o oxigênio arterial, provocando necrose isquêmica instantânea dos músculos locomotores."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: estabelece com clareza o conflito: os músculos em contração contínua requisitam perfusão para oferta de O₂, enquanto a termorregulação demanda redistribuição massiva de débito cardíaco para os plexos venosos dérmicos para promover perda de calor.",
+        "B": "Incorreta: o fluxo sanguíneo para as vísceras (território esplâncnico e renal) é drasticamente reduzido (vasoconstrição simpática) para priorizar músculos e pele.",
+        "C": "Incorreta: o coração responde com aumento marcante da frequência cardíaca e contratilidade (aumento do débito cardíaco).",
+        "D": "Incorreta: a pele exige fluxo para dissipação térmica física, mas os músculos mantêm alto consumo metabólico de oxigênio; não ocorre necrose muscular instantânea no esforço usual."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "7",
+          "44",
+          "45"
+        ],
+        "fundamentacao": "Slides 7 e 44-45.",
+        "trechos_apoio": [
+          "Demanda Muscular: Músculo exige O₂ (Para sustentar metabolismo intenso) / Demanda Cutânea: Pele exige fluxo sanguíneo (Para dissipar calor) / Sobrecarga Cardiovascular e Neurológica: Ocorre quando a demanda dupla excede o volume central."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q025",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 25,
+      "tema": "Exaustão vs. Insolação",
+      "subtema": "Fisiopatologia e Características da Exaustão Térmica",
+      "enunciado": "A Exaustão Térmica representa um estágio de intolerância ao calor associado à depleção hidroeletrolítica. Quais achados clínicos diferenciam essa condição de uma insolação grave?",
+      "alternativas": {
+        "A": "Temperatura central invariavelmente acima de 43 °C e ausência completa de tônus muscular periférico.",
+        "B": "Temperatura central mantida abaixo de 40 °C, sudorese intensa, estado mental relativamente preservado (podendo haver tontura) e rápida recuperação após repouso e hidratação.",
+        "C": "Delírio profundo, parada cardiorrespiratória reflexa e descamação bolhosa epidérmica imediata.",
+        "D": "Bloqueio definitivo da sudorese com pele quente e avermelhada desde o primeiro minuto de repouso."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: temperatura central > 41 °C e colapso caracterizam a insolação (EHS) e não a exaustão.",
+        "B": "Correta: a exaustão térmica apresenta temperatura central abaixo de 40 °C, preservação da sudorese abundante (pele encharcada), estado mental consciente (tontura, fraqueza, náusea) e evolução favorável rápida quando resfriado e reidratado.",
+        "C": "Incorreta: confusão mental severa, delírio e síncope apontam para o diagnóstico de insolação por esforço.",
+        "D": "Incorreta: a pele na exaustão térmica permanece úmida e fria pela sudorese profusa e vasoconstrição reflexa da hipotensão postural."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "8",
+          "45"
+        ],
+        "fundamentacao": "Slides 8 e 45.",
+        "trechos_apoio": [
+          "EXAUSTÃO TÉRMICA: TEMP CENTRAL: < 40°C / PELE: Sudorese intensa / ESTADO MENTAL: Preservado (Tontura) / GRAVIDADE: Recuperação rápida."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q026",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 26,
+      "tema": "Anatomia da Crioterapia",
+      "subtema": "A Fase 1: Transferência Rápida de Calor",
+      "enunciado": "A aplicação do agente criogênico na superfície tecidual desencadeia a Fase 1 da crioterapia ablativa. O que caracteriza essa fase inicial sob a ótica física?",
+      "alternativas": {
+        "A": "A entrada instantânea de calor radiante vindo do ambiente para aprofundar a lesão celular.",
+        "B": "A transferência abrupta de calor na qual o tecido-alvo perde energia térmica rapidamente para o nitrogênio líquido a -196 °C por condução direta.",
+        "C": "A fagocitose imediata de restos celulares necróticos pelos macrófagos teciduais.",
+        "D": "A indução da vasodilatação de rebote mediada por prostaglandinas exógenas."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o calor flui do corpo mais quente (tecido) para o mais frio (nitrogênio líquido), nunca o inverso.",
+        "B": "Correta: a Fase 1 consiste no gradiente térmico extremo: o tecido biológico cede calor abruptamente para o nitrogênio líquido a -196 °C, iniciando a queda precipitada de temperatura.",
+        "C": "Incorreta: a fagocitose imune e limpeza de detritos compõem a Fase 3 (Inflamação e Destruição), que ocorre tardiamente durante o descongelamento.",
+        "D": "Incorreta: o choque térmico pelo frio intenso provoca congelamento físico direto e não vasodilatação inicial de rebote."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "9",
+          "46"
+        ],
+        "fundamentacao": "Slides 9 e 46.",
+        "trechos_apoio": [
+          "FASE 1: TRANSFERÊNCIA RÁPIDA DE CALOR (O tecido perde calor para o agente criogênico). / O tecido-alvo perde calor de forma abrupta para o agente criogênico ao entrar em contato direto com a temperatura de -196°C."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q027",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 27,
+      "tema": "Anatomia da Crioterapia",
+      "subtema": "A Fase 3: Inflamação e Destruição Imune",
+      "enunciado": "Após o congelamento e a isquemia promovidos pela crioterapia, o tecido atinge a Fase 3 do procedimento. Qual é o papel biológico dessa fase durante o descongelamento?",
+      "alternativas": {
+        "A": "Restaurar integralmente a vascularização original do tumor sem deixar cicatrizes.",
+        "B": "Deflagrar um processo inflamatório intenso, no qual o sistema imunológico fagocita e remove os restos celulares mortos, consolidando a ablação total da lesão.",
+        "C": "Resfriar novamente o tecido a -196 °C através de reações endotérmicas enzimáticas endógenas.",
+        "D": "Inibir a chegada de leucócitos para impedir qualquer resposta inflamatória local."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o objetivo oncológico é a destruição permanente e necrose do tecido neoplásico, não a sua regeneração integral.",
+        "B": "Correta: na Fase 3 (durante e após o descongelamento), os mediadores de dano tecidual atraem neutrófilos e macrófagos que promovem lise inflamatória e fagocitose dos restos necróticos, atingindo a ablação total do tumor.",
+        "C": "Incorreta: as reações bioquímicas não produzem temperaturas criogênicas espontâneas de -196 °C.",
+        "D": "Incorreta: a resposta inflamatória pós-congelamento é intensa e necessária para a remoção completa dos detritos celulares tumorais."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "9",
+          "47"
+        ],
+        "fundamentacao": "Slides 9 e 47.",
+        "trechos_apoio": [
+          "FASE 3: INFLAMAÇÃO E DESTRUIÇÃO (Ablação total do tecido alvo). / Conforme o tecido descongela, o sistema imune deflagra um processo inflamatório intenso para fagocitar e remover os restos celulares mortos, resultando na ablação total (destruição e eliminação) da lesão."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q028",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 28,
+      "tema": "Alvos Oncológicos do Frio",
+      "subtema": "O Mnemônico BCL: Basalioma e Carcinoma Espinocelular",
+      "enunciado": "O mnemônico BCL organiza as três indicações tumorais clássicas da crioterapia dermatológica. Quais características definem os componentes \"B\" e \"C\" dessa classificação clínica?",
+      "alternativas": {
+        "A": "\"B\" refere-se a queimaduras térmicas e \"C\" a calosidades plantares dolorosas causadas por fricção mecânica.",
+        "B": "\"B\" representa o Basalioma (Carcinoma Basocelular), ideal para lesões superficiais de baixo risco; \"C\" representa o Carcinoma Espinocelular, sendo altamente eficaz em formas superficiais/iniciais como a Doença de Bowen (in situ).",
+        "C": "\"B\" e \"C\" designam lesões metastáticas pulmonares profundas acessíveis apenas por broncoscopia aberta.",
+        "D": "\"B\" e \"C\" representam sarcomas ósseos congênitos tratados com aplicação de bolsas de gelo comum a 0 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o mnemônico BCL é voltado especificamente a tumores cutâneos e não a queimaduras térmicas ou hiperqueratoses mecânicas simples.",
+        "B": "Correta: \"B\" corresponde ao Basalioma (Carcinoma Basocelular, lesões superficiais e de baixo risco) e \"C\" ao Carcinoma Espinocelular (especialmente em apresentações in situ/Doença de Bowen), que compõem o mnemônico BCL ao lado do Lentigo Maligno (\"L\").",
+        "C": "Incorreta: a crioterapia dermatológica com nitrogênio líquido aplica-se a tumores da pele e não a metástases pulmonares profundas.",
+        "D": "Incorreta: sarcomas ósseos requerem ressecção cirúrgica ampla e quimioterapia; bolsas de gelo a 0 °C não têm poder criogênico ablativo tumoral (-196 °C)."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "10",
+          "48",
+          "49"
+        ],
+        "fundamentacao": "Slides 10 e 48-49.",
+        "trechos_apoio": [
+          "B - Basalioma (Carcinoma Basocelular): É a neoplasia cutânea mais comum. A crioterapia é indicada especificamente para lesões superficiais e de baixo risco. / C - Carcinoma Espinocelular: Tumor originado nos queratinócitos da epiderme. Mostra-se altamente eficaz nas fases iniciais e não invasivas, como na Doença de Bowen (carcinoma espinocelular in situ)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q029",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 29,
+      "tema": "A Lente Térmica",
+      "subtema": "Microcirculação Cutânea e Emissão Infravermelha Passiva",
+      "enunciado": "A termografia diagnóstica baseia-se na física da emissão térmica natural do corpo humano. De onde provém o calor radiante captado e de que maneira o sensor infravermelho opera durante o exame?",
+      "alternativas": {
+        "A": "Provém de feixes de raios X disparados pelo aparelho que aquecem a pele a 1-2 mm de profundidade.",
+        "B": "Provém da microcirculação sanguínea localizada logo abaixo da superfície cutânea (a 1-2 mm da pele), emitindo calor na forma de ondas infravermelhas que são captadas passivamente pela câmera sem contato físico.",
+        "C": "O calor decorre exclusivamente do atrito mecânico das fibras de colágeno da epiderme ao se moverem no ar.",
+        "D": "O sensor injeta elétrons na derme papilar para forçar a contração rítmica dos capilares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a termografia médica é estritamente passiva; ela não emite radiação de qualquer tipo nem projeta raios X contra o paciente.",
+        "B": "Correta: a microcirculação dérmica situada a 1-2 mm de profundidade emite radiação eletromagnética na faixa do infravermelho invisível; o sensor óptico especializado registra a intensidade dessas emissões sem tocar na pele do paciente.",
+        "C": "Incorreta: o calor provém da perfusão sanguínea arterial e do metabolismo tecidual, não de atrito mecânico de fibras de colágeno estáticas.",
+        "D": "Incorreta: a câmera termográfica não injeta corrente elétrica nem toca no paciente."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "11",
+          "49",
+          "51"
+        ],
+        "fundamentacao": "Slides 11 e 49-51.",
+        "trechos_apoio": [
+          "Calor Radiante (Microcirculação a 1-2 mm da pele): A microcirculação sanguínea logo abaixo da superfície cutânea emite continuamente calor na forma de radiação infravermelha invisível. / Sensor Infravermelho: Uma câmera óptica especializada capta a intensidade dessas ondas térmicas emitidas pelo organismo sem necessidade de contato físico."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q030",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 30,
+      "tema": "Aplicações Clínicas da Termografia",
+      "subtema": "Diagnóstico Diferencial em Angiologia e Ortopedia/Desportiva",
+      "enunciado": "O termograma traduz a perfusão tecidual em mapas de gradiente térmico em cores. Quais padrões térmicos são identificados nas avaliações angiológicas e na medicina desportiva/ortopédica?",
+      "alternativas": {
+        "A": "Na Angiologia, detectam-se falhas de perfusão como \"zonas frias\" (isquemia arterial) ou calor associado a trombose venosa; na Desportiva/Ortopedia, identificam-se \"zonas quentes\" (hipertermia local) ligadas a sobrecarga biomecânica ou inflamação.",
+        "B": "A Angiologia utiliza a termografia apenas para medir o diâmetro dos ossos longos; a Desportiva a aplica para contar leucócitos no suor.",
+        "C": "Em ambas as áreas busca-se demonstrar que a temperatura da pele é perfeitamente homogênea e uniforme em todos os pontos do corpo.",
+        "D": "A Angiologia busca resfriar os vasos femorais a -196 °C para eliminar a aterosclerose em tempo real."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: na angiologia, a ausência de fluxo arterial gera hiporadiação/zonas frias e o bloqueio venoso por trombose pode gerar estase e inflamação com hipertermia; na ortopedia/esporte, pontos de hipertermia assimétrica sinalizam tendinites, estiramentos musculares ou sobrecarga inflamatória antes da lesão clínica estrutural.",
+        "B": "Incorreta: o exame mapeia gradientes de fluxo e calor tecidual superficial, sem penetração óssea ou contagem celular direta.",
+        "C": "Incorreta: o princípio do termograma é justamente evidenciar as assimetrias térmicas e quebras de homeostase bilateral entre antímeros.",
+        "D": "Incorreta: o uso de temperaturas criogênicas (-196 °C) é restrito à criocirurgia cutânea (crioterapia) e causaria gangrena isquêmica se aplicado a vasos arteriais principais."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "11",
+          "12",
+          "51",
+          "53"
+        ],
+        "fundamentacao": "Slides 11, 12 e 51-53.",
+        "trechos_apoio": [
+          "Desportiva / Ortopedia: Prevenção e diagnóstico de lesões musculares e articulares por meio da identificação de hipertermia local (focos de calor associados a processos inflamatórios ou sobrecarga biomecânica). / Angiologia: Avaliação da integridade vascular com detecção de falhas de perfusão (zonas frias por falta de circulação arterial) ou trombose (bloqueios no fluxo venoso)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q031",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 31,
+      "tema": "O Conceito Geral da Balança Térmica",
+      "subtema": "Equilíbrio Dinâmico e Normotermia",
+      "enunciado": "A capacidade do organismo de manter a normotermia depende do balanço contínuo entre ganhos e perdas térmicas. Do ponto de vista biofísico, o que define esse equilíbrio dinâmico?",
+      "alternativas": {
+        "A": "Uma taxa nula de metabolismo basal, na qual as células param de produzir calor para evitar o aumento da entropia corporal.",
+        "B": "A compensação precisa e recíproca entre a produção/retenção de calor metabólico e as taxas de dissipação física (radiação, evaporação, condução e convecção), mantendo a temperatura central estável.",
+        "C": "O isolamento térmico absoluto da pele que impede qualquer troca física de calor com o meio ambiente.",
+        "D": "A absorção exclusiva de radiação gama externa para suprir o gasto energético diário."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o metabolismo basal é contínuo e gera calor ininterruptamente devido às transformações bioquímicas (2ª Lei da Termodinâmica); a interrupção metabólica caracterizaria a morte celular.",
+        "B": "Correta: a balança térmica baseia-se no equilíbrio dinâmico entre a taxa de calor gerado/retido (metabolismo, contrações, vasoconstrição) e a taxa de calor dissipado para o meio por radiação, sudorese/evaporação, condução e convecção, sustentando a normotermia.",
+        "C": "Incorreta: a pele não é um isolante estático absoluto; ela é um órgão efetor altamente dinâmico que modula ativamente as trocas de calor com o meio.",
+        "D": "Incorreta: o corpo humano não se alimenta de radiação ionizante gama; sua fonte primária de energia provém da oxidação metabólica dos nutrientes."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "1",
+          "3",
+          "36",
+          "39"
+        ],
+        "fundamentacao": "Slides 1, 3 e 36-39.",
+        "trechos_apoio": [
+          "A Balança Térmica: Equilíbrio Fisiológico / Conceito Geral: O organismo funciona em equilíbrio dinâmico para manter a normotermia (temperatura corporal ideal estável)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q032",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 32,
+      "tema": "Geração vs. Dissipação",
+      "subtema": "Eficiência Termolítica e a Porcentagem das Vias de Perda",
+      "enunciado": "Em repouso e sob condições ambientais amenas, o organismo humano dissipa calor por diferentes vias biofísicas quantificadas no material. Assinale a alternativa que correlaciona corretamente as vias de perda com suas respectivas porcentagens térmicas basais:",
+      "alternativas": {
+        "A": "Radiação: 60%; Evaporação/Sudorese: ~20% a 22% (0,58 kcal/g); Condução e Convecção somadas: 18%.",
+        "B": "Condução: 90%; Radiação: 5%; Evaporação: 5%.",
+        "C": "Evaporação: 80%; Convecção: 18%; Radiação: 2%.",
+        "D": "Tremores musculares: 60%; Tecido adiposo marrom: 40%; Radiação: 0%."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: os valores basais apresentados no material destacam a Radiação como via principal com 60% da perda, a Evaporação/Sudorese com cerca de 20% a 22% (consumindo 0,58 kcal por grama de suor evaporado) e a Condução/Convecção com 18% do total dissipado.",
+        "B": "Incorreta: a condução direta responde por uma fração pequena da dissipação basal, longe dos 90%.",
+        "C": "Incorreta: a evaporação só atinge valores hegemônicos (acima de 80%) em situações de calor extremo ou exercício extenuante, não no equilíbrio basal de repouso.",
+        "D": "Incorreta: tremores e tecido adiposo marrom são mecanismos de produção/ganho de calor, não vias de perda/dissipação."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "3",
+          "38",
+          "40"
+        ],
+        "fundamentacao": "Slides 3 e 38-40.",
+        "trechos_apoio": [
+          "Radiação (60% da perda): Principal via de perda térmica basal... / Evaporação / Sudorese (22% - 0,58 kcal/g): Eliminação de calor pela transformação do suor líquido em vapor na pele... / Condução e Convecção (18%): Transferência direta de calor por contato..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q033",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 33,
+      "tema": "O Espectro Térmico",
+      "subtema": "A Definição Fisiopatológica de Anapirexia",
+      "enunciado": "Muitas vezes confundida com a hipotermia, a anapirexia é uma condição com significado funcional próprio. De acordo com o espectro térmico estudado, a anapirexia caracteriza-se por:",
+      "alternativas": {
+        "A": "Uma queda regulada da temperatura corporal, decorrente da diminuição intencional do set point hipotalâmico por mecanismos fisiológicos.",
+        "B": "Uma falha mecânica aguda das válvulas cardíacas que reduz o fluxo de sangue periférico a zero.",
+        "C": "Um aumento incontrolável da temperatura central acima de 42 °C causado por exercícios intensos em ambientes secos.",
+        "D": "Um estado febril refratário a antitérmicos decorrente de infecção bacteriana sistêmica fulminante."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a anapirexia é expressamente definida como uma \"queda regulada da temperatura corporal\", na qual o centro termorregulador reprograma o termostato para baixo, de forma coordenada e não acidental.",
+        "B": "Incorreta: não se trata de disfunção orovalvar mecânica, mas de ajuste neurovegetativo central de temperatura.",
+        "C": "Incorreta: a elevação incontrolável acima de 41-42 °C é a hipertermia/insolação severa.",
+        "D": "Incorreta: o estado febril consiste em uma elevação regulada (novo set point superior), oposto da anapirexia."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "4",
+          "40",
+          "41"
+        ],
+        "fundamentacao": "Slides 4 e 40-41.",
+        "trechos_apoio": [
+          "Anapirexia: Consiste em uma queda regulada da temperatura corporal."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q034",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 34,
+      "tema": "A Cascata da Febre",
+      "subtema": "A Fase de Calafrios e a Busca pelo Novo Set Point",
+      "enunciado": "Quando a PGE₂ atua na área pré-óptica do hipotálamo, o termostato central é reajustado para uma temperatura mais alta (por exemplo, 39 °C). Por que o paciente febril inicialmente sente sensação de frio e apresenta tremores e vasoconstrição periférica?",
+      "alternativas": {
+        "A": "Porque a temperatura corporal real no momento do reset ainda está em 37 °C, fazendo o hipotálamo interpretar que o corpo está \"frio\" em relação ao novo set point elevado e acionar respostas para gerar e reter calor.",
+        "B": "Porque a infecção bacteriana causa congelamento imediato do líquor cerebral.",
+        "C": "Porque os vasos sanguíneos da pele entram em vasodilatação máxima irreversível.",
+        "D": "Porque as glândulas sudoríparas evaporam todo o calor interno instantaneamente."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: no início da febre, com o set point elevado para um valor superior, a temperatura corporal momentânea é detectada como inferior à meta; o hipotálamo então deflagra vasoconstrição (palidez cutânea) e tremores (calafrios) para elevar rapidamente a temperatura até o novo patamar fixado.",
+        "B": "Incorreta: infecções causam inflamação e elevação metabólica, não congelamento do líquido cefalorraquidiano.",
+        "C": "Incorreta: na fase inicial de ascensão febril ocorre vasoconstrição reflexa para reter calor, e não vasodilatação periférica.",
+        "D": "Incorreta: a sudorese profusa ocorre na fase de defervescência (quando a febre cede e o set point retorna a 37 °C), e não no início da elevação."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "5",
+          "43"
+        ],
+        "fundamentacao": "Slides 5 e 43.",
+        "trechos_apoio": [
+          "Reset do Hipotálamo (Elevação do Set Point): O termostato central do corpo é reprogramado para uma temperatura mais alta, fazendo com que o organismo passe a gerar e reter calor propositalmente (a febre)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q035",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 35,
+      "tema": "Precisão da Medida Central",
+      "subtema": "O Conceito de Alta Latência da Medida Retal",
+      "enunciado": "O monitoramento da temperatura retal é amplamente utilizado em pediatria e triagens de esforço, porém é classificado como \"BOM\" e apresenta a advertência de \"alta latência\". O que essa propriedade biofísica significa na prática clínica?",
+      "alternativas": {
+        "A": "Que a sonda retal mede apenas a temperatura do ar circundante ao paciente.",
+        "B": "Que o compartimento retal demora consideravelmente para acompanhar e refletir as alterações térmicas agudas que já ocorreram nos órgãos centrais vitais.",
+        "C": "Que a temperatura retal se altera antes mesmo de o sangue da artéria pulmonar esquentar.",
+        "D": "Que a aferição no reto é imune a qualquer tipo de erro de medida, superando o cateter de artéria pulmonar."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a sonda retal fica em contato íntimo com a mucosa e a massa fecal, medindo o leito pélvico e não o ar livre.",
+        "B": "Correta: \"alta latência\" significa atraso temporal; a baixa perfusão relativa e o isolamento térmico local fazem com que o reto demore minutos a horas para registrar aquecimentos ou resfriamentos bruscos já consolidados no coração e cérebro.",
+        "C": "Incorreta: o sangue central (artéria pulmonar) altera sua temperatura muito antes do leito retal.",
+        "D": "Incorreta: o padrão-ouro é a artéria pulmonar justamente pela ausência dessa latência temporal."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "6",
+          "43"
+        ],
+        "fundamentacao": "Slides 6 e 43.",
+        "trechos_apoio": [
+          "BOM: MEMBRANA TIMPÂNICA (Estima temp. cerebral), BEXIGA, RETO (Alta latência)..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q036",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 36,
+      "tema": "Exaustão vs. Insolação",
+      "subtema": "Disfunção Neurológica e o Ponto Crítico da Insolação por Esforço",
+      "enunciado": "A Insolação por Esforço (Exertional Heat Stroke — EHS) é um quadro hipertermal severo frequentemente fatal. Qual alteração do sistema nervoso central diferencia categoricamente a EHS da exaustão térmica comum?",
+      "alternativas": {
+        "A": "A preservação completa da lucidez mental, manifestando-se apenas leve tontura postural transitória.",
+        "B": "O aparecimento de disfunção neurológica profunda com confusão mental, delírio, ataxia ou síncope, associada a temperaturas centrais > 41 °C.",
+        "C": "A estimulação súbita do córtex auditivo, gerando hiperacuidade auditiva permanente.",
+        "D": "A inibição total da dor sem que ocorra qualquer elevação da temperatura central."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: estado mental preservado com tontura leve caracteriza a exaustão térmica (< 40 °C).",
+        "B": "Correta: o comprometimento do sistema nervoso central (confusão mental, comportamento irracional, delírio, convulsões ou síncope/coma) é o sinal patognomônico de emergência médica que define a insolação por esforço (> 41 °C).",
+        "C": "Incorreta: a hipertermia crítica provoca edema, isquemia cerebral e colapso metabólico generalizado dos neurônios, e não ganho sensorial.",
+        "D": "Incorreta: a insolação envolve obrigatoriamente elevação perigosa da temperatura central (> 41 °C)."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "8",
+          "45"
+        ],
+        "fundamentacao": "Slides 8 e 45.",
+        "trechos_apoio": [
+          "INSOLAÇÃO POR ESFORÇO (EHS): TEMP CENTRAL: > 41°C / PELE: Seca ou sudorese variável / ESTADO MENTAL: Confusão, delírio, síncope / GRAVIDADE: EMERGÊNCIA CLÍNICA FATAL."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q037",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 37,
+      "tema": "Anatomia da Crioterapia",
+      "subtema": "Mecanismos de Morte Celular por Microtrombose e Isquemia (Fase 2)",
+      "enunciado": "Na Fase 2 da crioterapia, a destruição do tecido neoplásico não se limita ao dano mecânico do gelo sobre a membrana celular. Qual fenômeno microvascular complementar consolida a necrose do tecido-alvo?",
+      "alternativas": {
+        "A": "A formação de novos capilares proliferativos que nutrem o tumor de oxigênio.",
+        "B": "A formação de microtrombos nos vasos microscópicos ao redor da lesão, interrompendo a circulação sanguínea (isquemia) e matando as células tumorais por anóxia.",
+        "C": "A dissolução completa dos glóbulos brancos que tentam alcançar a lesão congelada.",
+        "D": "A calcificação precoce das paredes arteriais pela deposição de cristais de fosfato de cálcio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a crioterapia visa suprimir a vascularização e matar o tumor, e não promover angiogênese nutridora.",
+        "B": "Correta: além do congelamento da água intracelular que rasga a membrana, a estase e a formação de microtrombos intraluminais nos vasos peri e intratumorais bloqueiam a perfusão (isquemia), induzindo necrose isquêmica tecidual.",
+        "C": "Incorreta: a lise celular é o objetivo sobre o tumor; glóbulos brancos atuarão na fase seguinte de inflamação e remoção de restos.",
+        "D": "Incorreta: não ocorre calcificação no congelamento criogênico agudo (-196 °C)."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "9",
+          "47"
+        ],
+        "fundamentacao": "Slides 9 e 47.",
+        "trechos_apoio": [
+          "Fase 2: Isquemia e Necrose: (...) Simultaneamente, formam-se microtrombos nos vasos microscópicos ao redor, interrompendo a passagem de sangue (isquemia) e matando as células (necrose)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q038",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 38,
+      "tema": "Alvos Oncológicos do Frio",
+      "subtema": "Crioterapia no Carcinoma Espinocelular e a Doença de Bowen",
+      "enunciado": "O componente \"C\" do mnemônico BCL aborda o Carcinoma Espinocelular (ou Espinhocelular). Em qual estágio dessa neoplasia a crioterapia com nitrogênio líquido demonstra sua maior eficácia clínica segundo a apostila?",
+      "alternativas": {
+        "A": "Apenas em carcinomas com metástases ósseas e hepáticas disseminadas.",
+        "B": "Nas fases iniciais e não invasivas, com destaque para a Doença de Bowen (carcinoma espinocelular in situ).",
+        "C": "Em tumores profundos que já invadiram a fáscia muscular esquelética e cartilagens.",
+        "D": "Em melanomas nodulares invasivos ulcerados na planta dos pés."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: metástases sistêmicas não são tratáveis por crioterapia tópica dermatológica superficial.",
+        "B": "Correta: a criocirurgia com nitrogênio líquido no carcinoma espinocelular tem indicação e alta eficácia em apresentações iniciais não invasivas, como na Doença de Bowen (in situ).",
+        "C": "Incorreta: tumores com invasão profunda de fáscia e cartilagem demandam exérese cirúrgica ampla com margens oncológicas e não crioterapia isolada.",
+        "D": "Incorreta: o melanoma nodular profundo exige cirurgia com margens amplas; a sensibilidade térmica aplica-se ao Lentigo Maligno inicial (\"L\"), não a melanomas invasivos nodulares avançados."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "10",
+          "49"
+        ],
+        "fundamentacao": "Slides 10 e 49.",
+        "trechos_apoio": [
+          "C - Carcinoma Espinocelular: Tumor originado nos queratinócitos da epiderme. Mostra-se altamente eficaz nas fases iniciais e não invasivas, como na Doença de Bowen (carcinoma espinocelular in situ)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q039",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 39,
+      "tema": "Aplicações Clínicas da Termografia",
+      "subtema": "O Mapeamento de Neovascularização na Oncologia",
+      "enunciado": "Na oncologia diagnóstica, a termografia por infravermelho auxilia na detecção precoce de tumores superficiais. Qual fundamento metabólico e circulatório gera o sinal térmico característico captado pelo termograma?",
+      "alternativas": {
+        "A": "As células tumorais realizam hibernação metabólica, gerando grandes \"zonas frias\" desprovidas de qualquer circulação.",
+        "B": "Os tumores malignos estimulam a angiogênese (produção de novos vasos anômalos) e apresentam consumo acelerado de glicose, gerando zonas focais de calor assimétrico (hipertermia local).",
+        "C": "Os tumores emitem raios ultravioleta que são convertidos em gelo pela câmera diagnóstica.",
+        "D": "A presença do tumor anula as forças de atrito do sangue, resfriando a pele ao redor da lesão em mais de 10 °C."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: tecidos tumorais exibem metabolismo acelerado (Efeito Warburg) e alta perfusão aberrante, gerando calor (hipertermia) e não resfriamento.",
+        "B": "Correta: a angiogênese tumoral aliada ao alto consumo de glicose gera um fluxo sanguíneo aumentado e desordenado na lesão, produzindo um padrão de hipertermia assimétrica nítido no mapeamento infravermelho.",
+        "C": "Incorreta: o corpo humano e os tumores não emitem raios ultravioleta nem o aparelho converte sinais em gelo; capta-se radiação infravermelha passiva.",
+        "D": "Incorreta: a neovascularização aumenta a entrega de sangue aquecido à derme sobrejacente, elevando (e não diminuindo) a temperatura cutânea."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "11",
+          "12",
+          "52"
+        ],
+        "fundamentacao": "Slides 11, 12 e 52.",
+        "trechos_apoio": [
+          "Oncologia: Identificação de lesões malignas através do mapeamento da neovascularização tumoral (tumores produzem novos vasos e consomem mais glicose, gerando zonas de calor assimétrico)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_03_q040",
+      "slide_id": "biofisica_aula_03",
+      "slide_nome": "Aula 03 - Termorregulação",
+      "arquivo_origem": "Aula 3 Termorregulação_261005_140947.pdf",
+      "numero": 40,
+      "tema": "Síntese Biofísica da Termorregulação",
+      "subtema": "A Temperatura como Janela Funcional do Organismo",
+      "enunciado": "O fechamento da apostila sintetiza a relevância do estudo da termorregulação para além da simples mensuração de sinais vitais básicos. De acordo com o texto final do material:",
+      "alternativas": {
+        "A": "A temperatura corporal é um valor estático sem qualquer relação com a função metabólica das células vivas.",
+        "B": "A temperatura não é apenas um sintoma; é uma janela em tempo real para o metabolismo, a perfusão celular e o estado crítico do corpo humano.",
+        "C": "Todas as doenças humanas podem ser erradicadas exclusivamente com a redução do set point hipotalâmico a zero.",
+        "D": "A aferição da temperatura na pele elimina a necessidade de exames bioquímicos e de imagem em ambiente hospitalar."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a temperatura corporal reflete diretamente a dinâmica do metabolismo celular e da circulação, sendo altamente integrada e informativa.",
+        "B": "Correta: expressa a conclusão síntese do material: a temperatura é compreendida como uma janela funcional e em tempo real que revela o metabolismo basal, a perfusão celular e a gravidade clínica do paciente.",
+        "C": "Incorreta: uma redução do set point a zero é incompatível com a biologia humana e causaria parada metabólica e morte.",
+        "D": "Incorreta: a termometria e a termografia são ferramentas complementares de triagem e monitoramento, sem a pretensão de anular os exames laboratoriais complementares."
+      },
+      "referencia": {
+        "apostila": "Aula 03 - Termorregulação",
+        "paginas": [
+          "13",
+          "53"
+        ],
+        "fundamentacao": "Slides 13 e 53.",
+        "trechos_apoio": [
+          "A TEMPERATURA NÃO É APENAS UM SINTOMA; É UMA JANELA EM TEMPO REAL PARA O METABOLISMO, A PERFUSÃO CELULAR E O ESTADO CRÍTICO DO CORPO HUMANO."
+        ]
+      }
+    }
+  ]
+}

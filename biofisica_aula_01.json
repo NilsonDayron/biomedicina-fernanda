@@ -1,0 +1,1325 @@
+{
+  "questoes": [
+    {
+      "id": "biofisica_aula_01_q001",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 1,
+      "tema": "Uma Ciência Híbrida e Multidisciplinar",
+      "subtema": "O Papel Metodológico da Biofísica",
+      "enunciado": "A biofísica investiga os sistemas vivos integrando diferentes ramos do conhecimento científico. De acordo com o material, qual é o papel metodológico fundamental dessa ciência?",
+      "alternativas": {
+        "A": "Limitar-se à observação morfológica e macroscópica de tecidos mortos sem aplicação de fórmulas ou medidas.",
+        "B": "Investigar os intrincados processos biológicos aplicando ativamente princípios, métricas e métodos oriundos da física clássica e moderna.",
+        "C": "Substituir a biologia celular por modelos teóricos puramente abstratos que ignoram a fisiologia dos seres vivos.",
+        "D": "Criar leis matemáticas alternativas que invalidem as teorias da física quântica e do eletromagnetismo clássico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o papel metodológico não se restringe à observação morfológica passiva, exigindo a aplicação ativa de princípios, métricas e métodos físicos.",
+        "B": "Correta: a biofísica investiga os processos biológicos integrando os princípios, métricas e métodos analíticos da física clássica e moderna.",
+        "C": "Incorreta: a biofísica não substitui a biologia celular nem ignora a fisiologia; ela atua como ferramenta integradora e explicativa dessas dinâmicas.",
+        "D": "Incorreta: o texto destaca que a disciplina não visa inventar leis físicas alternativas ou invalidar a física existente, mas aplicar as leis físicas aos organismos vivos."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "O PAPEL METODOLÓGICO: A biofísica investiga os intrincados processos biológicos não apenas através da observação, mas aplicando ativamente princípios, métricas e métodos oriundos da física clássica e moderna."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q002",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 2,
+      "tema": "Uma Ciência Híbrida e Multidisciplinar",
+      "subtema": "A Contribuição da \"Lente Biofísica\"",
+      "enunciado": "A integração entre as leis da física e a biologia amplia as fronteiras da saúde humana. No tocante à sua contribuição epistemológica, a biofísica:",
+      "alternativas": {
+        "A": "Objetiva primariamente revogar a termodinâmica clássica para comprovar a imortalidade celular.",
+        "B": "Dedica-se exclusivamente à criação de novas leis para a física pura teórica.",
+        "C": "Não visa criar novas leis para a física pura, atuando como ferramenta reveladora que traduz o invisível para expandir as ciências bióticas e médicas.",
+        "D": "Reduz os organismos vivos a máquinas térmicas simples que operam sem gasto de energia metabólica."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: a biofísica respeita rigorosamente as leis termodinâmicas e não busca demonstrar imortalidade celular biológica.",
+        "B": "Incorreta: o material enfatiza expressamente que a biofísica não tem por objetivo criar novas leis para a física pura.",
+        "C": "Correta: a biofísica funciona como uma lente reveladora que traduz o invisível aos olhos clínicos, sem a pretensão de instituir novas leis fundamentais para a física pura.",
+        "D": "Incorreta: os sistemas biológicos dependem continuamente de combustível energético e acoplamento metabólico, não operando com gasto nulo."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "2"
+        ],
+        "fundamentacao": "Slide 2.",
+        "trechos_apoio": [
+          "A CONTRIBUIÇÃO: Não visa criar novas leis para a física pura. Em vez disso, atua como uma poderosa ferramenta reveladora, traduzindo o invisível para expandir as fronteiras das ciências bióticas e médicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q003",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 3,
+      "tema": "O Palco Universal da Matéria",
+      "subtema": "Conceituação Biofísica de Matéria e Massa",
+      "enunciado": "O estudo biofísico dos organismos parte do entendimento das propriedades físicas que os constituem. De acordo com as definições apresentadas no material, matéria e massa são caracterizadas como:",
+      "alternativas": {
+        "A": "Matéria é o combustível das reações, e massa é a dimensão direcional das transformações teciduais.",
+        "B": "Matéria é tudo o que possui massa e ocupa espaço, enquanto massa é a quantidade inercial inerente de todo organismo.",
+        "C": "Matéria é uma ilusão dos sentidos visuais, e massa é a velocidade com que a linfa circula no corpo.",
+        "D": "Matéria corresponde exclusivamente aos ossos sólidos, e massa refere-se ao volume de água intracelular."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: define matéria como combustível (função atribuída à energia) e massa como dimensão direcional (função do tempo).",
+        "B": "Correta: a matéria é definida como a substância de todos os componentes vivos (possui massa e ocupa espaço), e a massa representa a quantidade inercial inerente do organismo.",
+        "C": "Incorreta: reduz a matéria a uma ilusão subjetiva e confunde massa com velocidade hidrodinâmica de circulação linfática.",
+        "D": "Incorreta: restringe indevidamente a matéria aos tecidos mineralizados (ossos) e massa ao volume líquido intracelular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Matéria: Tudo o que possui massa e ocupa espaço. A substância de todos os componentes vivos. / Massa: A quantidade inercial inerente de todo organismo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q004",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 4,
+      "tema": "O Palco Universal da Matéria",
+      "subtema": "Espaço, Tempo e Energia",
+      "enunciado": "Na descrição das dimensões e grandezas que compõem o universo dos seres vivos, como o espaço, o tempo e a energia são correlacionados biofisicamente?",
+      "alternativas": {
+        "A": "O espaço é a quantidade inercial, o tempo é a força estática das membranas, e a energia é a barreira mecânica do sangue.",
+        "B": "O espaço é o palco tridimensional biológico, o tempo é a dimensão direcional da transformação/metabolismo, e a energia é o combustível para interações e manutenção da ordem.",
+        "C": "A energia é infinita e gerada espontaneamente sem consumo, dispensando espaço e tempo para as transformações moleculares.",
+        "D": "O tempo é estático em nível celular, permitindo que as trocas energéticas ocorram sem alteração na entropia do meio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: confunde os conceitos, atribuindo a quantidade inercial ao espaço e definindo tempo e energia com termos biomecânicos aleatórios.",
+        "B": "Correta: o espaço é o palco tridimensional onde ocorrem os fenômenos; o tempo é a dimensão direcional de transformação e movimento; e a energia é o combustível vital para manter a ordem estrutural.",
+        "C": "Incorreta: contraria a 1ª Lei da Termodinâmica, pois a energia não é infinita nem criada a partir do nada.",
+        "D": "Incorreta: o tempo biológico é contínuo e direcional, associado ao metabolismo e ao inevitável aumento da entropia universal."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "3"
+        ],
+        "fundamentacao": "Slide 3.",
+        "trechos_apoio": [
+          "Espaço: O palco tridimensional onde toda dinâmica biológica ocorre. / Tempo: A dimensão direcional da transformação, metabolismo e movimento. / Energia: O combustível fundamental para as interações e manutenção da ordem."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q005",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 5,
+      "tema": "A Escala da Organização Biológica",
+      "subtema": "Escopo da Lente Biofísica",
+      "enunciado": "A matéria biológica estrutura-se de forma contínua em diferentes níveis de complexidade. O escopo central da lente biofísica abrange desde:",
+      "alternativas": {
+        "A": "A Biofísica Subatômica pura até o estudo exclusivo da matéria escura no espaço interestelar.",
+        "B": "A Biofísica Molecular (forças químicas, enovelamento de proteínas, dupla hélice do DNA) até a Biofísica de Sistemas (comportamentos emergentes de órgãos e malhas vasculares).",
+        "C": "A anatomia macroscópica de vertebrados fósseis, desconsiderando fenômenos em escala microscópica ou molecular.",
+        "D": "A manipulação genética empírica sem qualquer consideração sobre termodinâmica ou cinemática molecular."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: extrapola o escopo da disciplina para a astrofísica (matéria escura), distanciando-se dos sistemas biológicos vivos.",
+        "B": "Correta: a apostila define a abrangência central da biofísica desde o nível molecular (forças, enovelamento proteico e DNA) até a biofísica de sistemas (órgãos e redes vasculares integradas).",
+        "C": "Incorreta: exclui arbitrariamente as forças intermoleculares e a biofísica molecular, que constituem o alicerce fundamental do material.",
+        "D": "Incorreta: sugere uma abordagem empírica desvinculada das grandezas e leis físicas, contrariando a própria essência metodológica da biofísica."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "O Escopo da Lente Biofísica: A atuação central abrange desde a Biofísica Molecular (forças químicas, enovelamento de proteínas, dupla hélice do DNA) até a Biofísica de Sistemas (comportamentos emergentes de órgãos e malhas vasculares)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q006",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 6,
+      "tema": "Micro-Mundo das Forças Intermoleculares",
+      "subtema": "As Forças de Van der Waals como o \"Cimento Invisível\"",
+      "enunciado": "As forças intermoleculares atuam em nível nanoscópico para estruturar a matéria viva. Qual mecanismo e papel biológico definem as Forças de Van der Waals?",
+      "alternativas": {
+        "A": "São interações de contato sutis e dependentes da distância, que conferem flexibilidade estrutural e estabilizam formações como biomembranas e dobras de proteínas.",
+        "B": "Consistem em forças nucleares fortes que fundem átomos de hidrogênio no núcleo celular para gerar radiação gama.",
+        "C": "Representam ligações iônicas covalentes permanentes e inflexíveis que impedem a fluidez das membranas celulares.",
+        "D": "Atuam unicamente repelindo as moléculas de água do interior do citoplasma para evitar a osmose passiva."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: as forças de Van der Waals são interações de contato sutis dependentes da distância, funcionando como o \"cimento invisível\" que garante flexibilidade e estabiliza biomembranas e o enovelamento de proteínas.",
+        "B": "Incorreta: confunde interações moleculares brandas com forças nucleares de fusão atômica.",
+        "C": "Incorreta: afirma que são ligações rígidas e permanentes que anulam a fluidez, quando o texto destaca justamente que elas conferem flexibilidade e estabilizam a matriz fluida da membrana.",
+        "D": "Incorreta: restringe incorretamente a atuação dessas forças a uma barreira mecânica artificial contra a água e a osmose."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "Forças de Van der Waals / MECANISMO: Interações de contato sutis e dependentes da distância entre moléculas. / FUNÇÃO BIOLÓGICA: O cimento invisível. Permite a flexibilidade estrutural e estabiliza grandes formações orgânicas, como as biomembranas fluidas e as complexas dobras de proteínas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q007",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 7,
+      "tema": "Micro-Mundo das Forças Intermoleculares",
+      "subtema": "Forças Eletrostáticas e o \"Código de Travamento\"",
+      "enunciado": "No universo intermolecular, as forças eletrostáticas assumem uma função determinante na manutenção da estabilidade molecular. Essa função biológica consiste em:",
+      "alternativas": {
+        "A": "Acelerar o catabolismo da glicose por meio da liberação direta de elétrons livres no retículo endoplasmático.",
+        "B": "Atuar como o \"código de travamento\", sendo essencial para ditar a arquitetura final, a rigidez e a funcionalidade de moléculas como a fita de DNA.",
+        "C": "Desintegrar as ligações de hidrogênio dos ácidos nucleicos para promover mutações aleatórias programadas.",
+        "D": "Regular passivamente o transporte de oxigênio através de forças de atrito nos vasos sanguíneos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: associa as forças eletrostáticas à quebra metabólica da glicose em organelas, desviando de sua função estrutural descrita.",
+        "B": "Correta: as forças eletrostáticas resultam de atrações entre cargas opostas, funcionando como o \"código de travamento\" que estabelece a arquitetura espacial, a rigidez e a estabilidade da fita de DNA.",
+        "C": "Incorreta: as forças eletrostáticas garantem a estabilização e a integridade da fita de DNA, e não a sua desintegração destrutiva.",
+        "D": "Incorreta: confunde forças intermoleculares com a hemodinâmica do atrito vascular nos fluidos biológicos."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "5"
+        ],
+        "fundamentacao": "Slide 5.",
+        "trechos_apoio": [
+          "Forças Eletrostáticas / MECANISMO: Interações físicas rigorosas entre cargas elétricas opostas. / FUNÇÃO BIOLÓGICA: O código de travamento. Essencial para ditar a arquitetura final, a rigidez e a funcionalidade de moléculas fundamentais, como a estabilização da fita de DNA."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q008",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 8,
+      "tema": "O Preço Termodinâmico da Ordem Biológica",
+      "subtema": "A 1ª Lei da Termodinâmica nos Organismos Vivos",
+      "enunciado": "A Primeira Lei da Termodinâmica rege as transformações energéticas em todo o universo. Sob a ótica biofísica, qual a implicação direta dessa lei para os seres vivos?",
+      "alternativas": {
+        "A": "Permite que os seres vivos criem energia a partir do nada biológico, tornando-os sistemas isolados autossuficientes.",
+        "B": "A energia não pode ser criada nem destruída, forçando os organismos a atuarem como transformadores primários dessa energia.",
+        "C": "Exige que 100% da energia consumida seja convertida em massa muscular estática sem qualquer dissipaçao térmica.",
+        "D": "Aplica-se unicamente ao ambiente inanimado, ficando as células eucarióticas isentas do princípio da conservação."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a energia não pode ser criada a partir do vácuo; além disso, os seres vivos são sistemas abertos que trocam matéria e energia.",
+        "B": "Correta: a energia é conservada (não pode ser criada nem destruída), de modo que os seres vivos operam obrigatoriamente como transformadores da energia que captam do ambiente.",
+        "C": "Incorreta: nenhuma transformação energética biológica tem 100% de rendimento sem perda de calor, conforme imposto pela 2ª Lei da Termodinâmica.",
+        "D": "Incorreta: as leis físicas são universais; as células não violam o princípio da conservação da energia."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "1ª LEI: CONSERVAÇÃO: A energia entra no sistema. Ela não pode ser criada nem destruída, forçando os organismos a atuarem como transformadores primários."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q009",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 9,
+      "tema": "O Preço Termodinâmico da Ordem Biológica",
+      "subtema": "A 2ª Lei e o Pedágio da Entropia",
+      "enunciado": "A Segunda Lei da Termodinâmica descreve a tendência irreversível à desordem nos processos naturais. Como esse \"pedágio da entropia\" se manifesta nas transformações biológicas?",
+      "alternativas": {
+        "A": "A desordem do sistema diminui continuamente de forma espontânea, dispensando a necessidade de ingestão calórica.",
+        "B": "Toda a energia consumida pelo metabolismo é convertida integralmente em ATP sem liberar calor.",
+        "C": "Em qualquer transformação natural a desordem do sistema sempre aumenta, e uma parcela da energia é irremediavelmente perdida como calor.",
+        "D": "A entropia celular é anulada de forma definitiva logo após o nascimento, impedindo o envelhecimento tecidual."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: a tendência espontânea natural é de aumento (e não diminuição) da desordem e entropia do sistema.",
+        "B": "Incorreta: nenhuma conversão metabólica é termodinamicamente perfeita; sempre há perda energética em forma de calor dissipado.",
+        "C": "Correta: em conformidade com a 2ª Lei, a desordem do sistema global sempre se eleva nas transformações, cobrando o \"pedágio\" de energia perdida na forma de calor.",
+        "D": "Incorreta: a entropia nunca é anulada de modo definitivo nos organismos biológicos vivos."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "2ª LEI: O PEDÁGIO DA ENTROPIA: Em qualquer transformação, a desordem do sistema natural sempre aumenta. Uma parcela da energia é irremediavelmente perdida como calor."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q010",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 10,
+      "tema": "O Preço Termodinâmico da Ordem Biológica",
+      "subtema": "Trabalho Biológico Local e a Manutenção da Ordem",
+      "enunciado": "Para manter sua organização interna e não sucumbir à degradação entrópica do ambiente, a célula viva deve realizar trabalho contínuo. Esse equilíbrio é sustentado biofisicamente por meio de:",
+      "alternativas": {
+        "A": "Reações puramente hipotérmicas que congelam o citosol celular.",
+        "B": "Acoplamento de reações físico-químicas, forçando a ordem local contínua através da síntese e quebra constante de moléculas de ATP.",
+        "C": "Eliminação total de bombas iônicas para impedir a movimentação de solutos.",
+        "D": "Bloqueio espontâneo das interações eletrostáticas no núcleo celular."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o congelamento do citoplasma rompe membranas e causa morte celular (como na crioterapia), não sendo mecanismo de manutenção da ordem basal.",
+        "B": "Correta: a célula evita o colapso entrópico acoplando reações físico-químicas, garantindo ordem interna local mediante o ciclo constante de síntese e hidrólise de ATP.",
+        "C": "Incorreta: a inativação de bombas de íons rompe o gradiente eletroquímico e provoca a lise celular, acelerando a perda da homeostase.",
+        "D": "Incorreta: as forças eletrostáticas são necessárias para manter a arquitetura do DNA e de macromoléculas vitais."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "TRABALHO BIOLÓGICO LOCAL: Para não sucumbir à entropia, a célula acopla reações físico-químicas, forçando a ordem local contínua através da síntese e quebra constante de moléculas de ATP."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q011",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 11,
+      "tema": "Biomembranas: A Fronteira Inteligente",
+      "subtema": "Propriedades Físicas da Bicamada Lipídica",
+      "enunciado": "A bicamada lipídica atua como a matriz base das células. Sob a perspectiva biofísica descrita no material, qual é a natureza mecânica e estrutural dessa estrutura?",
+      "alternativas": {
+        "A": "Uma parede rígida e estática de sílica pura, mantida por ligações metálicas insolúveis.",
+        "B": "Uma matriz que não é uma barreira rígida, mas sim um fluido bidimensional estabilizado por forças de Van der Waals.",
+        "C": "Uma lâmina sólida impermeável desprovida de lipídios, sustentada exclusivamente por radiação ultravioleta.",
+        "D": "Uma solução puramente gasosa que se dispersa livremente no líquido intersticial sem reter solutos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a membrana celular não é feita de sílica rígida nem de ligações metálicas, mas de fosfolipídios em arranjo biológico flexível.",
+        "B": "Correta: a bicamada lipídica é um fluido bidimensional dinâmico cujas caudas hidrofóbicas são estabilizadas mutuamente por forças de Van der Waals.",
+        "C": "Incorreta: afirma que a bicamada é sólida e desprovida de lipídios, contrariando sua própria constituição bioquímica e mecânica fluida.",
+        "D": "Incorreta: a bicamada é uma estrutura condensada em meio líquido e não um gás dispersante."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "A Bicamada Lipídica: A matriz base de isolamento. Não é uma barreira rígida, mas um fluido bidimensional estabilizado por forças de Van der Waals."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q012",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 12,
+      "tema": "Biomembranas: A Fronteira Inteligente",
+      "subtema": "A Visão Biofísica da Membrana Celular",
+      "enunciado": "A biofísica redefine a clássica visão puramente anatômica da membrana plasmática. Do ponto de vista funcional e energético, como a membrana deve ser compreendida?",
+      "alternativas": {
+        "A": "Apenas como uma cerca passiva inanimada que delimita geometricamente o espaço intracelular.",
+        "B": "Como uma máquina térmica e elétrica primária que orquestra a integridade celular através do transporte passivo e ativo.",
+        "C": "Como um condutor de calor absoluto que anula qualquer gradiente de voltagem elétrico entre o meio interno e externo.",
+        "D": "Como uma camada inerte que impede a passagem de qualquer substância orgânica ou inorgânica para sempre."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o texto contesta expressamente a ideia de que a membrana seja apenas um limite anatômico ou barreira passiva.",
+        "B": "Correta: na visão biofísica, a biomembrana atua como uma máquina térmica e elétrica fundamental, gerenciando a integridade tecidual por meio de transportes ativos e passivos.",
+        "C": "Incorreta: a membrana mantém potenciais elétricos de repouso (diferença de voltagem transmembrana) essenciais para a excitabilidade celular, não anulando os gradientes.",
+        "D": "Incorreta: a membrana apresenta permeabilidade seletiva controlada e constante tráfego molecular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Visão Biofísica: A membrana não é apenas o limite anatômico da célula; é uma máquina térmica e elétrica primária que orquestra a integridade através do transporte passivo e ativo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q013",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 13,
+      "tema": "Biomembranas: A Fronteira Inteligente",
+      "subtema": "Proteínas Transmembrana como \"Portões Físicos\"",
+      "enunciado": "Inseridas na bicamada lipídica fluida, encontram-se as proteínas transmembrana. No modelo biofísico celular, essas proteínas operam como:",
+      "alternativas": {
+        "A": "Portões físicos que atuam como canais mecanossensíveis e bombas que regulam o tráfego seletivo da matéria.",
+        "B": "Barreiras impermeabilizantes definitivas voltadas a impedir a saída de calor por radiação.",
+        "C": "Depósitos de pigmentos coloridos que servem exclusivamente para a fotossíntese em células de mamíferos.",
+        "D": "Cristais inorgânicos imóveis que travam mecanicamente qualquer deformação da membrana."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: as proteínas transmembrana são os \"portões físicos\" da célula, funcionando como canais mecanossensíveis e bombas iônicas responsáveis pelo transporte seletivo de solutos.",
+        "B": "Incorreta: sua função primordial é viabilizar o tráfego seletivo, e não atuar como bloqueadores estáticos de calor radiante.",
+        "C": "Incorreta: mamíferos não realizam fotossíntese e as proteínas transmembrana têm funções de canais, transportadores e receptores.",
+        "D": "Incorreta: as proteínas transmembrana são estruturas dinâmicas que sofrem alterações conformacionais durante o transporte molecular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Proteínas Transmembrana: Os portões físicos. Atuam como canais mecanossensíveis e bombas que regulam o tráfego seletivo da matéria."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q014",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 14,
+      "tema": "Dinâmica de Transporte Celular",
+      "subtema": "Características Biofísicas do Transporte Passivo",
+      "enunciado": "O transporte passivo através das membranas obedece estritamente a leis físicas espontâneas. Assinale a alternativa que correlaciona corretamente seu custo energético e seu comportamento frente ao gradiente:",
+      "alternativas": {
+        "A": "Apresenta alto custo com consumo direto de ATP e desloca solutos contra o gradiente de concentração.",
+        "B": "Tem custo energético zero (sem gasto de ATP pela célula) e segue o fluxo natural da física, movimentando solutos da região de maior para a de menor concentração.",
+        "C": "Exige a degradação contínua de lipídios da membrana para forçar a passagem de íons positivos.",
+        "D": "Depende exclusivamente de contrações de actina e miosina na matriz extracelular para impulsionar a água."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: descreve o transporte ativo, que consome ATP e move solutos contra o gradiente.",
+        "B": "Correta: o transporte passivo não requer gasto de ATP (custo energético zero) e ocorre a favor do gradiente (da maior para a menor concentração), conduzido pelas leis naturais da física.",
+        "C": "Incorreta: o transporte passivo ocorre espontaneamente sem a degradação estrutural dos fosfolipídios de membrana.",
+        "D": "Incorreta: actina e miosina estão associadas à contração muscular ativa e mecânica celular interna, não ao transporte passivo transmembrana."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "TRANSPORTE PASSIVO / Custo Energético: Zero (Nenhum gasto de ATP pela célula). / Comportamento do Gradiente: Segue o fluxo natural da física (da região de alta para baixa concentração)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q015",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 15,
+      "tema": "Dinâmica de Transporte Celular",
+      "subtema": "Mecanismos Representativos do Transporte Passivo",
+      "enunciado": "O transporte passivo manifesta-se no cotidiano celular por meio de diferentes processos físicos. De acordo com a síntese apresentada na apostila, são mecanismos representativos do transporte passivo:",
+      "alternativas": {
+        "A": "A Bomba de Sódio-Potássio e a fagocitose de bactérias volumosas.",
+        "B": "A exocitose vesicular dependente de microtúbulos e a síntese de proteínas motoras.",
+        "C": "O Movimento Browniano (colisões aleatórias), a Difusão (distribuição a favor do gradiente) e a Osmose (equilíbrio hídrico).",
+        "D": "A fosforilação oxidativa de carboidratos mitocondriais acoplada a canais de cálcio dependentes de voltagem."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: bomba de sódio-potássio e fagocitose são exemplos clássicos de transporte ativo com elevado consumo energético.",
+        "B": "Incorreta: a exocitose com bolsas membranosas requer reconfiguração celular e gasto ativo de energia metabólica.",
+        "C": "Correta: o material lista textualmente como mecanismos do transporte passivo o Movimento Browniano (colisões moleculares térmicas aleatórias), a Difusão e a Osmose.",
+        "D": "Incorreta: a fosforilação oxidativa é uma via metabólica de síntese de ATP, não um mecanismo físico de transporte passivo transmembrana."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "Mecanismos Representativos [Transporte Passivo]: • Movimento Browniano (colisões aleatórias) • Difusão (distribuição de nutrientes a favor do gradiente) • Osmose (equilíbrio hídrico através da membrana)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q016",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 16,
+      "tema": "Dinâmica de Transporte Celular",
+      "subtema": "Características e Custo do Transporte Ativo",
+      "enunciado": "O transporte ativo representa uma das principais vias de regulação da composição iônica e molecular celular. Do ponto de vista biofísico e bioenergético, como esse transporte se caracteriza?",
+      "alternativas": {
+        "A": "Opera com custo energético zero, acompanhando passivamente as flutuações térmicas do meio extracelular.",
+        "B": "Consome ativamente e continuamente ATP, atuando contra o gradiente de concentração.",
+        "C": "Ocorre exclusivamente a favor do gradiente eletroquímico por meio de simples difusão facilitada.",
+        "D": "Depende unicamente de forças de radiação infravermelha incidentes sobre a pele para mover íons."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o custo energético zero e o aproveitamento de energia térmica ambiental descrevem o transporte passivo, não o ativo.",
+        "B": "Correta: o transporte ativo exige alto custo metabólico (consumo ativo e contínuo de ATP) para forçar o deslocamento de solutos contra os gradientes de concentração.",
+        "C": "Incorreta: o transporte a favor do gradiente é passivo; o transporte ativo se opõe ao gradiente natural.",
+        "D": "Incorreta: a energia que impulsiona o transporte ativo é a energia química do ATP intracelular, não a radiação infravermelha externa."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "TRANSPORTE ATIVO / Custo Energético: Alto (Consumo ativo e contínuo de ATP). / Comportamento do Gradiente: Luta contra a física celular (força o movimento contra o gradiente de concentração)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q017",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 17,
+      "tema": "Dinâmica de Transporte Celular",
+      "subtema": "Mecanismos Representativos do Transporte Ativo",
+      "enunciado": "Para transportar íons contra gradientes e movimentar partículas volumosas ou fluidos em grande escala, a célula lança mão de mecanismos especializados. São exemplos diretos de transporte ativo citados na apostila:",
+      "alternativas": {
+        "A": "O Movimento Browniano e a Difusão simples de gases respiratórios.",
+        "B": "A Osmose de água através das aquaporinas e o fluxo laminar de plasma.",
+        "C": "As Bombas de Íons (como a de Sódio-Potássio) e o transporte em bolsas membranosas (Endocitose, Exocitose e Fagocitose).",
+        "D": "A dispersão cromática da luz e a difração através da fenda sináptica."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: movimento browniano e difusão simples são processos estritamente passivos e espontâneos.",
+        "B": "Incorreta: a osmose é uma modalidade de transporte passivo impulsionada pelo potencial hídrico.",
+        "C": "Correta: o transporte ativo engloba as bombas iônicas (como a Na⁺/K⁺-ATPase) e o transporte vesicular em bolsas membranosas (endocitose, exocitose e fagocitose).",
+        "D": "Incorreta: dispersão e difração são fenômenos ondulatórios ópticos, sem relação com os mecanismos de transporte ativo celular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "Mecanismos Representativos [Transporte Ativo]: • Bombas de Íons (ex: Sódio-Potássio) • Transporte em bolsas membranosas (Endocitose, Exocitose, Fagocitose)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q018",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 18,
+      "tema": "A Moeda Universal e a Economia Metabólica",
+      "subtema": "O Papel Bioenergético do Catabolismo",
+      "enunciado": "O metabolismo energético celular apoia-se em vias bioquímicas acopladas. Qual é a definição, o objetivo biofísico e o resultado primário do catabolismo?",
+      "alternativas": {
+        "A": "É a síntese de novas proteínas e tecidos estruturais para promover o crescimento muscular imediato.",
+        "B": "Consiste na degradação de moléculas orgânicas complexas com o objetivo de liberar energia livre, resultando no carregamento da \"bateria\" do ATP.",
+        "C": "É a absorção de fótons gama no núcleo com o propósito de aumentar a massa óssea.",
+        "D": "É o congelamento controlado de água intracelular para diminuir a entropia celular a zero."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a síntese estrutural e o anabolismo consomem energia; o catabolismo, ao contrário, promove a quebra molecular.",
+        "B": "Correta: o catabolismo degrada moléculas orgânicas complexas para liberar energia livre utilizável, promovendo a fosforilação e o carregamento do ATP.",
+        "C": "Incorreta: fótons gama são radiações ionizantes danosas e não participam da geração fisiológica basal de ATP celular.",
+        "D": "Incorreta: o catabolismo não envolve congelamento do citosol, processo que destruiria as membranas biológicas."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "9"
+        ],
+        "fundamentacao": "Slide 9.",
+        "trechos_apoio": [
+          "CATABOLISMO (Quebra): • Degradação de moléculas orgânicas complexas. • Objetivo: Liberar energia livre. • Resultado: Carrega a bateria do ATP."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q019",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 19,
+      "tema": "A Moeda Universal e a Economia Metabólica",
+      "subtema": "O Anabolismo e o Consumo de ATP",
+      "enunciado": "Em contrapartida aos processos degradativos, as vias anabólicas garantem a plasticidade e o desenvolvimento dos organismos vivos. Em relação ao anabolismo, é correto afirmar que:",
+      "alternativas": {
+        "A": "Ocorre espontaneamente com produção líquida de calor e dispensa qualquer consumo de ATP.",
+        "B": "É a via que quebra carboidratos para diminuir a viscosidade sanguínea capilar.",
+        "C": "Destina-se à síntese de novas biomoléculas e tecidos para manutenção e crescimento, consumindo a energia previamente armazenada no ATP.",
+        "D": "Converte energia mecânica acústica em ondas de rádio no interior das mitocôndrias."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: o anabolismo é endergônico e exige investimento de energia química livre do ATP.",
+        "B": "Incorreta: a quebra de carboidratos pertence às vias catabólicas e não ao anabolismo.",
+        "C": "Correta: o anabolismo visa à construção e reparo de biomoléculas e tecidos para manutenção e crescimento do organismo, consumindo a energia química estocada no ATP.",
+        "D": "Incorreta: afirma transformações físicas fantasiosas sem qualquer respaldo nas leis da bioenergética celular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "9"
+        ],
+        "fundamentacao": "Slide 9.",
+        "trechos_apoio": [
+          "ANABOLISMO (Construção): • Síntese de novas biomoléculas e tecidos. • Objetivo: Manutenção e crescimento. • Requisito: Consome a energia armazenada no ATP."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q020",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 20,
+      "tema": "Biomecânica: Engenharia de Força e Fluxo",
+      "subtema": "Mecânica Muscular Molecular",
+      "enunciado": "A movimentação e a geração de força nos seres vivos resultam de princípios biomecânicos em nível ultraestrutural. Qual interação biofísica molecular é responsável pela mecânica muscular no corpo humano?",
+      "alternativas": {
+        "A": "A atração eletrostática passiva entre o cálcio ósseo e a hemoglobina desoxigenada.",
+        "B": "A complexa interação biofísica em nível molecular entre proteínas motoras, caracterizada pela ativação de actina e miosina.",
+        "C": "O atrito mecânico aleatório entre os fosfolipídios da bicamada lipídica.",
+        "D": "A desintegração radioativa do potássio intracelular durante a sístole ventricular."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: cálcio e hemoglobina não compõem o aparelho contrátil responsável pela geração de força muscular esquelética.",
+        "B": "Correta: a geração de força e o movimento físico derivam da interação biofísica molecular entre as proteínas motoras através da ativação mútua de actina e miosina.",
+        "C": "Incorreta: os fosfolipídios conferem fluidez às biomembranas, mas não geram força contrátil biomecânica.",
+        "D": "Incorreta: a contração muscular não decorre de desintegração radioativa atômica."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Mecânica Muscular (Mecânica Sólida no Corpo): Geração de força bruta e movimento físico. Resulta da complexa interação biofísica em nível molecular entre as proteínas motoras (Ativação de Actina e Miosina)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q021",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 21,
+      "tema": "Biomecânica: Engenharia de Força e Fluxo",
+      "subtema": "Hemodinâmica e Leis da Hidrodinâmica Clássica",
+      "enunciado": "O aparelho circulatório humano é amplamente interpretado pela biofísica com base na física dos fluidos. De que modo as leis da hidrodinâmica clássica são aplicadas à mecânica circulatória?",
+      "alternativas": {
+        "A": "Para comprovar que o sangue se desloca sem encontrar resistência vascular periférica nos leitos capilares.",
+        "B": "Para calcular o trabalho cardíaco necessário para vencer a resistência vascular e impulsionar o fluxo sanguíneo sob diferentes gradientes de pressão.",
+        "C": "Para demonstrar que a pressão arterial é imune às variações de gravidade e viscosidade do sangue.",
+        "D": "Para substituir as bombas elétricas celulares por capilares estáticos de vidro nos tecidos vivos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a resistência vascular periférica é um fator determinante e constante que o coração precisa vencer para manter a perfusão.",
+        "B": "Correta: a hidrodinâmica clássica fundamenta a hemodinâmica, permitindo calcular o trabalho mecânico do miocárdio necessário para superar a resistência vascular e manter o fluxo sanguíneo sob gradientes de pressão.",
+        "C": "Incorreta: a hemodinâmica demonstra que o sangue responde ativamente a gradientes pressóricos, à gravidade e à viscosidade do fluido.",
+        "D": "Incorreta: a hidrodinâmica serve para modelar os vasos biológicos reais, e não para propor sua substituição por tubos inorgânicos inertes."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Mecânica dos Fluidos (Hemodinâmica): Aplicação direta das leis da hidrodinâmica clássica para explicar a circulação. Calcula o enorme trabalho cardíaco necessário para superar a resistência vascular."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q022",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 22,
+      "tema": "Biofísica dos Sentidos",
+      "subtema": "O Estímulo Físico Primário",
+      "enunciado": "Os órgãos dos sentidos atuam como receptores das perturbações físicas presentes no ambiente. De acordo com o modelo conceitual apresentado no material, qual é o estímulo físico bruto captado pela visão e pela audição?",
+      "alternativas": {
+        "A": "Radiações gama ionizantes e feixes de nêutrons de alta densidade.",
+        "B": "Ondas puras, especificamente ondas luminosas (eletromagnéticas) e ondas sonoras (mecânicas).",
+        "C": "Pequenas partículas sólidas de carbono inaladas pelas vias aéreas.",
+        "D": "Variações abruptas de pH nos tecidos conjuntivos profundos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o ambiente natural não bombardeia os sentidos com radiação gama ionizante para formação de percepção fisiológica normal.",
+        "B": "Correta: o estímulo físico primário consiste em ondas luminosas e sonoras puras que atingem continuamente o corpo humano.",
+        "C": "Incorreta: partículas inaladas relacionam-se à mecânica ventilatória e à toxicologia pulmonar, não aos estímulos da visão e audição.",
+        "D": "Incorreta: variações de pH são detectadas por quimiorreceptores viscerais e não representam os estímulos ondulatórios da visão e audição."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "1 O Estímulo Físico (Biofísica da Visão e Audição): O universo bombardeia o corpo constantemente com ondas sonoras e luminosas puras."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q023",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 23,
+      "tema": "Biofísica dos Sentidos",
+      "subtema": "A Interação Sensorial como Transdução Biológica",
+      "enunciado": "Para que o corpo processe os estímulos ambientais, as estruturas receptoras precisam atuar de forma especializada. Qual é a função biofísica exercida por essas estruturas sensoriais?",
+      "alternativas": {
+        "A": "Bloquear totalmente a passagem de ondas eletromagnéticas para proteger o córtex cerebral de sobrecarga térmica.",
+        "B": "Funcionar como transdutores biológicos, interceptando a energia bruta do ambiente para viabilizar sua decodificação.",
+        "C": "Dissipar a energia mecânica do som na forma de calor metabólico na linfa vestibular sem gerar despolarização.",
+        "D": "Criar fótons no interior da cóclea para ativar os nervos cranianos auditivos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: os receptores não bloqueiam os estímulos; eles os captam ativamente para decodificação sensorial.",
+        "B": "Correta: as estruturas receptoras especializadas interceptam a energia bruta luminosa ou sonora do ambiente e operam como transdutores biológicos.",
+        "C": "Incorreta: a energia ondulatória precisa induzir potenciais elétricos de membrana nas células ciliadas, e não apenas dissipar-se passivamente em calor inócuo.",
+        "D": "Incorreta: a cóclea não produz fótons de luz; ela converte vibrações mecânicas da onda sonora em impulsos elétricos nervosos."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "2 A Interação Sensorial: Estruturas receptoras altamente especializadas interceptam essa energia bruta do ambiente, funcionando como transdutores biológicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q024",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 24,
+      "tema": "Biofísica dos Sentidos",
+      "subtema": "Tradução Elétrica e Formação da Percepção",
+      "enunciado": "O desfecho da transdução sensorial consiste na transmissão do sinal ao sistema nervoso central. Qual é o mecanismo biofísico final que permite a interpretação do ambiente pelo cérebro?",
+      "alternativas": {
+        "A": "A alteração do potencial de membrana dos receptores, convertendo matematicamente a física da onda em pulsos elétricos nervosos unificados.",
+        "B": "A alteração imediata da temperatura corporal basal em mais de 5 °C.",
+        "C": "O aumento da resistência vascular pulmonar por ação direta de fótons visíveis.",
+        "D": "A produção direta de anticorpos monoclonais nos axônios sensoriais."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: a transdução culmina na alteração do potencial de membrana celular, convertendo matematicamente as grandezas da onda física em pulsos elétricos nervosos que compõem a percepção consciente.",
+        "B": "Incorreta: a percepção sensorial ocorre por potenciais de ação elétricos e não por oscilações severas e deletérias da temperatura corporal central.",
+        "C": "Incorreta: fótons captados pela retina não atuam na resistência vascular do leito pulmonar.",
+        "D": "Incorreta: a produção de anticorpos compete aos plasmócitos do sistema imunológico e não aos axônios neuronais sensoriais."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "11"
+        ],
+        "fundamentacao": "Slide 11.",
+        "trechos_apoio": [
+          "3 A Tradução Elétrica (Alteração do potencial de membrana): A física da onda é matematicamente convertida em pulsos elétricos nervosos unificados, criando a nossa percepção da realidade."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q025",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 25,
+      "tema": "Física da Radiação: Diagnóstico e Cura",
+      "subtema": "Radiação Não-Ionizante e seus Efeitos",
+      "enunciado": "A radiação eletromagnética é dividida em diferentes faixas energéticas com comportamentos biológicos próprios. Quais são os atributos e efeitos da radiação não-ionizante nos tecidos vivos?",
+      "alternativas": {
+        "A": "Apresenta alta frequência e energia letal, sendo capaz de arrancar elétrons e quebrar as ligações da fita dupla de DNA.",
+        "B": "Possui frequência intermediária e atua unicamente na fusão termonuclear da água intracelular.",
+        "C": "Compreende radiações de baixa frequência (como ondas de rádio, micro-ondas e luz visível), com interações cotidianas sem energia suficiente para romper ligações químicas na matéria viva.",
+        "D": "É utilizada exclusivamente em feixes convergentes de raios X para destruição de carcinomas invasivos."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: quebrar o DNA e ejetar elétrons de orbitais atômicos são propriedades da radiação ionizante de alta frequência.",
+        "B": "Incorreta: radiações eletromagnéticas de baixa frequência não produzem fusão nuclear na matéria viva.",
+        "C": "Correta: a radiação não-ionizante engloba frequências mais baixas (rádio, micro-ondas, luz visível) e não dispõe de energia quântica suficiente para cindir ligações químicas na matéria viva.",
+        "D": "Incorreta: os raios X são exemplos clássicos de radiação ionizante de alta energia, não pertencendo à faixa não-ionizante."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Radiação Não-ionizante: Baixa frequência (Rádio, Micro-ondas, Visível). Interações cotidianas, sem energia suficiente para romper ligações químicas na matéria viva."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q026",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 26,
+      "tema": "Física da Radiação: Diagnóstico e Cura",
+      "subtema": "Radiação Ionizante e suas Consequências Moleculares",
+      "enunciado": "As radiações ionizantes de alta frequência apresentam interações teciduais com alto potencial biológico. A ação físico-química dessa forma de radiação na célula viva consiste em:",
+      "alternativas": {
+        "A": "Resfriar instantaneamente o citosol para níveis criogênicos de -196 °C.",
+        "B": "Operar em alta frequência com energia letal suficiente para arrancar elétrons e romper ligações químicas na molécula de DNA.",
+        "C": "Fornecer energia metabólica direta para carregar o estoque mitocondrial de ATP.",
+        "D": "Estabilizar a membrana plasmática reforçando as forças atrativas de Van der Waals."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o frio criogênico extremo decorre de substâncias liquefeitas (como o nitrogênio líquido), e não de radiação ionizante.",
+        "B": "Correta: a radiação ionizante possui alta energia (alta frequência), sendo capaz de ionizar átomos (arrancar elétrons) e fragmentar ligações covalentes no DNA celular.",
+        "C": "Incorreta: as radiações ionizantes lesionam o metabolismo celular e não atuam como combustíveis fisiológicos para a fosforilação de ATP.",
+        "D": "Incorreta: feixes ionizantes desestabilizam e danificam estruturas lipídicas e proteicas, não promovendo reforço protetor à membrana."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Radiação Ionizante: Alta frequência. Possui energia letal capaz de arrancar elétrons e quebrar ligações de DNA."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q027",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 27,
+      "tema": "Física da Radiação: Diagnóstico e Cura",
+      "subtema": "Aplicação Médica da Radioterapia",
+      "enunciado": "O poder destrutivo da radiação ionizante é explorado terapeuticamente na medicina oncológica. Como a biofísica viabiliza a erradicação segura e seletiva de tumores por meio da radioterapia?",
+      "alternativas": {
+        "A": "Irradiando indiscriminadamente todo o corpo do paciente sem qualquer planejamento prévio de dose ou alvo.",
+        "B": "Realizando cálculos biofísicos exatos de dose geométrica para direcionar a força destrutiva da radiação e alvejar seletivamente as células tumorais.",
+        "C": "Convertendo a radiação em ondas mecânicas sonoras para dissolver cálculos biliares no fígado.",
+        "D": "Reduzindo a frequência dos raios X para que eles se comportem exatamente como ondas de rádio comuns."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a irradiação sem planejamento causaria toxicidade sistêmica letal; o tratamento exige cálculo dosimétrico rigoroso.",
+        "B": "Correta: a radioterapia fundamenta-se em cálculos biofísicos precisos de distribuição geométrica de dose, concentrando o efeito destrutivo no tecido neoplásico e preservando os tecidos sadios circundantes.",
+        "C": "Incorreta: confunde a radioterapia com a litotripsia ultrassônica mecânica.",
+        "D": "Incorreta: a eficácia terapêutica da radioterapia advém de sua alta frequência e poder ionizante; ela não é transformada em onda de rádio."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Aplicações Médicas: Através de cálculos biofísicos exatos de dose geométrica, a radioterapia direciona essa força destrutiva para alvejar e erradicar seletivamente as células tumorais."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q028",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 28,
+      "tema": "O Futuro Computacional in Silico",
+      "subtema": "Modelagem Molecular e Dinâmica In Silico",
+      "enunciado": "Os métodos computacionais tornaram-se indispensáveis para a biofísica molecular contemporânea. De acordo com a síntese conceitual, qual é o papel da Modelagem Molecular (in silico)?",
+      "alternativas": {
+        "A": "Substituir o uso de medicamentos por algoritmos teóricos virtuais que dispensam ensaios laboratoriais.",
+        "B": "Utilizar poder computacional massivo para simular as dobras complexas, a estrutura tridimensional e as interações instantâneas de biomoléculas, unindo dados de cristalografia de raios-X e espectroscopia.",
+        "C": "Excluir do estudo biomédico os dados tridimensionais obtidos por cristalografia de raios-X.",
+        "D": "Mapear unicamente a velocidade de propagação de ondas mecânicas no osso longo humano."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a modelagem molecular apoia e otimiza o desenvolvimento de fármacos, mas não dispensa nem substitui a química farmacêutica e os testes clínicos.",
+        "B": "Correta: a dinâmica molecular in silico utiliza poder computacional avançado para simular conformações espaciais, enovelamento e interações biomoleculares, integrando dados empíricos de cristalografia e espectroscopia.",
+        "C": "Incorreta: o texto destaca que os dados da cristalografia de raios-X e da espectroscopia são a base alimentadora das simulações computacionais.",
+        "D": "Incorreta: restringe o escopo computacional a um ensaio mecânico ósseo pontual, ignorando a simulação de macromoléculas."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "13"
+        ],
+        "fundamentacao": "Slide 13.",
+        "trechos_apoio": [
+          "Modelagem Molecular (Dinâmica In Silico): Utiliza poder computacional massivo para simular as dobras complexas, a estrutura tridimensional e as interações instantâneas de biomoléculas, unindo dados estruturais da cristalografia de raios-X e da espectroscopia em ambientes virtuais perfeitos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q029",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 29,
+      "tema": "O Futuro Computacional in Silico",
+      "subtema": "A Bioinformática e a Análise do Código Biológico",
+      "enunciado": "O crescimento exponencial de dados ômicos consolidou a bioinformática como disciplina parceira da biofísica. Qual é o fundamento operacional da Bioinformática apresentado na aula?",
+      "alternativas": {
+        "A": "Executar a contagem manual de bases nitrogenadas sob luz ultravioleta sem auxílio de computadores.",
+        "B": "Aplicar algoritmos de física matemática e estatística computacional para minerar e processar grandes volumes de dados, varrendo bancos de genomas e proteomas em frações de segundo.",
+        "C": "Isolar fitas de RNA mensageiro através de filtragem física por membranas de nylon.",
+        "D": "Neutralizar a carga elétrica de todas as proteínas do soro sanguíneo para acelerar o diagnóstico clínico."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a bioinformática lida com quantidades massivas de dados que tornam a análise puramente manual inexequível.",
+        "B": "Correta: a bioinformática emprega algoritmos baseados em física matemática e estatística computacional para analisar grandes bancos de dados genômicos e proteômicos com alta velocidade e precisão.",
+        "C": "Incorreta: a extração por membranas é uma técnica bioquímica de bancada, não a disciplina computacional de análise de dados.",
+        "D": "Incorreta: descreve um procedimento analítico de eletroforese/ponto isoelétrico, desvirtuando o escopo computacional da bioinformática."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "13"
+        ],
+        "fundamentacao": "Slide 13.",
+        "trechos_apoio": [
+          "Bioinformática (A Análise do Código): Aplica algoritmos robustos de física matemática e estatística computacional para minerar e processar imensos oceanos de dados biológicos, varrendo bancos inteiros de genomas e proteomas em frações de segundo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q030",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 30,
+      "tema": "Biofísica de Sistemas: A Complexidade Emergente",
+      "subtema": "O Legado Integrador da Biofísica na Saúde",
+      "enunciado": "A biofísica de sistemas representa o ápice metodológico da disciplina ao considerar os comportamentos emergentes do organismo humano. Qual é o princípio central dessa abordagem integradora e seu impacto na prática clínica?",
+      "alternativas": {
+        "A": "Afirma que a biologia pode ser reduzida à soma matemática simples de suas partes isoladas, dispensando a correlação entre órgãos.",
+        "B": "Sustenta que o todo nunca é apenas a soma matemática de suas partes; a compreensão das cascatas integradas (redes gênicas, bombas de íons, mecânica de fluidos e redes neurais) permite antecipar falhas antes de se tornarem patologias visíveis.",
+        "C": "Demonstra que falhas em redes neurais não mantêm relação com o transporte de íons ou com a perfusão vascular tecidual.",
+        "D": "Procura eliminar a medicina preventiva ao priorizar intervenções apenas quando as doenças já atingiram estágios irreversíveis."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a premissa fundamental da biofísica de sistemas é que em biologia o todo nunca é apenas a soma matemática de suas partes individuais.",
+        "B": "Correta: reconhece que os sistemas biológicos exibem propriedades emergentes orquestradas (genes, bombas iônicas, fluidos e redes neurais) e que mapear essas interações globais permite antecipar falhas antes do surgimento de patologias clínicas clássicas.",
+        "C": "Incorreta: a biofísica de sistemas enfatiza justamente a estreita comunicação entre bombas de íons, regulação de fluidos e o funcionamento das redes neurais.",
+        "D": "Incorreta: o objetivo clínico central é a antecipação precoce e o diagnóstico preventivo de distúrbios funcionais."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "14",
+          "15"
+        ],
+        "fundamentacao": "Slides 14 e 15.",
+        "trechos_apoio": [
+          "Em biologia, o todo nunca é apenas a soma matemática de suas partes individuais. (...) A compreensão destas cascatas orquestradas permite aos cientistas mapear as funções orgânicas humanas completas, antecipando falhas antes mesmo de se tornarem patologias visíveis."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q031",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 31,
+      "tema": "A Escala da Organização Biológica",
+      "subtema": "Hierarquia Estrutural e o Foco da Lente Biofísica",
+      "enunciado": "A matéria viva organiza-se em uma escala contínua que se estende do átomo à biosfera. Segundo o diagrama estrutural e o escopo da disciplina apresentados na aula, qual nível define o ponto de partida e o ápice da atuação central da lente biofísica?",
+      "alternativas": {
+        "A": "Inicia-se na ecologia populacional e encerra-se no estudo isolado de minerais cósmicos inorgânicos.",
+        "B": "Concentra-se primordialmente entre a Biofísica Molecular (enovelamento de proteínas, DNA) e a Biofísica de Sistemas (órgãos e malhas vasculares integradas).",
+        "C": "Restringe-se exclusivamente ao nível tecidual estático, desconsiderando fenômenos atômicos e sistemas orgânicos.",
+        "D": "Abrange apenas a dinâmica de comunidades e biosferas, sem interesse por fenômenos microscópicos ou celulares."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o escopo central da biofísica médica não se apoia em minerais espaciais ou ecologia pura, mas na física dos organismos vivos.",
+        "B": "Correta: a atuação central descrita estende-se da Biofísica Molecular (forças químicas, enovelamento proteico e dupla hélice) até a Biofísica de Sistemas (comportamentos emergentes de órgãos e malhas vasculares).",
+        "C": "Incorreta: o material demonstra que a biofísica atua tanto no nível subcelular/molecular quanto no nível de sistemas complexos integrados.",
+        "D": "Incorreta: o estudo de populações e biosfera compõe o continuum biológico macro, mas o núcleo de análise da lente biofísica situa-se nos processos moleculares a sistêmicos."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "4"
+        ],
+        "fundamentacao": "Slide 4.",
+        "trechos_apoio": [
+          "O Escopo da Lente Biofísica: A atuação central abrange desde a Biofísica Molecular (forças químicas, enovelamento de proteínas, dupla hélice do DNA) até a Biofísica de Sistemas (comportamentos emergentes de órgãos e malhas vasculares)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q032",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 32,
+      "tema": "Biomembranas: A Fronteira Inteligente",
+      "subtema": "Canais Mecanossensíveis como Portões Físicos",
+      "enunciado": "As proteínas transmembrana atuam como portões dinâmicos que regulam o fluxo de substâncias na célula. Sob a perspectiva biofísica, como os canais mecanossensíveis operam para preservar a integridade celular?",
+      "alternativas": {
+        "A": "Respondem a deformações e tensões físicas na bicamada lipídica, permitindo o tráfego seletivo de matéria e íons.",
+        "B": "Bloqueiam permanentemente qualquer passagem de solutos para impedir a alteração da voltagem de membrana.",
+        "C": "Consomem fótons da luz visível para quebrar os fosfolipídios em ácidos graxos livres.",
+        "D": "Emitem pulsos de raios X para destruir microrganismos invasores na matriz extracelular."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: os canais mecanossensíveis atuam como portões físicos que detectam perturbações e tensões mecânicas na membrana, regulando o fluxo seletivo de íons e matéria.",
+        "B": "Incorreta: os canais alternam entre estados conformacionais abertos e fechados; não são barreiras sólidas permanentemente bloqueadas.",
+        "C": "Incorreta: canais mecanossensíveis respondem a estímulos físicos de tensão/estiramento e não à degradação fotolítica da membrana por luz visível.",
+        "D": "Incorreta: células biológicas não geram feixes diagnósticos de raios X para defesa imunitária."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "7"
+        ],
+        "fundamentacao": "Slide 7.",
+        "trechos_apoio": [
+          "Proteínas Transmembrana: Os portões físicos. Atuam como canais mecanossensíveis e bombas que regulam o tráfego seletivo da matéria."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q033",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 33,
+      "tema": "Dinâmica de Transporte Celular",
+      "subtema": "O Movimento Browniano no Microambiente Celular",
+      "enunciado": "O Movimento Browniano é classificado na apostila como um mecanismo representativo do transporte passivo. Qual é a base biofísica desse fenômeno nas células?",
+      "alternativas": {
+        "A": "O bombeamento orientado de partículas por filamentos de actina dependente de hidrólise de ATP.",
+        "B": "A dispersão molecular impulsionada por colisões mecânicas e térmicas aleatórias entre as partículas no meio fluido.",
+        "C": "A atração gravitacional exclusiva exercida pelo núcleo celular sobre as organelas citoplasmáticas.",
+        "D": "A contração rítmica das artérias que conduz o fluxo de solutos através do endotélio."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: o transporte por filamentos de actina com motores moleculares é um processo ativo que consome energia metabólica (ATP).",
+        "B": "Correta: o movimento browniano decorre da energia cinética intrínseca das partículas, que colidem de maneira aleatória e constante no meio fluido, promovendo distribuição passiva.",
+        "C": "Incorreta: a massa dos componentes celulares é ínfima para gerar forças gravitacionais relevantes no transporte intracelular.",
+        "D": "Incorreta: a pulsação arterial refere-se à hemodinâmica macrovascular e não ao movimento browniano subcelular."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "8"
+        ],
+        "fundamentacao": "Slide 8.",
+        "trechos_apoio": [
+          "Mecanismos Representativos [Transporte Passivo]: • Movimento Browniano (colisões aleatórias) • Difusão (distribuição de nutrientes a favor do gradiente)..."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q034",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 34,
+      "tema": "Biomecânica: Engenharia de Força e Fluxo",
+      "subtema": "Relação Força versus Velocidade na Mecânica Muscular",
+      "enunciado": "No estudo da mecânica muscular em nível molecular e estrutural, a interação entre actina e miosina resulta em propriedades mecânicas específicas. Conforme expresso no diagrama biomecânico do material (Slide 10), qual relação física caracteriza a geração de força muscular?",
+      "alternativas": {
+        "A": "A força gerada independe da velocidade de encurtamento, mantendo-se perfeitamente constante em todas as cargas.",
+        "B": "A contração muscular atinge sua força máxima apenas quando a velocidade de encurtamento tende ao infinito.",
+        "C": "Existe uma interdependência inversa típica (curva Força vs. Velocidade), em que cargas elevadas demandam maior recrutamento de força e impõem velocidades de contração menores.",
+        "D": "A ativação de actina e miosina anula o atrito mecânico dos tecidos conjuntivos, dispensando a conversão de energia química em cinética."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta: a mecânica muscular sólida exibe uma relação dinâmica entre força e velocidade, não sendo constante em diferentes regimes de esforço.",
+        "B": "Incorreta: em velocidades extremamente elevadas a força exercida cai substancialmente, pois os ciclos das pontes cruzadas de miosina possuem limite temporal de acoplamento.",
+        "C": "Correta: o diagrama biomecânico muscular demonstra o comportamento da curva Força vs. Velocidade, onde o aumento da carga impõe menor velocidade de deslocamento para produção da força necessária.",
+        "D": "Incorreta: as pontes cruzadas entre actina e miosina transformam energia química (ATP) em força e movimento mecânico sob atrito viscoso e elástico tecidual."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Mecânica Muscular: Força vs. Velocidade / Mecânica Sólida no Corpo: Geração de força bruta e movimento físico. Resulta da complexa interação biofísica em nível molecular entre as proteínas motoras (Ativação de Actina e Miosina)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q035",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 35,
+      "tema": "Biomecânica: Engenharia de Força e Fluxo",
+      "subtema": "As Variáveis da Hemodinâmica Circulatória",
+      "enunciado": "A hemodinâmica aplica a mecânica dos fluidos ao sistema vascular. Conforme sintetizado no diagrama do Slide 10, quais grandezas biofísicas interagem para definir o comportamento do fluxo sanguíneo nos leitos biológicos?",
+      "alternativas": {
+        "A": "Pressão, Fluxo, Resistência e Velocidade.",
+        "B": "Temperatura em Kelvin, Frequência Sonora e Aceleração Gravitacional nula.",
+        "C": "Campo Magnético Nuclear, Difração Pupilar e Densidade Óssea.",
+        "D": "Índice de Refração de Zernike, Entropia Negativa e Resistência Elétrica Pura."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta: o diagrama hemodinâmico do slide 10 correlaciona diretamente Pressão, Fluxo, Resistência vascular e Velocidade (m/s) como as variáveis fundamentais da circulação.",
+        "B": "Incorreta: inclui parâmetros ondulatórios e gravitacionais alheios ao esquema hidrodinâmico basal apresentado na apostila.",
+        "C": "Incorreta: mistura métodos de aberrometria visual (Zernike) e ressonância magnética com a mecânica dos fluidos.",
+        "D": "Incorreta: reúne termos da óptica ondulatória e da termodinâmica teórica que não compõem as variáveis do diagrama de circulação."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "10"
+        ],
+        "fundamentacao": "Slide 10.",
+        "trechos_apoio": [
+          "Mecânica dos Fluidos (Hemodinâmica): Pressão, Fluxo, Resistência, Velocidade (m/s). A Física dos Líquidos na Biologia: Aplicação direta das leis da hidrodinâmica clássica para explicar a circulação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q036",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 36,
+      "tema": "O Futuro Computacional in Silico",
+      "subtema": "Cristalografia de Raios-X e Espectroscopia na Modelagem Molecular",
+      "enunciado": "A dinâmica molecular computacional reconstrói macromoléculas em ambientes virtuais com fidelidade atômica. De acordo com o material, como os dados empíricos de cristalografia de raios-X e espectroscopia são utilizados nesse processo?",
+      "alternativas": {
+        "A": "Servem unicamente para medir a temperatura da água utilizada nos ensaios laboratoriais.",
+        "B": "Fornecem os dados estruturais fundamentais que alimentam as simulações computacionais de dobras, arquitetura 3D e interações instantâneas.",
+        "C": "Atuam inibindo as forças eletrostáticas do DNA para facilitar o isolamento em placas de petri.",
+        "D": "Substituem a necessidade de computadores ao realizarem cálculos manuais de física quântica."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: cristalografia e espectroscopia determinam posições atômicas e conformações espaciais, não servindo apenas para medir temperatura de solventes.",
+        "B": "Correta: a modelagem molecular apoia-se nos dados estruturais experimentais obtidos por cristalografia de raios-X e espectroscopia para simular o enovelamento tridimensional e interações moleculares em ambientes virtuais.",
+        "C": "Incorreta: as forças eletrostáticas estabilizam a fita de DNA e não são anuladas pelas técnicas diagnósticas estruturais.",
+        "D": "Incorreta: essas abordagens exigem capacidade de processamento massivo de computadores em simulações in silico."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "13"
+        ],
+        "fundamentacao": "Slide 13.",
+        "trechos_apoio": [
+          "Modelagem Molecular (Dinâmica In Silico): Utiliza poder computacional massivo para simular as dobras complexas, a estrutura tridimensional e as interações instantâneas de biomoléculas, unindo dados estruturais da cristalografia de raios-X e da espectroscopia em ambientes virtuais perfeitos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q037",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 37,
+      "tema": "O Preço Termodinâmico da Ordem Biológica",
+      "subtema": "Os Organismos como \"Transformadores Primários\"",
+      "enunciado": "A Primeira Lei da Termodinâmica estabelece a conservação da energia no universo. Por que, em decorrência dessa lei, os organismos vivos são conceitualmente classificados como \"transformadores primários\"?",
+      "alternativas": {
+        "A": "Porque eles criam energia espontânea a partir do nada celular para manter sua fisiologia basal.",
+        "B": "Porque a energia não pode ser criada nem destruída no sistema biológico, obrigando o organismo a captar e converter energia externa em trabalho e calor.",
+        "C": "Porque eles convertem toda a energia absorvida exclusivamente em massa inercial permanente sem perdas.",
+        "D": "Porque desativam a Segunda Lei da Termodinâmica no interior da mitocôndria."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a energia não pode ser originada do nada, princípio inviolável da 1ª Lei.",
+        "B": "Correta: como a energia total é conservada, os seres vivos não a geram, mas atuam como transformadores primários que captam formas de energia do ambiente (química, luminosa) e as convertem em trabalho biológico e calor.",
+        "C": "Incorreta: grande parte da energia processada é dissipada como calor na manutenção da ordem celular interna, em conformidade com o pedágio entrópico.",
+        "D": "Incorreta: nenhum organismo biológico revoga ou desativa as leis da termodinâmica."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "6"
+        ],
+        "fundamentacao": "Slide 6.",
+        "trechos_apoio": [
+          "1ª LEI: CONSERVAÇÃO: A energia entra no sistema. Ela não pode ser criada nem destruída, forçando os organismos a atuarem como transformadores primários."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q038",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 38,
+      "tema": "Física da Radiação: Diagnóstico e Cura",
+      "subtema": "A Fronteira Energética das Radiações",
+      "enunciado": "O espectro eletromagnético engloba desde ondas longas até raios de altíssima energia. Qual critério biofísico estabelece a linha divisória entre a radiação não-ionizante e a radiação ionizante?",
+      "alternativas": {
+        "A": "A cor visível emitida, sendo vermelha para ionizantes e azul para não-ionizantes.",
+        "B": "A capacidade intrínseca de possuir energia suficiente (devido à alta frequência) para arrancar elétrons e quebrar ligações químicas no DNA, ausente nas radiações de baixa frequência.",
+        "C": "O meio físico de propagação, visto que a radiação não-ionizante só se propaga no vácuo estrito.",
+        "D": "A massa de repouso dos fótons, que é positiva nas radiações de baixa frequência e nula nas de alta frequência."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a luz visível (do vermelho ao violeta) é classificada como radiação não-ionizante e a cor não dita essa transição quântica fundamental.",
+        "B": "Correta: o divisor biofísico é a energia quântica associada à frequência (E = h · f): radiações ionizantes de alta frequência têm energia para ejetar elétrons de orbitais atômicos e romper ligações do DNA, enquanto as não-ionizantes interagem sem promover ionizações.",
+        "C": "Incorreta: todas as ondas eletromagnéticas propagam-se tanto no vácuo quanto em meios materiais transparentes à sua frequência.",
+        "D": "Incorreta: fótons não possuem massa de repouso em nenhuma faixa do espectro eletromagnético."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "12"
+        ],
+        "fundamentacao": "Slide 12.",
+        "trechos_apoio": [
+          "Radiação Não-ionizante: Baixa frequência (...) sem energia suficiente para romper ligações químicas na matéria viva. / Radiação Ionizante: Alta frequência. Possui energia letal capaz de arrancar elétrons e quebrar ligações de DNA."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q039",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 39,
+      "tema": "Biofísica de Sistemas: A Complexidade Emergente",
+      "subtema": "Propriedades Emergentes e Comunicação Multiescala",
+      "enunciado": "A biofísica contemporânea afasta-se de abordagens puramente reducionistas ao analisar o organismo como um sistema biológico integrado. Qual evidência biofísica comprova que \"o todo nunca é apenas a soma matemática de suas partes\"?",
+      "alternativas": {
+        "A": "O fato de os órgãos humanos funcionarem de forma isolada sem depender do fluxo sanguíneo ou de sinais nervosos.",
+        "B": "A comunicação em larga escala, na qual redes gênicas se comunicam com bombas de íons, as quais regulam a mecânica de fluidos e redes neurais de forma simultânea e orquestrada.",
+        "C": "A capacidade do coração de manter a pressão arterial sem obedecer às leis da hidrodinâmica.",
+        "D": "A independência absoluta da estrutura do DNA em relação a forças eletrostáticas de atração e repulsão."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: os órgãos exibem estrita interdependência metabólica, mecânica e elétrica.",
+        "B": "Correta: a complexidade emergente demonstra que cascatas moleculares e redes gênicas interagem diretamente com bombas de membrana, influenciando gradientes pressóricos de fluidos e excitabilidade de circuitos neurais em larga escala.",
+        "C": "Incorreta: a função miocárdica é inteiramente regida pelas leis físicas da hidrodinâmica clássica e da mecânica tecidual.",
+        "D": "Incorreta: a fita dupla do DNA depende criticamente de interações físicas e eletrostáticas rigorosas para manter sua conformação estável."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "14"
+        ],
+        "fundamentacao": "Slide 14.",
+        "trechos_apoio": [
+          "Em biologia, o todo nunca é apenas a soma matemática de suas partes individuais. Sistemas Integrados: Observa a interação em larga escala. Redes gênicas isoladas comunicam-se com bombas de íons, que por sua vez regulam mecânicas de fluidos e redes neurais inteiras simultaneamente."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_aula_01_q040",
+      "slide_id": "biofisica_aula_01",
+      "slide_nome": "Aula 01 - Introdução à Biofísica para Biomedicina",
+      "arquivo_origem": "Aula 1 Introdução da biofisica para biomedicina_261005_140854.pdf",
+      "numero": 40,
+      "tema": "O Legado Metodológico para as Ciências Biomédicas",
+      "subtema": "A Fusão entre Leis Físicas e a Prática Biomédica",
+      "enunciado": "Em suas conclusões sobre o papel da biofísica na formação biomédica, o material sintetiza o verdadeiro legado epistemológico da disciplina. Esse legado é expresso pela:",
+      "alternativas": {
+        "A": "Criação de dogmas puramente teóricos que dispensam ensaios laboratoriais e validações experimentais.",
+        "B": "Fusão das leis imutáveis da física clássica com a complexidade adaptativa da biologia, permitindo não apenas observar a vida, mas construir instrumentos, métricas e terapias exatas para transformar a saúde humana.",
+        "C": "Redução de toda a terapêutica médica ao uso de medicamentos alopáticos sem emprego de tecnologias biofísicas de diagnóstico.",
+        "D": "Eliminação de exames de imagem e métodos de dosimetria por radiação nos hospitais contemporâneos."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta: a biofísica fundamenta-se no rigor experimental, em métricas e no método científico comprovado, rejeitando dogmas acríticos.",
+        "B": "Correta: a síntese final declara que a fusão entre leis físicas clássicas e a biologia possibilita ir além da contemplação passiva, construindo instrumentos diagnósticos, métricas objetivas e terapias precisas para a saúde humana.",
+        "C": "Incorreta: a biofísica fornece o alicerce exatamente para a instrumentação diagnóstica (ressonância, raios X, ultrassom, aberrometria) e terapias físicas (radioterapia, laserterapia).",
+        "D": "Incorreta: os exames de imagem e a física das radiações são frutos diretos das aplicações biofísicas no cotidiano biomédico."
+      },
+      "referencia": {
+        "apostila": "Aula 01 - Introdução à Biofísica para Biomedicina",
+        "paginas": [
+          "15"
+        ],
+        "fundamentacao": "Slide 15.",
+        "trechos_apoio": [
+          "A Biofísica decodifica o idioma da natureza. Ao fundir as leis imutáveis da física clássica com a complexidade adaptativa da biologia, não apenas observamos o que a vida é — nós construímos os instrumentos, as métricas e as terapias exatas para transformar e curar a saúde humana."
+        ]
+      }
+    }
+  ]
+}
