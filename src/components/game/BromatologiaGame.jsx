@@ -105,7 +105,8 @@ export default function BromatologiaGame({ onExitToApostilas }) {
 
   const currentChallenge = useMemo(() => {
     if (voluntaryRetryContext) {
-      return getChallengeById(voluntaryRetryContext.challengeId)
+      const id = voluntaryRetryContext.challengeIds[voluntaryRetryContext.index]
+      return getChallengeById(id)
     }
     if (!activeMatch) return null
     const id = activeMatch.challengeIds[activeMatch.currentIndex]
@@ -119,7 +120,9 @@ export default function BromatologiaGame({ onExitToApostilas }) {
 
   const currentLayout = useMemo(() => {
     if (!currentChallenge) return null
-    if (voluntaryRetryContext) return voluntaryRetryContext.layout
+    if (voluntaryRetryContext) {
+      return voluntaryRetryContext.layouts[currentChallenge.id] || buildChallengeLayout(currentChallenge)
+    }
     return activeMatch?.layouts?.[currentChallenge.id] || buildChallengeLayout(currentChallenge)
   }, [activeMatch, currentChallenge, voluntaryRetryContext])
 
@@ -422,6 +425,22 @@ export default function BromatologiaGame({ onExitToApostilas }) {
   function handleAdvanceAfterFeedback() {
     resetTempSelections()
     if (voluntaryRetryContext) {
+      const nextRetryIdx = voluntaryRetryContext.index + 1
+      if (nextRetryIdx < voluntaryRetryContext.challengeIds.length) {
+        const nextId = voluntaryRetryContext.challengeIds[nextRetryIdx]
+        const nextCh = getChallengeById(nextId)
+        const nextLayout = voluntaryRetryContext.layouts[nextId]
+        setVoluntaryRetryContext({
+          ...voluntaryRetryContext,
+          index: nextRetryIdx,
+        })
+        setVoluntaryDraft(
+          nextCh?.type === 'order' ? { orderedIds: nextLayout?.initialOrder || [] } : {},
+        )
+        setVoluntaryResult(null)
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+        return
+      }
       setVoluntaryRetryContext(null)
       setVoluntaryDraft(null)
       setVoluntaryResult(null)
@@ -465,22 +484,33 @@ export default function BromatologiaGame({ onExitToApostilas }) {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
-  function handleStartVoluntaryRetry(challengeId) {
-    const ch = getChallengeById(challengeId)
-    if (!ch || !matchForRaioX) return
-    const shuffledLayout = buildChallengeLayout(ch)
+  function handleStartVoluntaryRetryQueue(challengeIds) {
+    if (!matchForRaioX || !Array.isArray(challengeIds) || !challengeIds.length) return
+    const validIds = challengeIds.filter((id) => Boolean(getChallengeById(id)))
+    if (!validIds.length) return
+    const layouts = {}
+    for (const id of validIds) {
+      const ch = getChallengeById(id)
+      if (ch) layouts[id] = buildChallengeLayout(ch)
+    }
+    const firstCh = getChallengeById(validIds[0])
     setVoluntaryRetryContext({
       matchId: matchForRaioX.matchId,
-      challengeId: ch.id,
-      layout: shuffledLayout,
+      challengeIds: validIds,
+      index: 0,
+      layouts,
     })
     setVoluntaryDraft(
-      ch.type === 'order' ? { orderedIds: shuffledLayout.initialOrder } : {},
+      firstCh?.type === 'order' ? { orderedIds: layouts[validIds[0]].initialOrder } : {},
     )
     setVoluntaryResult(null)
     resetTempSelections()
     setScreen('play')
     window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  function handleStartVoluntaryRetry(challengeId) {
+    handleStartVoluntaryRetryQueue([challengeId])
   }
 
   // ============================================================================
@@ -771,9 +801,21 @@ export default function BromatologiaGame({ onExitToApostilas }) {
           </div>
 
           <div className="brom-hero-actions">
+            {raioX.reviewItems.length > 0 ? (
+              <button
+                type="button"
+                className="brom-btn brom-btn-primary"
+                data-testid="btn-refazer-so-erros"
+                onClick={() =>
+                  handleStartVoluntaryRetryQueue(raioX.reviewItems.map((item) => item.challenge.id))
+                }
+              >
+                🔁 Refazer só o que errei ({raioX.reviewItems.length})
+              </button>
+            ) : null}
             <button
               type="button"
-              className="brom-btn brom-btn-primary"
+              className={`brom-btn ${raioX.reviewItems.length > 0 ? 'brom-btn-secondary' : 'brom-btn-primary'}`}
               data-testid="btn-jogar-novamente"
               onClick={() => handleStartMatch(raioX.scope === 'all' ? null : raioX.scope)}
             >
@@ -781,7 +823,7 @@ export default function BromatologiaGame({ onExitToApostilas }) {
             </button>
             <button
               type="button"
-              className="brom-btn brom-btn-secondary"
+              className="brom-btn brom-btn-outline"
               onClick={() => setScreen('hub')}
             >
               Escolher outra fase
@@ -999,9 +1041,39 @@ export default function BromatologiaGame({ onExitToApostilas }) {
   }
 
   const guide = MECHANIC_GUIDE[currentChallenge.type]
-  const totalInMatch = voluntaryRetryContext ? 1 : activeMatch.challengeIds.length
-  const positionInMatch = voluntaryRetryContext ? 1 : activeMatch.currentIndex + 1
+  const totalInMatch = voluntaryRetryContext
+    ? voluntaryRetryContext.challengeIds.length
+    : activeMatch.challengeIds.length
+  const positionInMatch = voluntaryRetryContext
+    ? voluntaryRetryContext.index + 1
+    : activeMatch.currentIndex + 1
   const isLastChallenge = !voluntaryRetryContext && positionInMatch === totalInMatch
+  const hasMoreVoluntaryRetries =
+    Boolean(voluntaryRetryContext) && positionInMatch < totalInMatch
+
+  // Item atualmente selecionado (para faixa fixa de apoio na tela durante associação/classificação)
+  let floatingSelectionInfo = null
+  if (!currentConfirmedResult) {
+    if (currentChallenge.type === 'match' && selectedLeftId) {
+      const pair = currentChallenge.pairs.find((p) => p.id === selectedLeftId)
+      if (pair) {
+        floatingSelectionInfo = {
+          label: pair.left,
+          hint: 'toque no correspondente abaixo',
+          onCancel: () => setSelectedLeftId(null),
+        }
+      }
+    } else if (currentChallenge.type === 'classify' && selectedClassifyItemId) {
+      const item = currentChallenge.items.find((i) => i.id === selectedClassifyItemId)
+      if (item) {
+        floatingSelectionInfo = {
+          label: item.label,
+          hint: 'toque no grupo abaixo',
+          onCancel: () => setSelectedClassifyItemId(null),
+        }
+      }
+    }
+  }
 
   // Mapeia cores/números para pares conectados na mecânica MATCH
   const matchPairings = currentDraft.pairings || {}
@@ -1060,7 +1132,7 @@ export default function BromatologiaGame({ onExitToApostilas }) {
           </span>
           <span className="brom-play-step" data-testid="brom-step-counter">
             {voluntaryRetryContext
-              ? 'Revisão voluntária (não altera 1ª tentativa)'
+              ? `Revisão voluntária (${positionInMatch} de ${totalInMatch} · não altera 1ª tentativa)`
               : `Desafio ${positionInMatch} de ${totalInMatch}`}
           </span>
         </div>
@@ -1622,7 +1694,9 @@ export default function BromatologiaGame({ onExitToApostilas }) {
                 onClick={handleAdvanceAfterFeedback}
               >
                 {voluntaryRetryContext
-                  ? '← Voltar ao Raio-X da partida'
+                  ? hasMoreVoluntaryRetries
+                    ? 'Próximo erro da revisão →'
+                    : '← Voltar ao Raio-X da partida'
                   : isLastChallenge
                     ? '📊 Concluir e ver Raio-X da partida'
                     : 'Próximo desafio →'}
@@ -1631,6 +1705,29 @@ export default function BromatologiaGame({ onExitToApostilas }) {
           </div>
         )}
       </article>
+
+      {floatingSelectionInfo ? (
+        <div
+          className="brom-floating-selection"
+          role="status"
+          aria-live="polite"
+          data-testid="brom-floating-selection-banner"
+        >
+          <div className="brom-floating-selection-text">
+            <span className="brom-floating-selection-tag">Selecionado:</span>{' '}
+            <strong>{floatingSelectionInfo.label}</strong>{' '}
+            <span className="brom-floating-selection-hint">→ {floatingSelectionInfo.hint}</span>
+          </div>
+          <button
+            type="button"
+            className="brom-floating-cancel-btn"
+            data-testid="btn-cancelar-selecao-fixa"
+            onClick={floatingSelectionInfo.onCancel}
+          >
+            ✕
+          </button>
+        </div>
+      ) : null}
 
       {renderZoomModal()}
     </section>
