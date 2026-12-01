@@ -22,6 +22,7 @@ import {
   saveMaterialReflectionFinal,
   saveUiState,
 } from '../../services/materialProgressStore'
+import BromatologiaGame from '../game/BromatologiaGame'
 
 function createInitialQueueItems(questions) {
   return questions.map((questao, idx) => ({
@@ -248,6 +249,19 @@ export default function IndependentMaterialsHub({
       }
     }
 
+    if (
+      savedUi?.selectedDisciplineId === 'bromatologia' &&
+      savedUi?.viewMode === 'bromatologia-game'
+    ) {
+      return {
+        disciplineId: 'bromatologia',
+        slideId: null,
+        viewMode: 'bromatologia-game',
+        desiredCount: 10,
+        session: null,
+      }
+    }
+
     if (savedUi?.selectedDisciplineId && savedUi?.viewMode === 'discipline') {
       const disc = getDisciplineById(savedUi.selectedDisciplineId)
       if (disc) {
@@ -467,7 +481,26 @@ export default function IndependentMaterialsHub({
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  function openBromatologiaGame() {
+    persistActiveSessionBeforeLeaving()
+    setSelectedDisciplineId('bromatologia')
+    setSelectedSlideId(null)
+    setSession(null)
+    setConfirmingNewSession(false)
+    setViewMode('bromatologia-game')
+    saveUiState({
+      selectedDisciplineId: 'bromatologia',
+      selectedSlideId: null,
+      viewMode: 'bromatologia-game',
+    })
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   function backOneLevel() {
+    if (viewMode === 'bromatologia-game') {
+      backToDisciplineMaterials()
+      return
+    }
     if (viewMode === 'session' || viewMode === 'summary') {
       if (selectedSlideId) {
         openMaterial(selectedSlideId)
@@ -916,6 +949,15 @@ export default function IndependentMaterialsHub({
             </>
           ) : null}
 
+          {viewMode === 'bromatologia-game' ? (
+            <>
+              <span className="drive-sep">›</span>
+              <span className="drive-crumb current" data-testid="crumb-jogo-bromatologia">
+                Jogo educativo
+              </span>
+            </>
+          ) : null}
+
           {viewMode === 'session' || viewMode === 'summary' ? (
             <>
               <span className="drive-sep">›</span>
@@ -1014,6 +1056,18 @@ export default function IndependentMaterialsHub({
   }
 
   // ============================================================================
+  // NÍVEL 2B: JOGO EDUCATIVO DE BROMATOLOGIA E TECNOLOGIA DE ALIMENTOS
+  // ============================================================================
+  if (viewMode === 'bromatologia-game') {
+    return (
+      <section className="drive-shell" data-testid="bromatologia-game-shell">
+        {renderDriveToolbar()}
+        <BromatologiaGame onExitToApostilas={() => openDiscipline('bromatologia')} />
+      </section>
+    )
+  }
+
+  // ============================================================================
   // NÍVEL 2: APOSTILAS DA DISCIPLINA SELECIONADA
   // ============================================================================
   if (viewMode === 'discipline' || !activeMaterial) {
@@ -1021,7 +1075,7 @@ export default function IndependentMaterialsHub({
       <section className="drive-shell" data-testid="discipline-materials-view">
         {renderDriveToolbar()}
 
-        <div style={{ marginBottom: 14, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+        <div style={{ marginBottom: 14, display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
           <h2
             data-testid="active-discipline-title"
             style={{ margin: 0, fontSize: 20, fontWeight: 800 }}
@@ -1038,6 +1092,22 @@ export default function IndependentMaterialsHub({
             Todas as disciplinas
           </button>
         </div>
+
+        {activeDiscipline.id === 'bromatologia' ? (
+          <div className="brom-entry-cta-wrap">
+            <button
+              type="button"
+              className="brom-entry-cta"
+              data-testid="btn-abrir-jogo-bromatologia"
+              onClick={openBromatologiaGame}
+            >
+              <span className="brom-entry-cta-title">🎮 Jogue e estude para sua prova</span>
+              <span className="brom-entry-cta-sub">
+                5 fases interativas · associação, classificação, ordenação e julgamento fundamentado
+              </span>
+            </button>
+          </div>
+        ) : null}
 
         {activeDiscipline.materials.length === 0 ? (
           <div

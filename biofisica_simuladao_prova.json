@@ -1,0 +1,1830 @@
+{
+  "slide_id": "biofisica_simuladao_prova",
+  "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+  "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+  "disciplina": "Biofísica",
+  "periodo": "2º período",
+  "total_questoes": 52,
+  "questoes": [
+    {
+      "id": "biofisica_simuladao_prova_q001",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 1,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Definição e importância para a Biomedicina",
+      "enunciado": "Qual alternativa define Biofísica e explica sua importância para a formação do biomédico?",
+      "alternativas": {
+        "A": "Dedica-se à operação dos equipamentos de imagem, dispensando o estudo dos mecanismos físicos que produzem os resultados.",
+        "B": "Descreve a anatomia dos órgãos sem relacionar suas funções a grandezas físicas, concentrando-se na identificação de estruturas.",
+        "C": "Investiga a composição química dos organismos sem analisar trocas de energia, forças, movimentos ou sinais biológicos.",
+        "D": "Aplica princípios e métodos da Física ao estudo dos seres vivos, permitindo compreender processos fisiológicos e tecnologias de diagnóstico e terapia."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. A Biofísica não se limita à operação técnica de aparelhos; ela estuda os mecanismos físicos que geram os resultados e explicam os processos fisiológicos.",
+        "B": "Incorreta. Descrever anatomia sem relacionar funções a grandezas físicas descaracteriza a Biofísica, que integra leis físicas aos sistemas vivos.",
+        "C": "Incorreta. Trocas de energia, forças, movimentos e sinais biológicos são justamente objetos centrais da Biofísica aplicada aos seres vivos.",
+        "D": "Correta. A Biofísica relaciona leis físicas e sistemas vivos. Essa base ajuda a compreender funções biológicas, interpretar medições e utilizar tecnologias com segurança."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 1 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 1 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica",
+        "trechos_apoio": [
+          "A Biofísica relaciona leis físicas e sistemas vivos. Essa base ajuda a compreender funções biológicas, interpretar medições e utilizar tecnologias com segurança."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q002",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 2,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Fenômenos físicos e biológicos no organismo",
+      "enunciado": "Como os fenômenos físicos se diferenciam dos fenômenos biológicos e se integram no funcionamento do organismo?",
+      "alternativas": {
+        "A": "Fenômenos físicos envolvem propriedades e transformações da matéria e da energia; processos biológicos integram fenômenos físicos e químicos em sistemas vivos, como o fluxo sanguíneo impulsionado por diferenças de pressão.",
+        "B": "Fenômenos físicos são sempre reversíveis e não envolvem energia; processos biológicos são sempre irreversíveis e não dependem de propriedades dos materiais.",
+        "C": "Fenômenos físicos se limitam ao movimento dos órgãos; processos biológicos se limitam às reações químicas, sem interação entre essas duas dimensões.",
+        "D": "Fenômenos físicos envolvem exclusivamente matéria sem vida; processos biológicos, por ocorrerem em organismos, independem das leis de pressão, temperatura e energia."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A distinção não é uma separação absoluta: a circulação é um processo biológico cujo fluxo obedece à mecânica dos fluidos. A visão também integra luz, reações químicas e sinais elétricos.",
+        "B": "Incorreta. Fenômenos físicos envolvem energia e podem ser irreversíveis, e processos biológicos dependem diretamente das propriedades físicas dos materiais.",
+        "C": "Incorreta. Não há separação rígida entre movimento/física e reações químicas; processos biológicos integram ambas as dimensões.",
+        "D": "Incorreta. Organismos vivos obedecem integralmente às leis físicas de pressão, temperatura e energia."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 1 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 1 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica",
+        "trechos_apoio": [
+          "A distinção não é uma separação absoluta: a circulação é um processo biológico cujo fluxo obedece à mecânica dos fluidos. A visão também integra luz, reações químicas e sinais elétricos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q003",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 3,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Áreas de aplicação na Biomedicina",
+      "enunciado": "Qual conjunto relaciona corretamente cinco áreas de aplicação da Biofísica na Biomedicina?",
+      "alternativas": {
+        "A": "Radiologia: interação dos raios X com os tecidos; ressonância magnética: reflexão de ultrassom; ultrassonografia: radiofrequência; análises clínicas: espectrofotometria; neurofisiologia: registro de potenciais elétricos.",
+        "B": "Radiologia: interação dos raios X com os tecidos; ressonância magnética: campos magnéticos e radiofrequência; ultrassonografia: ecos acústicos; análises clínicas: espectrofotometria; neurofisiologia: registro de potenciais elétricos.",
+        "C": "Radiologia: reflexão de ondas sonoras; ressonância magnética: campos magnéticos e radiofrequência; ultrassonografia: ecos acústicos; análises clínicas: espectrofotometria; neurofisiologia: atenuação de raios X.",
+        "D": "Radiologia: interação dos raios X com os tecidos; ressonância magnética: campos magnéticos e radiofrequência; ultrassonografia: ecos acústicos; análises clínicas: potenciais de ação; neurofisiologia: absorbância de amostras."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Troca os princípios de ressonância magnética (que usa campos magnéticos e radiofrequência) e ultrassonografia (que usa ecos acústicos).",
+        "B": "Correta. As cinco associações corretas abrangem radiações, magnetismo, acústica, interação luz-matéria e bioeletricidade. Não se deve confundir o princípio de uma técnica com o de outra.",
+        "C": "Incorreta. Associa erroneamente radiologia a ondas sonoras e neurofisiologia à atenuação de raios X.",
+        "D": "Incorreta. Inverte análises clínicas (espectrofotometria/absorbância de amostras) com neurofisiologia (registro de potenciais elétricos/potenciais de ação)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 2 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 2 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica",
+        "trechos_apoio": [
+          "As cinco associações corretas abrangem radiações, magnetismo, acústica, interação luz-matéria e bioeletricidade. Não se deve confundir o princípio de uma técnica com o de outra."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q004",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 4,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Métodos diagnósticos modernos",
+      "enunciado": "Por que o conhecimento de Biofísica é essencial para compreender os métodos diagnósticos modernos?",
+      "alternativas": {
+        "A": "Permite interpretar os resultados a partir da aparência da imagem, independentemente do modo de aquisição e dos parâmetros utilizados.",
+        "B": "Substitui o conhecimento de anatomia e fisiologia, pois o funcionamento dos equipamentos explica isoladamente todas as alterações clínicas.",
+        "C": "Permite relacionar a formação do sinal à interação entre energia e tecidos, ajustar parâmetros e reconhecer limitações, artefatos e riscos de cada técnica.",
+        "D": "Torna equivalentes os mecanismos de radiografia, ressonância magnética e ultrassom, permitindo utilizar os mesmos critérios físicos em todos eles."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. A interpretação depende diretamente de como o sinal foi adquirido e dos parâmetros ajustados no equipamento.",
+        "B": "Incorreta. A Biofísica não substitui anatomia, fisiologia ou clínica; ela complementa esses conhecimentos para interpretar resultados com rigor.",
+        "C": "Correta. Conhecer o princípio do exame permite compreender como os dados foram produzidos e avaliar sua qualidade. A interpretação também exige conhecimentos biológicos e clínicos.",
+        "D": "Incorreta. Radiografia, ressonância magnética e ultrassom baseiam-se em interações físicas distintas, cada qual com critérios, artefatos e riscos próprios."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 2 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 2 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica",
+        "trechos_apoio": [
+          "Conhecer o princípio do exame permite compreender como os dados foram produzidos e avaliar sua qualidade. A interpretação também exige conhecimentos biológicos e clínicos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q005",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 5,
+      "tema": "Introdução à Biofísica",
+      "subtema": "Relação entre Física, Química e Biologia",
+      "enunciado": "Qual alternativa expressa corretamente a relação entre Física, Química e Biologia nos sistemas vivos?",
+      "alternativas": {
+        "A": "A Biologia define as funções dos organismos; a Física e a Química apenas fornecem nomes diferentes para essas funções, sem contribuir para explicar seus mecanismos.",
+        "B": "A Física descreve energia, forças e transporte; a Química explica estruturas e reações moleculares; a Biologia integra esses processos na organização e no funcionamento dos seres vivos.",
+        "C": "A Química determina as reações celulares sem restrições energéticas; a Física estuda os equipamentos; a Biologia trata separadamente das funções dos órgãos.",
+        "D": "A Física explica apenas estruturas macroscópicas; a Química atua apenas fora das células; a Biologia descreve os processos celulares sem depender das duas primeiras."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Física e Química explicam os mecanismos fundamentais (energia, forças, transporte, reações) que sustentam as funções biológicas.",
+        "B": "Correta. Uma contração muscular, por exemplo, envolve energia e forças, reações com ATP e organização de proteínas em células e tecidos. As três áreas fornecem explicações complementares.",
+        "C": "Incorreta. Reações celulares obedecem a restrições energéticas físicas, e a Biologia não atua de forma isolada da Física e da Química.",
+        "D": "Incorreta. A Física também atua em escala molecular/celular, a Química ocorre intensamente no interior das células e a Biologia integra ambas."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 2 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 2 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica",
+        "trechos_apoio": [
+          "Uma contração muscular, por exemplo, envolve energia e forças, reações com ATP e organização de proteínas em células e tecidos. As três áreas fornecem explicações complementares."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q006",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 6,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Energia cinética e energia potencial",
+      "enunciado": "Energia pode ser entendida como a capacidade de realizar trabalho. Qual associação distingue corretamente energia cinética e potencial no organismo?",
+      "alternativas": {
+        "A": "Cinética: energia armazenada em um gradiente iônico; potencial: energia do movimento do sangue através de uma artéria.",
+        "B": "Cinética: energia associada ao movimento, como o sangue em escoamento; potencial: energia associada à posição ou configuração, como um gradiente eletroquímico através da membrana.",
+        "C": "Cinética: energia associada à temperatura e independente do movimento molecular; potencial: energia que deixa de existir quando a célula realiza trabalho.",
+        "D": "Cinética: energia presente apenas nas moléculas de ATP; potencial: energia presente apenas em objetos elevados em relação ao solo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Inverte os dois conceitos: gradiente iônico é energia potencial e movimento do sangue é energia cinética.",
+        "B": "Correta. Cinética se associa ao movimento; potencial, à posição ou configuração do sistema. Gradientes iônicos e configurações químicas podem fornecer energia para trabalho biológico.",
+        "C": "Incorreta. A temperatura relaciona-se à agitação/movimento molecular, e a energia não deixa de existir ao realizar trabalho — ela se transforma.",
+        "D": "Incorreta. O ATP armazena energia potencial química (não cinética), e energia potencial existe em configurações químicas e gradientes, não apenas em altura gravitacional."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 3 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 3 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.2",
+        "trechos_apoio": [
+          "Cinética se associa ao movimento; potencial, à posição ou configuração do sistema. Gradientes iônicos e configurações químicas podem fornecer energia para trabalho biológico."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q007",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 7,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Primeira Lei da Termodinâmica",
+      "enunciado": "Como a Primeira Lei da Termodinâmica se aplica ao metabolismo celular?",
+      "alternativas": {
+        "A": "A energia se conserva: a energia química dos nutrientes pode ser transformada, armazenada ou transferida como trabalho e calor, compondo o balanço energético do organismo.",
+        "B": "A energia química dos nutrientes é convertida integralmente em trabalho útil, sem produção de calor nem armazenamento em reservas.",
+        "C": "A energia utilizada pela célula é produzida originalmente pelas enzimas, enquanto os nutrientes fornecem apenas matéria para formar tecidos.",
+        "D": "A energia se conserva somente durante o repouso; na atividade muscular, parte dela é destruída para permitir a contração."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A primeira lei trata da conservação da energia. O metabolismo transforma energia e o corpo, como sistema aberto, também recebe e elimina matéria e energia.",
+        "B": "Incorreta. Parte da energia dos nutrientes é dissipada como calor e parte pode ser armazenada; não há conversão integral (100%) em trabalho útil.",
+        "C": "Incorreta. Enzimas são catalisadores que aceleram reações; elas não criam energia, que provém das ligações químicas dos nutrientes.",
+        "D": "Incorreta. A conservação da energia vale tanto em repouso quanto em atividade muscular; energia não é destruída, apenas transformada."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 3 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 3 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.3",
+        "trechos_apoio": [
+          "A primeira lei trata da conservação da energia. O metabolismo transforma energia e o corpo, como sistema aberto, também recebe e elimina matéria e energia."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q008",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 8,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Segunda Lei da Termodinâmica e entropia",
+      "enunciado": "Como a manutenção da organização de uma célula viva se relaciona com a Segunda Lei da Termodinâmica?",
+      "alternativas": {
+        "A": "A célula mantém sua organização porque a segunda lei se aplica apenas a materiais inorgânicos, sem validade para sistemas com metabolismo.",
+        "B": "A célula mantém sua organização por trocas de matéria e energia; seus processos irreversíveis produzem entropia, de modo que a organização local é compatível com o aumento da entropia total do conjunto célula e ambiente.",
+        "C": "A célula mantém sua organização ao interromper as trocas com o ambiente, pois um sistema isolado consegue reduzir espontaneamente sua entropia total.",
+        "D": "A célula mantém sua organização porque a presença de enzimas impede a produção de entropia e torna todas as transformações reversíveis."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. A Segunda Lei da Termodinâmica é universal e se aplica plenamente a sistemas biológicos.",
+        "B": "Correta. A entropia total não diminui espontaneamente em um sistema isolado. Células não são isoladas: sua organização é sustentada por fluxos de energia e matéria, com produção de entropia.",
+        "C": "Incorreta. Um sistema isolado não reduz espontaneamente sua entropia total; células só mantêm ordem local por serem sistemas abertos.",
+        "D": "Incorreta. Enzimas alteram a velocidade das reações, mas não impedem a produção de entropia nem tornam todos os processos reversíveis."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 3 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 3 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.3",
+        "trechos_apoio": [
+          "A entropia total não diminui espontaneamente em um sistema isolado. Células não são isoladas: sua organização é sustentada por fluxos de energia e matéria, com produção de entropia."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q009",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 9,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Sistemas abertos, fechados e isolados",
+      "enunciado": "Qual alternativa apresenta corretamente sistemas abertos, fechados e isolados e seus exemplos?",
+      "alternativas": {
+        "A": "Aberto: troca matéria e energia, como uma célula viva; fechado: troca energia, mas não matéria, como uma amostra em frasco hermético; isolado: não troca nenhuma das duas, sendo uma idealização sem equivalente perfeito em um organismo vivo.",
+        "B": "Aberto: troca somente energia, como uma célula viva; fechado: troca matéria e energia, como uma amostra em frasco hermético; isolado: deixa de trocar matéria apenas durante o repouso.",
+        "C": "Aberto: troca somente matéria, como uma célula viva; fechado: troca somente energia, como uma amostra em frasco hermético; isolado: troca matéria e energia em quantidades iguais.",
+        "D": "Aberto: troca matéria e energia, como uma célula viva; fechado: não troca nenhuma delas, como uma amostra em frasco hermético; isolado: troca energia, mas não matéria."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. Aberto troca matéria e energia; fechado troca energia; isolado não troca nenhuma. O corpo humano e suas células são sistemas abertos; uma garrafa térmica real não é um isolado perfeito.",
+        "B": "Incorreta. Inverte as definições de aberto e fechado e define incorretamente sistema isolado.",
+        "C": "Incorreta. Um sistema aberto troca matéria e energia (não só matéria), e um sistema isolado não troca nenhuma das duas.",
+        "D": "Incorreta. Inverte as definições de sistema fechado (troca energia, não matéria) e sistema isolado (não troca nenhuma das duas)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 3 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 3 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.3",
+        "trechos_apoio": [
+          "Aberto troca matéria e energia; fechado troca energia; isolado não troca nenhuma. O corpo humano e suas células são sistemas abertos; uma garrafa térmica real não é um isolado perfeito."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q010",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 10,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Energia livre de Gibbs (ΔG)",
+      "enunciado": "Em condições de temperatura e pressão constantes, como a variação da energia livre de Gibbs (ΔG) orienta a análise das reações metabólicas?",
+      "alternativas": {
+        "A": "ΔG descreve a velocidade da reação e a quantidade de enzima necessária, sem fornecer informação sobre favorecimento termodinâmico ou equilíbrio.",
+        "B": "ΔG negativo indica que a reação precisa receber energia livre; ΔG positivo indica que ela libera energia e necessariamente ocorre em alta velocidade.",
+        "C": "ΔG negativo indica favorecimento termodinâmico no sentido considerado; ΔG positivo exige acoplamento ou outra mudança de condições para tornar o processo global favorável; espontaneidade não determina a velocidade.",
+        "D": "ΔG igual a zero indica a maior capacidade de fornecer trabalho líquido; valores diferentes de zero indicam que o sistema está em equilíbrio químico."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. ΔG informa favorecimento termodinâmico e equilíbrio, não a velocidade (cinética) da reação.",
+        "B": "Incorreta. Inverte os sinais de ΔG e confunde termodinâmica (espontaneidade) com cinética (velocidade).",
+        "C": "Correta. A energia livre de Gibbs expressa a capacidade de fornecer trabalho útil em condições apropriadas. ΔG = ΔH − T·ΔS: negativo favorece o processo; positivo o desfavorece isoladamente; zero indica equilíbrio. Enzimas alteram a cinética, não o ΔG da reação.",
+        "D": "Incorreta. ΔG = 0 corresponde ao equilíbrio químico, no qual não há capacidade líquida de realizar trabalho."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 4 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 4 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.2",
+        "trechos_apoio": [
+          "A energia livre de Gibbs expressa a capacidade de fornecer trabalho útil em condições apropriadas. ΔG = ΔH − T·ΔS: negativo favorece o processo; positivo o desfavorece isoladamente; zero indica equilíbrio. Enzimas alteram a cinética, não o ΔG da reação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q011",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 11,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Processos endotérmicos e exotérmicos",
+      "enunciado": "Qual alternativa diferencia corretamente processos endotérmicos e exotérmicos e apresenta exemplos fisiológicos?",
+      "alternativas": {
+        "A": "Endotérmicos absorvem calor e por isso necessariamente têm ΔG positivo; exotérmicos liberam calor e por isso necessariamente ocorrem rapidamente.",
+        "B": "Endotérmicos absorvem calor, como a vaporização da água do suor; exotérmicos liberam calor, como o balanço global da oxidação metabólica de nutrientes.",
+        "C": "Endotérmicos liberam calor, como a oxidação metabólica de nutrientes; exotérmicos absorvem calor, como a vaporização da água do suor.",
+        "D": "Endotérmicos e exotérmicos são definidos pela velocidade da reação: os primeiros são lentos, e os segundos são rápidos, independentemente da troca de calor."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Confunde absorção/liberação de calor (ΔH) com sinal de ΔG e com velocidade de reação.",
+        "B": "Correta. Endotérmico/exotérmico se refere à absorção/liberação de calor. Endergônico/exergônico se refere ao sinal de ΔG; as classificações não são sinônimas.",
+        "C": "Incorreta. Inverte exatamente os conceitos de endotérmico (absorve calor) e exotérmico (libera calor).",
+        "D": "Incorreta. A classificação baseia-se na troca de calor (entalpia), e não na velocidade da reação."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 4 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 4 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.2",
+        "trechos_apoio": [
+          "Endotérmico/exotérmico se refere à absorção/liberação de calor. Endergônico/exergônico se refere ao sinal de ΔG; as classificações não são sinônimas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q012",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 12,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "ATP e acoplamento energético",
+      "enunciado": "Por que o ATP é considerado a principal moeda energética da célula?",
+      "alternativas": {
+        "A": "Sua hidrólise tem balanço de energia livre favorável e pode ser acoplada a transporte ativo, síntese e contração; o ATP é continuamente regenerado a partir de ADP e fosfato.",
+        "B": "Atua principalmente como catalisador das reações celulares, reduzindo a energia de ativação sem participar das transformações químicas.",
+        "C": "É a principal reserva energética de longo prazo do organismo, sendo armazenado em grandes quantidades no tecido adiposo sem necessidade de regeneração.",
+        "D": "Fornece energia porque romper isoladamente uma ligação química sempre libera energia, independentemente das novas ligações formadas nos produtos."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. O ATP conecta processos que fornecem energia a processos que a consomem. A liberação de energia depende do balanço global da hidrólise, e não do rompimento isolado de uma ligação.",
+        "B": "Incorreta. Catalisadores que reduzem a energia de ativação sem serem consumidos são as enzimas, não o ATP.",
+        "C": "Incorreta. O ATP é de uso imediato e sofre rápida renovação (reciclagem), não sendo uma reserva de longo prazo como os lipídeos no tecido adiposo.",
+        "D": "Incorreta. Romper uma ligação química isoladamente requer energia; o caráter favorável resulta do balanço energético global da hidrólise e da estabilização dos produtos."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 4 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 4 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.4",
+        "trechos_apoio": [
+          "O ATP conecta processos que fornecem energia a processos que a consomem. A liberação de energia depende do balanço global da hidrólise, e não do rompimento isolado de uma ligação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q013",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 13,
+      "tema": "Bioenergética e Termodinâmica",
+      "subtema": "Eficiência energética, trabalho biológico e calor",
+      "enunciado": "Qual afirmação relaciona corretamente eficiência energética do metabolismo, trabalho biológico e calor?",
+      "alternativas": {
+        "A": "A eficiência tem um valor único para todas as células e atividades, sendo independente da via metabólica, das condições fisiológicas e do tipo de trabalho realizado.",
+        "B": "A eficiência dos processos metabólicos é sempre de 100%, pois a energia que não vira movimento pode ser integralmente reconvertida em ATP sem perdas.",
+        "C": "A eficiência expressa a fração da energia disponibilizada que é aproveitada no processo considerado; parte se converte em calor, contribuindo para o balanço térmico e influenciando a demanda por nutrientes e oxigênio.",
+        "D": "A eficiência expressa a fração da energia destruída pelas células; quanto maior a produção de calor, maior a violação da conservação da energia."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. A eficiência varia conforme a via metabólica, o tipo de trabalho e o estado fisiológico.",
+        "B": "Incorreta. Nenhum processo metabólico tem 100% de eficiência; há sempre fração dissipada como calor.",
+        "C": "Correta. Conservar energia não significa converter toda ela em trabalho útil. Eficiência depende do processo; o calor metabólico participa da manutenção da temperatura e precisa ser dissipado quando excessivo.",
+        "D": "Incorreta. Energia não é destruída nem a conservação de energia é violada; o calor é uma forma de energia prevista pela Primeira Lei."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 4 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 4 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Biology 2e, seção 6.3",
+        "trechos_apoio": [
+          "Conservar energia não significa converter toda ela em trabalho útil. Eficiência depende do processo; o calor metabólico participa da manutenção da temperatura e precisa ser dissipado quando excessivo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q014",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 14,
+      "tema": "Termorregulação",
+      "subtema": "Retroalimentação negativa",
+      "enunciado": "Qual conjunto descreve a manutenção fisiológica da temperatura corporal por retroalimentação negativa?",
+      "alternativas": {
+        "A": "Termorreceptores detectam alterações, mas os ajustes se limitam à frequência respiratória, sem participação do sistema nervoso autônomo ou dos músculos.",
+        "B": "Termorreceptores detectam alterações, centros hipotalâmicos integram as informações e mecanismos como sudorese, ajustes do fluxo cutâneo e tremores modificam as perdas e a produção de calor.",
+        "C": "O aumento da temperatura desencadeia vasoconstrição cutânea e tremores, ampliando continuamente o desvio até atingir um novo estado de aquecimento.",
+        "D": "A temperatura permanece constante porque o metabolismo deixa de produzir calor sempre que o ambiente se torna mais quente que o corpo."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. O controle térmico envolve diretamente o sistema nervoso autônomo (vasomotricidade, sudorese) e a musculatura esquelética (tremores).",
+        "B": "Correta. A regulação ajusta produção, conservação e dissipação de calor. O feedback negativo tende a reduzir desvios em relação à faixa defendida pelo organismo.",
+        "C": "Incorreta. Ampliar o desvio descreveria retroalimentação positiva; no aumento da temperatura, o organismo promove vasodilatação e sudorese, não vasoconstrição e tremores.",
+        "D": "Incorreta. O metabolismo basal continua produzindo calor mesmo em ambientes quentes, exigindo mecanismos ativos de dissipação (como a evaporação do suor)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 5 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 18 (comentário)"
+        ],
+        "fundamentacao": "Página 5 (enunciado), Página 17 (gabarito rápido) e Página 18 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 24.6",
+        "trechos_apoio": [
+          "A regulação ajusta produção, conservação e dissipação de calor. O feedback negativo tende a reduzir desvios em relação à faixa defendida pelo organismo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q015",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 15,
+      "tema": "Termorregulação",
+      "subtema": "Papel do hipotálamo",
+      "enunciado": "Qual é o papel do hipotálamo na termorregulação?",
+      "alternativas": {
+        "A": "Produz o calor corporal por contração de suas próprias células, enquanto a pele e os músculos apenas registram a temperatura resultante.",
+        "B": "Atua apenas durante a febre; em condições normais, a regulação térmica depende somente de reflexos locais das glândulas sudoríparas.",
+        "C": "Integra informações térmicas centrais e periféricas e coordena respostas autonômicas, endócrinas e comportamentais, além de participar do controle de tremores e sudorese.",
+        "D": "Detecta exclusivamente a temperatura do ar inspirado e regula diretamente a temperatura corporal sem receber informações do sangue ou da pele."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. O hipotálamo é centro integrador neural, não um tecido contrátil produtor de calor.",
+        "B": "Incorreta. O hipotálamo atua continuamente na termorregulação basal e em desafios térmicos, não apenas na febre.",
+        "C": "Correta. O hipotálamo funciona como um centro integrador do controle térmico. Os órgãos efetores executam as respostas que alteram o balanço de calor.",
+        "D": "Incorreta. O hipotálamo recebe sinais tanto de termorreceptores centrais (sangue/SNC) quanto periféricos (pele)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 5 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 5 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 24.6",
+        "trechos_apoio": [
+          "O hipotálamo funciona como um centro integrador do controle térmico. Os órgãos efetores executam as respostas que alteram o balanço de calor."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q016",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 16,
+      "tema": "Termorregulação",
+      "subtema": "Hipotermia, hipertermia e febre",
+      "enunciado": "Qual alternativa diferencia corretamente hipotermia, hipertermia e febre?",
+      "alternativas": {
+        "A": "Hipotermia: redução apenas da temperatura da pele, com temperatura central normal; hipertermia e febre: elevações idênticas, sempre mediadas por pirógenos.",
+        "B": "Hipotermia: temperatura central abaixo de 35 °C; hipertermia: elevação da temperatura sem aumento do ponto de ajuste hipotalâmico; febre: elevação regulada do ponto de ajuste, geralmente mediada por pirógenos.",
+        "C": "Hipotermia: queda regulada do ponto de ajuste em toda exposição ao frio; hipertermia: aumento do ponto de ajuste; febre: incapacidade definitiva de produzir calor.",
+        "D": "Hipotermia: temperatura central abaixo de 35 °C; hipertermia: elevação regulada do ponto de ajuste; febre: aumento da temperatura sem alteração desse ponto."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Hipotermia refere-se à temperatura central (< 35 °C), e hipertermia difere da febre por não decorrer de elevação regulada do ponto de ajuste por pirógenos.",
+        "B": "Correta. Na febre, o organismo passa a defender temporariamente uma temperatura mais alta. Na hipertermia, o calor se acumula sem essa mudança regulada. Hipotermia envolve queda da temperatura central.",
+        "C": "Incorreta. Descreve de modo incorreto os três quadros clínicos e seus mecanismos de ponto de ajuste.",
+        "D": "Incorreta. Inverte exatamente as definições de hipertermia e febre quanto ao ponto de ajuste hipotalâmico."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 5 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 5 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Microbiology, seção 17.5",
+        "trechos_apoio": [
+          "Na febre, o organismo passa a defender temporariamente uma temperatura mais alta. Na hipertermia, o calor se acumula sem essa mudança regulada. Hipotermia envolve queda da temperatura central."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q017",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 17,
+      "tema": "Termorregulação",
+      "subtema": "Mecanismos de troca de calor",
+      "enunciado": "Qual alternativa associa corretamente os quatro mecanismos de troca de calor e seus exemplos?",
+      "alternativas": {
+        "A": "Condução: movimento do ar junto à pele; convecção: contato com uma superfície fria; radiação: passagem da água líquida para vapor; evaporação: emissão de infravermelho.",
+        "B": "Condução: contato da pele com uma superfície fria; convecção: emissão de infravermelho; radiação: movimento de ar junto à pele; evaporação: passagem da água líquida para vapor.",
+        "C": "Condução: emissão de infravermelho; convecção: movimento de ar junto à pele; radiação: contato da pele com uma superfície fria; evaporação: saída de suor ainda líquido, sem vaporização.",
+        "D": "Condução: contato da pele com uma superfície fria; convecção: movimento de ar ou água junto à pele; radiação: emissão ou absorção de ondas infravermelhas; evaporação: passagem da água líquida para vapor."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Troca condução com convecção e radiação com evaporação.",
+        "B": "Incorreta. Inverte convecção (movimento de fluido) com radiação (ondas infravermelhas).",
+        "C": "Incorreta. Inverte condução com radiação e afirma erroneamente que suor líquido sem vaporizar promove evaporação.",
+        "D": "Correta. Contato corresponde à condução; movimento de fluido, à convecção; ondas eletromagnéticas, à radiação; vaporização, à evaporação. Para resfriar por evaporação, o suor precisa efetivamente evaporar."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 6 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 6 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 24.6",
+        "trechos_apoio": [
+          "Contato corresponde à condução; movimento de fluido, à convecção; ondas eletromagnéticas, à radiação; vaporização, à evaporação. Para resfriar por evaporação, o suor precisa efetivamente evaporar."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q018",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 18,
+      "tema": "Termorregulação",
+      "subtema": "Respostas fisiológicas ao frio intenso",
+      "enunciado": "Em uma pessoa inicialmente capaz de compensar a exposição ao frio intenso, quais respostas ajudam a preservar a temperatura central?",
+      "alternativas": {
+        "A": "Vasodilatação cutânea, aumento da sudorese e redução do metabolismo, associados à maior exposição da superfície corporal.",
+        "B": "Vasoconstrição cutânea e sudorese intensa, com supressão dos tremores para aumentar a perda de calor por evaporação.",
+        "C": "Vasodilatação cutânea e inibição da termogênese, para transferir mais calor do centro do corpo para o ambiente frio.",
+        "D": "Vasoconstrição cutânea, tremores e aumento da termogênese metabólica, associados a comportamentos como procurar abrigo e reduzir a exposição."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Vasodilatação, sudorese e maior exposição aumentam a perda de calor, sendo respostas ao calor, não ao frio.",
+        "B": "Incorreta. Sudorese intensa e supressão de tremores prejudicariam a conservação térmica no frio.",
+        "C": "Incorreta. Transferir calor do núcleo para o ambiente frio agravaria a queda da temperatura central.",
+        "D": "Correta. A vasoconstrição reduz a transferência de calor para a pele; tremores e outras formas de termogênese aumentam sua produção. Exposição intensa ou prolongada pode superar essas respostas."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 6 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 6 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 24.6",
+        "trechos_apoio": [
+          "A vasoconstrição reduz a transferência de calor para a pele; tremores e outras formas de termogênese aumentam sua produção. Exposição intensa ou prolongada pode superar essas respostas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q019",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 19,
+      "tema": "Termorregulação",
+      "subtema": "Aclimatação ao calor",
+      "enunciado": "Após exposições repetidas ao calor, uma pessoa pode desenvolver aclimatação. Qual conjunto de adaptações é esperado?",
+      "alternativas": {
+        "A": "Início mais precoce e maior capacidade de sudorese, menor concentração de sais no suor e melhor adaptação cardiovascular; a reposição de água continua necessária.",
+        "B": "Início mais tardio e menor capacidade de sudorese, maior concentração de sais no suor e maior elevação da temperatura durante a mesma atividade.",
+        "C": "Redução permanente da necessidade de água, pois a maior sudorese passa a ocorrer sem perda de líquido corporal ou de eletrólitos.",
+        "D": "Substituição da sudorese por tremores, redução do fluxo sanguíneo cutâneo e maior retenção de calor durante a atividade."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A resposta ao calor inclui vasodilatação cutânea e sudorese. Com exposições repetidas, a aclimatação melhora a dissipação e a adaptação cardiovascular. O suor tende a conter menos sal, mas continua havendo perda de água e necessidade de hidratação.",
+        "B": "Incorreta. Descreve o oposto da aclimatação, que torna a sudorese mais precoce, mais abundante e mais diluída em sais.",
+        "C": "Incorreta. Maior sudorese implica perda de água, mantendo indispensável a reposição hídrica.",
+        "D": "Incorreta. Tremores e vasoconstrição cutânea retêm e geram calor, o que é inadequado frente ao estresse térmico por calor."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 6 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 6 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · CDC/NIOSH, Acclimatization",
+        "trechos_apoio": [
+          "A resposta ao calor inclui vasodilatação cutânea e sudorese. Com exposições repetidas, a aclimatação melhora a dissipação e a adaptação cardiovascular. O suor tende a conter menos sal, mas continua havendo perda de água e necessidade de hidratação."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q020",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 20,
+      "tema": "Termorregulação",
+      "subtema": "Importância para a homeostase",
+      "enunciado": "Por que a termorregulação é importante para a homeostase?",
+      "alternativas": {
+        "A": "Mantém o corpo na mesma temperatura do ambiente, de modo que as reações celulares deixem de exigir controle metabólico.",
+        "B": "Mantém a temperatura idêntica em todos os tecidos e horários, impedindo qualquer variação fisiológica ou influência do exercício.",
+        "C": "Garante que a produção de calor seja sempre nula, preservando a energia dos alimentos exclusivamente para a síntese de ATP.",
+        "D": "Mantém a temperatura em uma faixa compatível com a atividade enzimática, as propriedades das membranas e o funcionamento integrado dos órgãos, ajustando produção e perda de calor."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Humanos são endotérmicos e defendem temperatura interna relativamente estável, não igual à do ambiente.",
+        "B": "Incorreta. Existem variações fisiológicas (ritmo circadiano, exercício, diferença entre núcleo e periferia); a homeostase preserva uma faixa funcional.",
+        "C": "Incorreta. O metabolismo sempre produz calor como subproduto das transformações energéticas.",
+        "D": "Correta. As funções celulares dependem da temperatura. A regulação preserva uma faixa funcional, com variações fisiológicas, e não um valor absolutamente fixo em todo o corpo."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 6 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 6 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 24.6",
+        "trechos_apoio": [
+          "As funções celulares dependem da temperatura. A regulação preserva uma faixa funcional, com variações fisiológicas, e não um valor absolutamente fixo em todo o corpo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q021",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 21,
+      "tema": "Termoterapia",
+      "subtema": "Objetivos terapêuticos do calor",
+      "enunciado": "Considerando a termoterapia por aplicação de calor, qual alternativa descreve seus principais objetivos terapêuticos?",
+      "alternativas": {
+        "A": "Elevar controladamente a temperatura dos tecidos para auxiliar no alívio da dor, no relaxamento muscular e no aumento da extensibilidade, quando houver indicação.",
+        "B": "Aumentar a temperatura até provocar lesão celular controlada em todo tratamento de dor musculoesquelética, independentemente do tecido.",
+        "C": "Diminuir a temperatura dos tecidos para reduzir o metabolismo e a condução nervosa, produzindo os mesmos efeitos da aplicação de gelo.",
+        "D": "Aquecer a região para obter vasoconstrição prolongada e reduzir o aporte sanguíneo, sendo especialmente indicada em hemorragia ativa."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. O calor terapêutico é aplicado de modo controlado para efeitos como analgesia e relaxamento. A indicação e os limites dependem do paciente, da região e da modalidade utilizada.",
+        "B": "Incorreta. A termoterapia terapêutica evita lesão tecidual, mantendo o aquecimento dentro de limites seguros.",
+        "C": "Incorreta. Diminuir a temperatura, o metabolismo e a condução nervosa descreve a crioterapia (frio), não o calor.",
+        "D": "Incorreta. O calor tende a promover vasodilatação (não vasoconstrição) e é contraindicado em hemorragia ativa."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 7 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 7 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · AAPM&R, Summary of Superficial Heat Modalities",
+        "trechos_apoio": [
+          "O calor terapêutico é aplicado de modo controlado para efeitos como analgesia e relaxamento. A indicação e os limites dependem do paciente, da região e da modalidade utilizada."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q022",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 22,
+      "tema": "Termoterapia",
+      "subtema": "Crioterapia vs. aplicação de calor",
+      "enunciado": "Como se diferenciam os efeitos fisiológicos gerais da crioterapia e da aplicação terapêutica de calor?",
+      "alternativas": {
+        "A": "Frio e calor sempre produzem vasodilatação de igual intensidade e aumentam igualmente a atividade metabólica em qualquer tempo de aplicação.",
+        "B": "O frio e o calor se diferenciam apenas pela sensação na pele; seus efeitos sobre circulação, metabolismo e condução nervosa são equivalentes.",
+        "C": "O frio costuma reduzir a temperatura, o metabolismo local e a velocidade de condução nervosa; o calor costuma aumentar a perfusão, o metabolismo e a extensibilidade tecidual.",
+        "D": "O frio costuma aumentar o metabolismo e a velocidade de condução nervosa; o calor reduz o fluxo sanguíneo e torna os tecidos menos extensíveis."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Frio e calor não produzem os mesmos efeitos vasculares nem metabólicos.",
+        "B": "Incorreta. As diferenças vão muito além da sensação cutânea, afetando perfusão, metabolismo, condução nervosa e extensibilidade.",
+        "C": "Correta. Frio e calor produzem respostas distintas, dependentes da dose e do contexto. O resfriamento pode gerar analgesia por redução da condução nervosa; o aquecimento favorece relaxamento e extensibilidade.",
+        "D": "Incorreta. Inverte exatamente os efeitos fisiológicos clássicos do frio e do calor."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 7 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 7 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · AAPM&R, Summary of Superficial Heat Modalities",
+        "trechos_apoio": [
+          "Frio e calor produzem respostas distintas, dependentes da dose e do contexto. O resfriamento pode gerar analgesia por redução da condução nervosa; o aquecimento favorece relaxamento e extensibilidade."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q023",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 23,
+      "tema": "Termoterapia",
+      "subtema": "Resposta local ao calor terapêutico",
+      "enunciado": "Em tecidos com circulação preservada, qual resposta é geralmente esperada após aplicação local de calor em intensidade terapêutica?",
+      "alternativas": {
+        "A": "Redução da temperatura interna do tecido, com diminuição do consumo de oxigênio e da extensibilidade do colágeno.",
+        "B": "Vasodilatação e aumento da perfusão, acompanhados obrigatoriamente de interrupção da atividade enzimática celular.",
+        "C": "Vasoconstrição e redução da perfusão, com aumento da atividade metabólica apesar da menor oferta sanguínea.",
+        "D": "Vasodilatação e aumento da perfusão, com elevação da atividade metabólica local dentro dos limites de tolerância dos tecidos."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. O calor eleva (não reduz) a temperatura, o metabolismo e a extensibilidade do colágeno.",
+        "B": "Incorreta. Em intensidade terapêutica, o calor eleva a atividade metabólica/enzimática sem causar sua interrupção.",
+        "C": "Incorreta. Em tecidos com circulação preservada, a resposta vascular esperada ao calor é vasodilatação e aumento da perfusão.",
+        "D": "Correta. O aquecimento local tende a aumentar o fluxo sanguíneo e a atividade metabólica. Esses efeitos ajudam a explicar benefícios e também riscos quando há inflamação aguda, sangramento ou perfusão comprometida."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 7 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 7 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · AAPM&R, Summary of Superficial Heat Modalities",
+        "trechos_apoio": [
+          "O aquecimento local tende a aumentar o fluxo sanguíneo e a atividade metabólica. Esses efeitos ajudam a explicar benefícios e também riscos quando há inflamação aguda, sangramento ou perfusão comprometida."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q024",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 24,
+      "tema": "Termoterapia",
+      "subtema": "Indicações e contraindicações do calor superficial",
+      "enunciado": "Qual alternativa reúne uma indicação e situações que contraindicam ou exigem evitar a aplicação local de calor superficial?",
+      "alternativas": {
+        "A": "Indicação: isquemia importante do local; situações para evitar: desconforto muscular crônico em área com sensibilidade e perfusão normais.",
+        "B": "Indicação: hemorragia ativa; situações para evitar: contratura muscular crônica e rigidez articular sem sinais inflamatórios agudos.",
+        "C": "Indicação: contratura muscular crônica sem inflamação aguda; situações para evitar: hemorragia ativa, comprometimento circulatório importante e perda de sensibilidade térmica.",
+        "D": "Indicação: perda importante de sensibilidade térmica; situações para evitar: espasmo muscular crônico com circulação preservada."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Isquemia importante contraindica calor (risco de lesão por aumento da demanda metabólica sem perfusão adequada).",
+        "B": "Incorreta. Hemorragia ativa é contraindicação, enquanto contratura crônica sem inflamação aguda é indicação.",
+        "C": "Correta. O calor pode ajudar em contraturas e rigidez, conforme avaliação. Sangramento, perfusão deficiente e sensibilidade alterada aumentam o risco de agravamento ou queimadura.",
+        "D": "Incorreta. Perda de sensibilidade térmica aumenta o risco de queimaduras e contraindica/restringe a aplicação de calor."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 7 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 7 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · AAPM&R, Summary of Superficial Heat Modalities",
+        "trechos_apoio": [
+          "O calor pode ajudar em contraturas e rigidez, conforme avaliação. Sangramento, perfusão deficiente e sensibilidade alterada aumentam o risco de agravamento ou queimadura."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q025",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 25,
+      "tema": "Termoterapia",
+      "subtema": "Controle de temperatura e segurança",
+      "enunciado": "Por que a temperatura deve ser cuidadosamente controlada em procedimentos terapêuticos com calor?",
+      "alternativas": {
+        "A": "O efeito depende da temperatura, do tempo, da modalidade e das condições do tecido; uma dose excessiva pode causar queimaduras, enquanto alterações de sensibilidade ou circulação aumentam o risco.",
+        "B": "O resultado depende apenas da temperatura do aparelho, de modo que o tempo de aplicação e as condições circulatórias não modificam o risco.",
+        "C": "A ausência de dor garante que a aplicação é segura, inclusive em pacientes com neuropatia e diminuição da sensibilidade térmica.",
+        "D": "Quanto maior a temperatura, maior o benefício, sendo possível compensar qualquer aquecimento excessivo com uma aplicação mais prolongada."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A dose térmica depende da combinação de fatores, não de um limite universal isolado. Sensibilidade reduzida pode impedir que o paciente perceba uma aplicação perigosa.",
+        "B": "Incorreta. Tempo de exposição, modalidade e estado circulatório/sensitivo alteram decisivamente a dose térmica e o risco.",
+        "C": "Incorreta. Pacientes com neuropatia podem sofrer queimaduras graves sem relatar dor.",
+        "D": "Incorreta. Elevar excessivamente temperatura e tempo aumenta o risco de lesão tecidual em vez de trazer benefício."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 8 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 8 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · Department of Health, Hong Kong, Heat Therapy",
+        "trechos_apoio": [
+          "A dose térmica depende da combinação de fatores, não de um limite universal isolado. Sensibilidade reduzida pode impedir que o paciente perceba uma aplicação perigosa."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q026",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 26,
+      "tema": "Termoterapia",
+      "subtema": "Riscos da aplicação inadequada de calor",
+      "enunciado": "Qual conjunto apresenta riscos da aplicação inadequada de calor terapêutico?",
+      "alternativas": {
+        "A": "Redução obrigatória do edema e do sangramento, mesmo em inflamação aguda, pois o calor sempre contrai os vasos da região.",
+        "B": "Queimaduras e lesão tecidual, agravamento de edema ou sangramento em situações suscetíveis e sobrecarga térmica quando a exposição é extensa ou prolongada.",
+        "C": "Diminuição persistente do metabolismo e da temperatura central, independentemente da extensão e da duração da aplicação.",
+        "D": "Queimaduras apenas quando o paciente sente dor intensa, sem possibilidade de lesão em pessoas com sensibilidade diminuída."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. O calor promove vasodilatação e pode agravar edema e sangramento em inflamação aguda ou hemorragia.",
+        "B": "Correta. Aplicação excessiva pode lesar os tecidos e agravar condições em que o aumento do fluxo sanguíneo é indesejável. A área tratada, o tempo e as condições do paciente precisam ser considerados.",
+        "C": "Incorreta. Exposição extensa/prolongada ao calor pode gerar sobrecarga térmica (aumento, não redução de temperatura e metabolismo).",
+        "D": "Incorreta. Pessoas com sensibilidade diminuída têm risco elevado de queimaduras justamente por não perceberem o excesso de calor."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 8 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 8 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · Department of Health, Hong Kong, Heat Therapy",
+        "trechos_apoio": [
+          "Aplicação excessiva pode lesar os tecidos e agravar condições em que o aumento do fluxo sanguíneo é indesejável. A área tratada, o tempo e as condições do paciente precisam ser considerados."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q027",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 27,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Princípios físicos do fluxo sanguíneo",
+      "enunciado": "Quais princípios físicos ajudam a explicar o fluxo sanguíneo nos vasos?",
+      "alternativas": {
+        "A": "A continuidade exige a mesma velocidade em todos os vasos, independentemente de suas áreas de seção e das ramificações do circuito.",
+        "B": "A resistência vascular impulsiona o sangue, de modo que aumentar a viscosidade aumenta a vazão quando a diferença de pressão permanece constante.",
+        "C": "Diferenças de pressão impulsionam o sangue, a resistência se opõe ao fluxo e, em um trecho sem ramificações em regime estacionário, a continuidade relaciona vazão, área e velocidade média.",
+        "D": "A pressão absoluta determina sozinha o fluxo, que independe da diferença de pressão entre as extremidades e da resistência vascular."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Pela continuidade (Q = A · v), quando a área de seção varia, a velocidade média muda de forma inversamente proporcional.",
+        "B": "Incorreta. A resistência se opõe ao fluxo; aumentar a viscosidade eleva a resistência e reduz a vazão para um mesmo ΔP.",
+        "C": "Correta. O fluxo depende do gradiente de pressão e da resistência: Q = ΔP / R. Em um trecho sem ramificações, Q = A · v. Calibre, viscosidade e comprimento influenciam a resistência.",
+        "D": "Incorreta. O fluxo depende da diferença (gradiente) de pressão ΔP e da resistência R, não apenas da pressão absoluta em um ponto."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 8 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 8 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "O fluxo depende do gradiente de pressão e da resistência: Q = ΔP / R. Em um trecho sem ramificações, Q = A · v. Calibre, viscosidade e comprimento influenciam a resistência."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q028",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 28,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Pressão arterial e seus determinantes",
+      "enunciado": "O que é pressão arterial e quais fatores influenciam seus valores?",
+      "alternativas": {
+        "A": "É a velocidade média do sangue nas artérias; depende apenas do diâmetro dos vasos, sendo independente da atividade cardíaca e do volume sanguíneo.",
+        "B": "É a força por unidade de área exercida pelo sangue sobre a parede arterial; depende, entre outros fatores, do débito cardíaco, da resistência vascular, do volume sanguíneo e da complacência arterial.",
+        "C": "É o volume de sangue que atravessa uma artéria por minuto; depende da frequência cardíaca, mas não do volume ejetado em cada batimento.",
+        "D": "É a força de contração do coração medida diretamente no braço; depende somente da contratilidade ventricular, sem influência das propriedades das artérias."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Confunde pressão com velocidade média e ignora o papel do coração e da volemia.",
+        "B": "Correta. Pressão não é vazão nem velocidade. O coração, o volume circulante e as propriedades dos vasos participam de sua determinação; a pressão varia ao longo do ciclo cardíaco.",
+        "C": "Incorreta. Volume por minuto define vazão/débito cardíaco (que depende tanto da frequência cardíaca quanto do volume sistólico), não pressão.",
+        "D": "Incorreta. Pressão arterial é força por unidade de área sobre a parede vascular e depende também da resistência e complacência das artérias."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 8 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 19 (comentário)"
+        ],
+        "fundamentacao": "Página 8 (enunciado), Página 17 (gabarito rápido) e Página 19 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "Pressão não é vazão nem velocidade. O coração, o volume circulante e as propriedades dos vasos participam de sua determinação; a pressão varia ao longo do ciclo cardíaco."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q029",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 29,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Lei de Poiseuille",
+      "enunciado": "No modelo ideal da Lei de Poiseuille para fluxo laminar em um tubo, como a vazão depende do raio, da viscosidade, do comprimento e da diferença de pressão?",
+      "alternativas": {
+        "A": "Q = π · ΔP · L⁴ / (8 · η · r); a vazão depende principalmente da quarta potência do comprimento do vaso.",
+        "B": "Q = π · ΔP · r / (8 · η · L); a vazão cresce linearmente com o raio, sem influência da quarta potência.",
+        "C": "Q = π · ΔP · r⁴ / (8 · η · L); a vazão cresce com o gradiente de pressão e com a quarta potência do raio, e diminui com viscosidade e comprimento.",
+        "D": "Q = π · η · L / (8 · ΔP · r⁴); a vazão cresce com a viscosidade e diminui quando o raio aumenta."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Coloca a quarta potência no comprimento (L) em vez do raio (r), invertendo o efeito físico.",
+        "B": "Incorreta. Omite a quarta potência do raio (r⁴), subestimando fortemente o impacto do calibre vascular.",
+        "C": "Correta. O raio aparece elevado à quarta potência, explicando o forte efeito do calibre vascular. A circulação real é pulsátil e o sangue não é um fluido newtoniano perfeito; a lei é um modelo útil, com limites.",
+        "D": "Incorreta. Inverte numerador e denominador da equação de Poiseuille."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 9 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 9 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "O raio aparece elevado à quarta potência, explicando o forte efeito do calibre vascular. A circulação real é pulsátil e o sangue não é um fluido newtoniano perfeito; a lei é um modelo útil, com limites."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q030",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 30,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Dependência da resistência com r⁴",
+      "enunciado": "Segundo o modelo de Poiseuille, se o diâmetro de um vaso cai à metade, mantendo-se comprimento e viscosidade, o que acontece com sua resistência?",
+      "alternativas": {
+        "A": "Diminui 16 vezes, pois a redução do raio diminui a área de contato do sangue com a parede.",
+        "B": "Aumenta 2 vezes, pois a resistência é inversamente proporcional à primeira potência do diâmetro.",
+        "C": "Aumenta 16 vezes, pois o raio também cai à metade e a resistência é inversamente proporcional à quarta potência do raio.",
+        "D": "Aumenta 4 vezes, pois a resistência depende somente da área de seção transversal do vaso."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Reduzir o calibre aumenta drasticamente a resistência, nunca a diminui.",
+        "B": "Incorreta. A resistência varia com 1/r⁴, não com 1/r (por isso o fator é 2⁴ = 16, não 2).",
+        "C": "Correta. R é proporcional a 1/r⁴. Reduzir diâmetro e raio à metade multiplica a resistência por 2⁴ = 16; com o mesmo gradiente de pressão, a vazão cairia para 1/16.",
+        "D": "Incorreta. A resistência não varia apenas com a área (1/r², fator 4), mas com 1/r⁴ (fator 16)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 9 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 9 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "R é proporcional a 1/r⁴. Reduzir diâmetro e raio à metade multiplica a resistência por 2⁴ = 16; com o mesmo gradiente de pressão, a vazão cairia para 1/16."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q031",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 31,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Débito cardíaco, PAM e RVS",
+      "enunciado": "Como se relacionam débito cardíaco (DC), pressão arterial média (PAM) e resistência vascular sistêmica (RVS)?",
+      "alternativas": {
+        "A": "A pressão arterial média é igual ao débito cardíaco dividido pela resistência; portanto, a vasoconstrição reduz a pressão quando o débito permanece constante.",
+        "B": "O gradiente entre a pressão arterial média e a pressão venosa central é igual ao débito cardíaco vezes a resistência; se a pressão venosa central for pequena, PAM ≈ DC × RVS.",
+        "C": "O débito cardíaco é igual à pressão arterial média vezes a resistência; aumentar a resistência eleva o fluxo mesmo sem modificar o gradiente de pressão.",
+        "D": "A pressão arterial média depende apenas da frequência cardíaca; o volume sistólico e a resistência não interferem nessa relação."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Como ΔP = Q × R, aumentar a resistência (vasoconstrição) com DC constante eleva a PAM, não a reduz.",
+        "B": "Correta. A relação hemodinâmica é ΔP = Q × R. O débito cardíaco corresponde ao fluxo sistêmico e também pode ser calculado por frequência cardíaca vezes volume sistólico.",
+        "C": "Incorreta. Pela relação Q = ΔP / R, aumentar a resistência reduz o fluxo se o gradiente de pressão não se alterar.",
+        "D": "Incorreta. O débito cardíaco depende da frequência cardíaca e do volume sistólico, e a RVS compõe diretamente a relação da PAM."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 9 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 9 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "A relação hemodinâmica é ΔP = Q × R. O débito cardíaco corresponde ao fluxo sistêmico e também pode ser calculado por frequência cardíaca vezes volume sistólico."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q032",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 32,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Fluxo laminar vs. turbulento",
+      "enunciado": "Qual alternativa diferencia fluxo laminar e turbulento e indica uma implicação clínica?",
+      "alternativas": {
+        "A": "No laminar, as camadas de fluido seguem trajetórias organizadas; no turbulento, há flutuações e mistura irregular, com maior dissipação de energia e possível associação com sopros em condições como estenoses.",
+        "B": "No laminar, a velocidade é necessariamente idêntica junto à parede e no centro do vaso; no turbulento, a viscosidade do sangue se torna nula.",
+        "C": "No laminar, a resistência ao fluxo é inexistente; no turbulento, a resistência aparece apenas quando há coagulação completa do sangue.",
+        "D": "No laminar, o sangue apresenta vórtices desordenados; no turbulento, as camadas se mantêm paralelas, tornando o escoamento mais silencioso e eficiente."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. Fluxo laminar é organizado, mas tem atrito e resistência. Turbulência produz perdas adicionais de energia e pode contribuir para vibrações audíveis; um sopro exige avaliação do contexto clínico.",
+        "B": "Incorreta. No fluxo laminar o perfil é parabólico (mais rápido no centro e lento junto à parede), e a viscosidade do sangue não se anula na turbulência.",
+        "C": "Incorreta. O fluxo laminar também possui atrito e resistência ao escoamento.",
+        "D": "Incorreta. Inverte exatamente as características dos fluxos laminar e turbulento."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 9 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 9 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "Fluxo laminar é organizado, mas tem atrito e resistência. Turbulência produz perdas adicionais de energia e pode contribuir para vibrações audíveis; um sopro exige avaliação do contexto clínico."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q033",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 33,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Viscosidade sanguínea",
+      "enunciado": "Qual é a importância da viscosidade sanguínea para a circulação?",
+      "alternativas": {
+        "A": "Ela facilita o deslizamento das camadas sanguíneas; seu aumento eleva a vazão para o mesmo gradiente de pressão e o mesmo calibre vascular.",
+        "B": "Ela representa o atrito interno do sangue e depende de fatores como hematócrito e proteínas plasmáticas; seu aumento tende a elevar a resistência e reduzir a vazão se o gradiente de pressão for mantido.",
+        "C": "Ela corresponde à pressão exercida pelo sangue sobre a parede e varia apenas com a força de contração do coração, sem relação com sua composição.",
+        "D": "Ela representa a elasticidade da parede arterial; quanto maior a quantidade de hemácias, menor a resistência ao movimento do sangue."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Maior viscosidade significa maior atrito interno, o que eleva a resistência e reduz a vazão para um mesmo ΔP.",
+        "B": "Correta. Viscosidade é uma propriedade do fluido, não da parede do vaso. No modelo de Poiseuille, R aumenta com a viscosidade; hematócrito elevado pode contribuir para maior resistência ao escoamento.",
+        "C": "Incorreta. Pressão sobre a parede não é viscosidade; viscosidade depende diretamente da composição do sangue (como hematócrito e proteínas).",
+        "D": "Incorreta. Viscosidade é propriedade do fluido (não da parede arterial), e mais hemácias (maior hematócrito) aumentam a resistência."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 10 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 10 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "Viscosidade é uma propriedade do fluido, não da parede do vaso. No modelo de Poiseuille, R aumenta com a viscosidade; hematócrito elevado pode contribuir para maior resistência ao escoamento."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q034",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 34,
+      "tema": "Biofísica da Circulação Sanguínea",
+      "subtema": "Elasticidade arterial e sobrecarga cardíaca",
+      "enunciado": "Como a redução da elasticidade das grandes artérias pode contribuir para doenças cardiovasculares?",
+      "alternativas": {
+        "A": "Artérias mais rígidas armazenam mais energia elástica para a mesma variação de pressão, diminuindo os picos sistólicos e o esforço cardíaco.",
+        "B": "A perda de elasticidade atua apenas nas veias, pois a parede das artérias não participa do armazenamento de energia durante o ciclo cardíaco.",
+        "C": "A perda de elasticidade aumenta a complacência arterial e transforma o fluxo pulsátil em um fluxo uniforme sem alterar as pressões.",
+        "D": "Artérias mais rígidas amortecem menos a ejeção cardíaca, favorecendo aumento da pressão sistólica e da pressão de pulso e maior carga para o ventrículo esquerdo."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Artérias mais rígidas armazenam menos energia elástica e aumentam (não diminuem) os picos sistólicos e o esforço cardíaco.",
+        "B": "Incorreta. As grandes artérias elásticas desempenham papel central no amortecimento e armazenamento de energia elástica durante a sístole.",
+        "C": "Incorreta. Perda de elasticidade reduz (não aumenta) a complacência arterial e prejudica o amortecimento do fluxo pulsátil.",
+        "D": "Correta. Artérias elásticas se expandem na sístole e recuam na diástole, amortecendo a pulsação. A rigidez reduz essa capacidade e pode aumentar a pressão de pulso e a sobrecarga cardíaca."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 10 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 10 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, Anatomy and Physiology 2e, seção 20.2",
+        "trechos_apoio": [
+          "Artérias elásticas se expandem na sístole e recuam na diástole, amortecendo a pulsação. A rigidez reduz essa capacidade e pode aumentar a pressão de pulso e a sobrecarga cardíaca."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q035",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 35,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Conceito de onda: mecânicas vs. eletromagnéticas",
+      "enunciado": "O que é uma onda e qual a diferença básica entre ondas mecânicas e eletromagnéticas?",
+      "alternativas": {
+        "A": "Onda é uma perturbação que se propaga transportando energia; ondas mecânicas precisam de meio material, enquanto ondas eletromagnéticas também podem se propagar no vácuo.",
+        "B": "Onda é uma perturbação sem transporte de energia; ondas mecânicas e eletromagnéticas precisam igualmente de partículas materiais para se propagar.",
+        "C": "Onda é o deslocamento contínuo de matéria entre a fonte e o receptor; ondas mecânicas podem se propagar no vácuo, enquanto as eletromagnéticas precisam de um meio.",
+        "D": "Onda é uma variação que permanece restrita ao ponto em que foi gerada; ondas mecânicas correspondem à luz, e eletromagnéticas correspondem ao som."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A perturbação transporta energia sem exigir o transporte líquido do meio da fonte até o receptor. Som e ultrassom são mecânicos; luz, raios X e radiofrequência são eletromagnéticos.",
+        "B": "Incorreta. Ondas transportam energia, e ondas eletromagnéticas dispensam meio material, propagando-se também no vácuo.",
+        "C": "Incorreta. Ondas não transportam matéria continuamente da fonte ao receptor, e inverte os requisitos de meio de propagação.",
+        "D": "Incorreta. Ondas se propagam no espaço; além disso, luz é eletromagnética e som é mecânico."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 10 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 10 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics, seção 16.9",
+        "trechos_apoio": [
+          "A perturbação transporta energia sem exigir o transporte líquido do meio da fonte até o receptor. Som e ultrassom são mecânicos; luz, raios X e radiofrequência são eletromagnéticos."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q036",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 36,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Parâmetros ondulatórios (f, λ, A, v)",
+      "enunciado": "Qual alternativa define corretamente frequência, comprimento de onda, amplitude e velocidade de propagação?",
+      "alternativas": {
+        "A": "Frequência: ciclos por segundo; comprimento de onda: distância entre pontos consecutivos em mesma fase; amplitude: número de ciclos por segundo; velocidade: rapidez de propagação, com v = f / λ.",
+        "B": "Frequência: ciclos por segundo; comprimento de onda: duração de um ciclo; amplitude: magnitude máxima da perturbação; velocidade: rapidez de propagação, com v = λ / f.",
+        "C": "Frequência: duração de um ciclo; comprimento de onda: distância entre pontos consecutivos em mesma fase; amplitude: magnitude máxima da perturbação; velocidade: rapidez de propagação, com v = λ · f.",
+        "D": "Frequência: ciclos por segundo; comprimento de onda: distância entre pontos consecutivos em mesma fase; amplitude: magnitude máxima da perturbação em relação ao equilíbrio; velocidade: rapidez de propagação, com v = λ · f."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Define amplitude como ciclos por segundo (definição de frequência) e apresenta a equação da velocidade incorreta (v = λ · f).",
+        "B": "Incorreta. Confunde comprimento de onda com período (duração de um ciclo) e usa equação incorreta (v = λ / f).",
+        "C": "Incorreta. Define frequência como duração de um ciclo (que na verdade é o período T = 1/f).",
+        "D": "Correta. Frequência é medida em hertz; comprimento de onda, em metros; velocidade, em metros por segundo. Período é o tempo de um ciclo: T = 1/f. Amplitude é o valor máximo da variação da grandeza oscilante em relação ao equilíbrio."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 11 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 11 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics, seção 16.9",
+        "trechos_apoio": [
+          "Frequência é medida em hertz; comprimento de onda, em metros; velocidade, em metros por segundo. Período é o tempo de um ciclo: T = 1/f. Amplitude é o valor máximo da variação da grandeza oscilante em relação ao equilíbrio."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q037",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 37,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Ondas longitudinais e transversais",
+      "enunciado": "Como se diferenciam ondas longitudinais e transversais, considerando exemplos biomédicos?",
+      "alternativas": {
+        "A": "Nas longitudinais, o meio precisa ser sólido, como nos raios X; nas transversais, o meio precisa ser líquido, como no ultrassom diagnóstico.",
+        "B": "Nas longitudinais, a oscilação é paralela à propagação, como no ultrassom em tecidos moles; nas transversais, é perpendicular, como nos campos da luz e dos raios X no vácuo.",
+        "C": "Nas longitudinais, a oscilação é perpendicular à propagação, como no ultrassom em tecidos moles; nas transversais, é paralela, como na luz no vácuo.",
+        "D": "Nas longitudinais, a frequência determina a direção da oscilação; nas transversais, a amplitude determina essa direção, independentemente da natureza da onda."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Raios X são ondas eletromagnéticas transversais (propagam-se até no vácuo) e ultrassom em tecidos moles é longitudinal.",
+        "B": "Correta. A classificação depende da orientação da oscilação em relação à propagação. Som em líquidos e tecidos moles é predominantemente longitudinal; ondas eletromagnéticas no vácuo são transversais.",
+        "C": "Incorreta. Inverte as orientações paralela e perpendicular entre ondas longitudinais e transversais.",
+        "D": "Incorreta. Frequência e amplitude não definem se uma onda é longitudinal ou transversal, mas sim a orientação da oscilação em relação à direção de propagação."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 11 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 11 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics, seção 16.9",
+        "trechos_apoio": [
+          "A classificação depende da orientação da oscilação em relação à propagação. Som em líquidos e tecidos moles é predominantemente longitudinal; ondas eletromagnéticas no vácuo são transversais."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q038",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 38,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Reflexão, refração, difração e interferência",
+      "enunciado": "Associe os fenômenos às descrições: I — retorno de parte da onda na interface entre meios, formando ecos na ecografia; II — superposição de ondas, empregada em interferometria óptica; III — mudança da velocidade e possível mudança de direção ao passar entre meios, relevante em lentes; IV — espalhamento ao atravessar aberturas ou contornar obstáculos, relacionado ao limite de resolução da microscopia. Qual sequência corresponde, respectivamente, a reflexão, refração, difração e interferência?",
+      "alternativas": {
+        "A": "I, III, II, IV.",
+        "B": "III, I, IV, II.",
+        "C": "I, IV, III, II.",
+        "D": "I, III, IV, II."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Inverte os itens IV (difração) e II (interferência) nas duas últimas posições.",
+        "B": "Incorreta. Inverte I (reflexão) e III (refração) nas duas primeiras posições.",
+        "C": "Incorreta. Inverte III (refração) e IV (difração) nas posições intermediárias.",
+        "D": "Correta. Reflexão é retorno (I); refração envolve passagem entre meios com mudança de velocidade (III); difração envolve espalhamento por aberturas ou obstáculos (IV); interferência é a superposição, com reforço ou redução de amplitudes (II)."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 11 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 11 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics, resumo do capítulo 27",
+        "trechos_apoio": [
+          "Reflexão é retorno (I); refração envolve passagem entre meios com mudança de velocidade (III); difração envolve espalhamento por aberturas ou obstáculos (IV); interferência é a superposição, com reforço ou redução de amplitudes (II)."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q039",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 39,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Ondas eletromagnéticas nos exames de imagem",
+      "enunciado": "Qual alternativa explica corretamente a importância de ondas eletromagnéticas nos exames de imagem?",
+      "alternativas": {
+        "A": "Radiografia, tomografia e ressonância magnética utilizam os mesmos fótons ionizantes, apresentando riscos equivalentes para uma mesma duração de exame.",
+        "B": "Radiografias e tomografias utilizam radiofrequência; a ressonância magnética utiliza raios X, distinguindo-se dessas técnicas apenas pela forma de reconstruir a imagem.",
+        "C": "Radiografias e tomografias utilizam raios X e diferenças de atenuação; a ressonância magnética utiliza campos magnéticos e radiofrequência para produzir sinais, com princípios e cuidados de segurança distintos.",
+        "D": "Ondas eletromagnéticas participam apenas da iluminação das imagens; os sinais de radiografias, tomografias e ressonâncias são produzidos por reflexão sonora."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Ressonância magnética não utiliza radiação ionizante; seus riscos estão ligados a campos magnéticos intensos, gradientes e radiofrequência.",
+        "B": "Incorreta. Inverte os agentes físicos de radiografia/tomografia (raios X) e ressonância magnética (campos magnéticos e radiofrequência).",
+        "C": "Correta. Raios X são ionizantes; radiofrequência é não ionizante. A ressonância usa também campos magnéticos intensos e gradientes, com riscos próprios, como interações com objetos e implantes.",
+        "D": "Incorreta. Reflexão sonora é o princípio da ultrassonografia, não da radiografia, tomografia ou ressonância."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 12 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 12 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · U.S. FDA, MRI: Benefits and Risks",
+        "trechos_apoio": [
+          "Raios X são ionizantes; radiofrequência é não ionizante. A ressonância usa também campos magnéticos intensos e gradientes, com riscos próprios, como interações com objetos e implantes."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q040",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 40,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Frequência e energia transportada por ondas",
+      "enunciado": "Sobre a influência da frequência na energia transportada por uma onda, qual afirmação é correta?",
+      "alternativas": {
+        "A": "Duplicar a frequência duplica necessariamente a intensidade de qualquer onda, independentemente da amplitude, do meio e da quantidade de energia emitida pela fonte.",
+        "B": "Na radiação eletromagnética, a energia de cada fóton diminui quando a frequência aumenta; a energia total de qualquer onda é determinada apenas pelo seu comprimento de onda.",
+        "C": "A frequência influencia a percepção do som, mas não tem relação com energia em nenhuma onda; a energia por fóton é igual para todas as radiações eletromagnéticas.",
+        "D": "Na radiação eletromagnética, a energia de cada fóton é E = h · f; a energia total também depende do número de fótons. Para ondas mecânicas, frequência sozinha não determina a energia: amplitude e propriedades do meio também importam."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. A intensidade não depende apenas da frequência; amplitude, meio e número de fótons/potência da fonte influenciam diretamente.",
+        "B": "Incorreta. Pela relação E = h · f, a energia de cada fóton aumenta (não diminui) quando a frequência aumenta.",
+        "C": "Incorreta. A energia por fóton varia diretamente com a frequência (E = h · f), não sendo igual para todas as radiações.",
+        "D": "Correta. E = h · f descreve a energia de um fóton. Não se deve confundir energia por fóton com intensidade do feixe, nem aplicar essa relação como uma descrição completa da energia de ondas mecânicas."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 12 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 12 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, University Physics Volume 2, seção 16.3",
+        "trechos_apoio": [
+          "E = h · f descreve a energia de um fóton. Não se deve confundir energia por fóton com intensidade do feixe, nem aplicar essa relação como uma descrição completa da energia de ondas mecânicas."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q041",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 41,
+      "tema": "Fenômenos Ondulatórios na Biomedicina",
+      "subtema": "Aplicações biomédicas de ondas sonoras e eletromagnéticas",
+      "enunciado": "Qual alternativa associa corretamente aplicações biomédicas de ondas sonoras e eletromagnéticas?",
+      "alternativas": {
+        "A": "Ondas sonoras: ultrassonografia e laser; ondas eletromagnéticas: Doppler acústico, radiografia e ressonância magnética.",
+        "B": "Ondas sonoras: radiografia e avaliação Doppler; ondas eletromagnéticas: ultrassonografia, ressonância magnética e técnicas ópticas.",
+        "C": "Ondas sonoras: ultrassonografia e avaliação Doppler; ondas eletromagnéticas: raios X na radiografia, radiofrequência na ressonância magnética e luz em técnicas ópticas e lasers.",
+        "D": "Ondas sonoras: ultrassonografia e ressonância magnética; ondas eletromagnéticas: Doppler acústico, radiografia e laser."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. Classifica erroneamente laser como onda sonora e Doppler acústico como onda eletromagnética.",
+        "B": "Incorreta. Classifica erroneamente radiografia como onda sonora e ultrassonografia como onda eletromagnética.",
+        "C": "Correta. Ultrassom e Doppler ultrassônico usam ondas mecânicas. Radiografia usa raios X; ressonância usa radiofrequência e campos magnéticos; técnicas ópticas e lasers utilizam luz.",
+        "D": "Incorreta. Classifica erroneamente ressonância magnética como onda sonora e Doppler acústico como onda eletromagnética."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 12 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 12 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics, seção 16.9",
+        "trechos_apoio": [
+          "Ultrassom e Doppler ultrassônico usam ondas mecânicas. Radiografia usa raios X; ressonância usa radiofrequência e campos magnéticos; técnicas ópticas e lasers utilizam luz."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q042",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 42,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Princípio físico e formação da imagem",
+      "enunciado": "Qual alternativa explica o princípio físico do ultrassom e a formação da imagem ultrassonográfica?",
+      "alternativas": {
+        "A": "Ultrassom é som audível amplificado; a imagem depende somente do volume sonoro detectado, sem utilizar tempos de propagação.",
+        "B": "Ultrassom é radiação eletromagnética de alta frequência; a imagem é produzida pela diferença de absorção de fótons ionizantes entre os tecidos.",
+        "C": "Ultrassom é som abaixo de 20 Hz; o transdutor recebe apenas sons emitidos espontaneamente pelos tecidos e calcula suas concentrações químicas.",
+        "D": "Ultrassom é som acima de 20 kHz; o transdutor emite pulsos, recebe ecos de interfaces teciduais e o aparelho usa tempos de retorno e amplitudes para estimar profundidades e representar estruturas."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Ultrassom está acima do limite audível humano (> 20 kHz), e o tempo de retorno dos ecos é essencial para determinar a profundidade.",
+        "B": "Incorreta. Ultrassom é onda mecânica sonora, não radiação eletromagnética ionizante.",
+        "C": "Incorreta. Som abaixo de 20 Hz é infrassom; além disso, o transdutor emite pulsos ativamente e analisa os ecos refletidos.",
+        "D": "Correta. O ultrassom diagnóstico normalmente opera na faixa de megahertz. O tempo do percurso de ida e volta ajuda a localizar o refletor; a intensidade dos ecos contribui para o brilho da imagem."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 13 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 20 (comentário)"
+        ],
+        "fundamentacao": "Página 13 (enunciado), Página 17 (gabarito rápido) e Página 20 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "O ultrassom diagnóstico normalmente opera na faixa de megahertz. O tempo do percurso de ida e volta ajuda a localizar o refletor; a intensidade dos ecos contribui para o brilho da imagem."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q043",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 43,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Transdutor ultrassônico piezoelétrico",
+      "enunciado": "Qual é o funcionamento básico de um transdutor ultrassônico piezoelétrico durante a aquisição de imagem?",
+      "alternativas": {
+        "A": "Converte os ecos em calor e obtém a imagem a partir da temperatura da pele, sem produzir nem detectar sinais elétricos.",
+        "B": "Converte sinais elétricos em ultrassom, mas os ecos são detectados por uma câmera óptica, sem participação do transdutor na recepção.",
+        "C": "Converte sinais elétricos em vibrações que emitem ultrassom e converte os ecos recebidos em sinais elétricos para processamento pelo aparelho.",
+        "D": "Converte os sinais elétricos em campos magnéticos que alinham núcleos atômicos e detecta o sinal de radiofrequência emitido por eles."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. O transdutor opera por conversão eletromecânica (piezoeletricidade), não por termografia cutânea.",
+        "B": "Incorreta. O mesmo transdutor piezoelétrico atua tanto na emissão quanto na recepção dos ecos.",
+        "C": "Correta. O transdutor atua como emissor e receptor. Na emissão há conversão de energia elétrica em mecânica; na recepção dos ecos há conversão de energia mecânica em elétrica.",
+        "D": "Incorreta. Alinhar núcleos com campos magnéticos e detectar radiofrequência é o princípio da ressonância magnética, não do ultrassom."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 13 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 13 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "O transdutor atua como emissor e receptor. Na emissão há conversão de energia elétrica em mecânica; na recepção dos ecos há conversão de energia mecânica em elétrica."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q044",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 44,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Efeito piezoelétrico direto e inverso",
+      "enunciado": "Qual alternativa distingue corretamente o efeito piezoelétrico direto do inverso na ultrassonografia?",
+      "alternativas": {
+        "A": "Direto: um campo elétrico causa deformação mecânica para emitir ultrassom; inverso: a deformação mecânica gera um sinal elétrico para receber ecos.",
+        "B": "Direto: a deformação mecânica produz raios X para emitir a imagem; inverso: a absorção de raios X produz um sinal elétrico para receber ecos.",
+        "C": "Direto: a variação de temperatura produz um sinal de radiofrequência; inverso: a radiofrequência resfria o cristal, permitindo formar a imagem.",
+        "D": "Direto: a deformação mecânica do material gera um sinal elétrico, permitindo receber ecos; inverso: um campo elétrico causa deformação mecânica, permitindo emitir ultrassom."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Inverte exatamente as definições de efeito piezoelétrico direto e inverso.",
+        "B": "Incorreta. O efeito piezoelétrico não gera nem absorve raios X.",
+        "C": "Incorreta. Não envolve variação térmica para gerar radiofrequência nem resfriamento do cristal.",
+        "D": "Correta. Direto corresponde à recepção: mecânico para elétrico. Inverso corresponde à emissão: elétrico para mecânico. Os dois efeitos permitem o ciclo de emissão e detecção."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 13 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 13 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "Direto corresponde à recepção: mecânico para elétrico. Inverso corresponde à emissão: elétrico para mecânico. Os dois efeitos permitem o ciclo de emissão e detecção."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q045",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 45,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Impedância acústica e reflexão",
+      "enunciado": "Em incidência perpendicular sobre uma interface ideal entre tecidos, como a reflexão do ultrassom depende da impedância acústica?",
+      "alternativas": {
+        "A": "Quanto maior o contraste relativo entre as impedâncias dos meios, maior a fração refletida; a impedância depende da densidade e da velocidade do som no meio, Z = densidade × velocidade.",
+        "B": "Quanto mais semelhantes as impedâncias dos meios, maior a fração refletida; interfaces com impedâncias iguais produzem os ecos mais intensos.",
+        "C": "A reflexão depende apenas da frequência emitida; densidade e velocidade do som nos tecidos não interferem na quantidade de energia refletida.",
+        "D": "Qualquer diferença entre impedâncias causa reflexão total, impedindo que parte da onda alcance as estruturas mais profundas."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. A reflexão permite formar ecos; parte da energia pode continuar no tecido. Em incidência normal ideal, a fração de intensidade refletida é [(Z₂ − Z₁)/(Z₂ + Z₁)]².",
+        "B": "Incorreta. Se Z₁ = Z₂, o numerador (Z₂ − Z₁) é zero e não há reflexão; quanto maior o contraste, maior o eco.",
+        "C": "Incorreta. A impedância acústica Z = ρ · v depende diretamente da densidade e da velocidade do som em cada meio.",
+        "D": "Incorreta. Diferenças moderadas entre tecidos moles causam apenas reflexão parcial, permitindo que o feixe continue para estruturas mais profundas."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 14 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 14 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "A reflexão permite formar ecos; parte da energia pode continuar no tecido. Em incidência normal ideal, a fração de intensidade refletida é [(Z₂ − Z₁)/(Z₂ + Z₁)]²."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q046",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 46,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Frequência, resolução e penetração",
+      "enunciado": "Mantidas condições técnicas comparáveis, como o aumento da frequência do ultrassom afeta a resolução e a profundidade de penetração?",
+      "alternativas": {
+        "A": "Tende a reduzir a resolução e a aumentar a penetração, pois a frequência mais alta produz comprimentos de onda maiores.",
+        "B": "Tende a melhorar a resolução e a aumentar a penetração, porque ondas de maior frequência sofrem menor atenuação nos tecidos.",
+        "C": "Não altera a resolução nem a penetração; esses parâmetros dependem exclusivamente da velocidade do som e da espessura da pele.",
+        "D": "Tende a melhorar a resolução por reduzir o comprimento de onda, mas diminui a penetração porque a atenuação nos tecidos geralmente aumenta com a frequência."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Frequência mais alta reduz (não aumenta) o comprimento de onda, melhorando a resolução e reduzindo a penetração.",
+        "B": "Incorreta. Ondas de maior frequência sofrem maior (não menor) atenuação nos tecidos, diminuindo a profundidade atingida.",
+        "C": "Incorreta. A frequência do transdutor é um dos principais determinantes do compromisso entre resolução e penetração.",
+        "D": "Correta. Frequências altas favorecem detalhes superficiais; frequências mais baixas favorecem estruturas profundas. A seleção do transdutor equilibra resolução e penetração."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 14 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 14 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "Frequências altas favorecem detalhes superficiais; frequências mais baixas favorecem estruturas profundas. A seleção do transdutor equilibra resolução e penetração."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q047",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 47,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Efeito Doppler no fluxo sanguíneo",
+      "enunciado": "Como o efeito Doppler é utilizado para avaliar o fluxo sanguíneo?",
+      "alternativas": {
+        "A": "O movimento das hemácias altera a frequência de maneira independente do ângulo do feixe, permitindo medir com a mesma precisão qualquer direção de fluxo.",
+        "B": "O movimento das hemácias altera apenas a temperatura do transdutor; essa variação permite estimar a pressão arterial sem utilizar a frequência dos ecos.",
+        "C": "O movimento das hemácias altera a frequência dos ecos em relação à emitida; o desvio, com a geometria e o ângulo do feixe, permite estimar velocidade e sentido do fluxo.",
+        "D": "O movimento das hemácias altera a frequência dos ecos somente quando há obstrução completa do vaso, não permitindo avaliar o fluxo normal."
+      },
+      "gabarito": "C",
+      "explicacoes": {
+        "A": "Incorreta. O desvio Doppler depende diretamente do ângulo entre o feixe ultrassônico e a direção do fluxo.",
+        "B": "Incorreta. O efeito Doppler baseia-se no desvio de frequência dos ecos refletidos pelas hemácias em movimento, não na temperatura do transdutor.",
+        "C": "Correta. A diferença de frequência depende da componente da velocidade na direção do feixe. A interpretação exige considerar o ângulo; o Doppler pode avaliar sentido, velocidade e padrões de fluxo.",
+        "D": "Incorreta. O Doppler avalia tanto o fluxo sanguíneo normal quanto alterações hemodinâmicas."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 14 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 14 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "A diferença de frequência depende da componente da velocidade na direção do feixe. A interpretação exige considerar o ângulo; o Doppler pode avaliar sentido, velocidade e padrões de fluxo."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q048",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 48,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Vantagens e limitações da ultrassonografia",
+      "enunciado": "Qual alternativa apresenta vantagens e limitações da ultrassonografia em comparação com outros métodos de imagem?",
+      "alternativas": {
+        "A": "Vantagens: independência da habilidade do operador e visualização através de qualquer tecido; limitações: emissão de radiação ionizante e impossibilidade de imagens em tempo real.",
+        "B": "Vantagens: ausência de radiação ionizante, imagens em tempo real e possibilidade de portabilidade; limitações: dependência do operador e dificuldades de propagação através de gás e osso.",
+        "C": "Vantagens: resolução e penetração invariáveis em qualquer paciente; limitações: impossibilidade de examinar estruturas superficiais com transdutores de alta frequência.",
+        "D": "Vantagens: ausência de radiação ionizante e imagens em tempo real; limitações: incapacidade de avaliar fluxo sanguíneo mesmo quando o aparelho possui Doppler."
+      },
+      "gabarito": "B",
+      "explicacoes": {
+        "A": "Incorreta. Inverte vantagens e limitações: ultrassom não emite radiação ionizante, gera imagens em tempo real, mas depende do operador e tem barreiras em gás/osso.",
+        "B": "Correta. A ultrassonografia é dinâmica e pode ser portátil, mas não substitui todos os métodos. Gás, osso, profundidade e características do paciente e do operador podem limitar a qualidade do exame.",
+        "C": "Incorreta. Profundidade e características do paciente alteram resolução/penetração, e transdutores de alta frequência são justamente indicados para estruturas superficiais.",
+        "D": "Incorreta. Com recurso Doppler, a ultrassonografia avalia diretamente o fluxo sanguíneo."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 14 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 14 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "A ultrassonografia é dinâmica e pode ser portátil, mas não substitui todos os métodos. Gás, osso, profundidade e características do paciente e do operador podem limitar a qualidade do exame."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q049",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 49,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Função biofísica do gel de acoplamento",
+      "enunciado": "Qual é a função biofísica do gel utilizado entre o transdutor e a pele no exame de ultrassom?",
+      "alternativas": {
+        "A": "Favorece o acoplamento acústico ao eliminar bolsas de ar, reduzindo a reflexão na interface e permitindo que mais energia ultrassônica penetre no corpo.",
+        "B": "Aumenta a quantidade de ar entre a pele e o transdutor, criando uma camada isolante que melhora a transmissão do feixe.",
+        "C": "Absorve a maior parte do ultrassom antes que alcance os tecidos, sendo utilizado para impedir a formação de ecos superficiais.",
+        "D": "Favorece a condução de corrente elétrica do transdutor para o paciente, pois a imagem depende de estimular eletricamente a pele."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. O ar forma uma barreira acústica importante devido ao grande contraste de impedância. O gel melhora o contato e a transmissão; sua função principal não é conduzir eletricidade.",
+        "B": "Incorreta. O ar dificulta fortemente a transmissão do ultrassom por gerar grande contraste de impedância; o gel existe para expulsar o ar.",
+        "C": "Incorreta. O objetivo do gel é maximizar a transmissão da energia ultrassônica para o interior do corpo, não absorvê-la.",
+        "D": "Incorreta. A ultrassonografia usa ondas mecânicas acústicas, não estimulação elétrica da pele."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 15 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 15 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, College Physics 2e, seção 17.7",
+        "trechos_apoio": [
+          "O ar forma uma barreira acústica importante devido ao grande contraste de impedância. O gel melhora o contato e a transmissão; sua função principal não é conduzir eletricidade."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q050",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 50,
+      "tema": "Princípios do Ultrassom",
+      "subtema": "Biossegurança e princípio ALARA",
+      "enunciado": "Quais medidas representam princípios de biossegurança no uso diagnóstico do ultrassom?",
+      "alternativas": {
+        "A": "Usar potência e tempo compatíveis com a informação necessária, seguir o princípio ALARA, acompanhar os índices térmico e mecânico e realizar limpeza e desinfecção adequadas do transdutor e manuseio seguro do gel.",
+        "B": "Seguir ALARA apenas em exames com raios X, pois no ultrassom a ausência de ionização elimina a necessidade de controlar exposição e higienizar o equipamento.",
+        "C": "Utilizar sempre a potência máxima para encurtar o exame, desconsiderando os índices de segurança quando o paciente não relata desconforto.",
+        "D": "Acompanhar apenas o índice térmico, pois ondas não ionizantes não podem produzir efeitos mecânicos e dispensam cuidados com o tempo de exposição."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. Ultrassom não é ionizante, mas transfere energia e pode produzir efeitos térmicos e mecânicos. TI e MI orientam a avaliação de potenciais efeitos; controle de infecção também integra a biossegurança.",
+        "B": "Incorreta. O princípio ALARA e o controle de infecção (higienização do transdutor e gel) aplicam-se diretamente à ultrassonografia.",
+        "C": "Incorreta. Usar potência máxima desnecessariamente viola o princípio ALARA e aumenta riscos térmicos e mecânicos mesmo sem desconforto relatado.",
+        "D": "Incorreta. Ondas ultrassônicas podem gerar tanto efeitos térmicos (TI) quanto mecânicos (MI), e o tempo de exposição deve ser controlado."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 15 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 15 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · AIUM, ALARA Principle",
+        "trechos_apoio": [
+          "Ultrassom não é ionizante, mas transfere energia e pode produzir efeitos térmicos e mecânicos. TI e MI orientam a avaliação de potenciais efeitos; controle de infecção também integra a biossegurança."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q051",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 51,
+      "tema": "Questão Integrativa",
+      "subtema": "Febre: termorregulação, circulação e bioenergética",
+      "enunciado": "Um paciente apresenta febre elevada, aumento da frequência cardíaca e vasodilatação periférica. Qual interpretação integra corretamente termorregulação, circulação e bioenergética, considerando que as respostas variam com a fase da febre?",
+      "alternativas": {
+        "A": "A febre envolve aumento do ponto de ajuste; a vasodilatação é a resposta obrigatória durante toda a subida febril; o metabolismo converte integralmente a energia dos nutrientes em ATP, sem contribuir para a produção de calor.",
+        "B": "A febre envolve redução do ponto de ajuste; a vasodilatação é o principal mecanismo para conservar calor; a frequência cardíaca e a produção de ATP ficam independentes das necessidades metabólicas.",
+        "C": "A febre mantém o ponto de ajuste inalterado em todas as fases; a vasodilatação reduz a perda de calor pela pele; a frequência cardíaca aumenta porque o metabolismo deixa de fornecer energia para os tecidos.",
+        "D": "A febre envolve aumento do ponto de ajuste hipotalâmico; a vasodilatação favorece dissipação quando o organismo busca perder calor; a frequência cardíaca pode aumentar com a demanda metabólica, e o metabolismo fornece energia ao trabalho biológico e produz calor."
+      },
+      "gabarito": "D",
+      "explicacoes": {
+        "A": "Incorreta. Na subida febril predominam vasoconstrição e calafrios (não vasodilatação obrigatória), e o metabolismo também produz calor, não apenas ATP.",
+        "B": "Incorreta. A febre eleva (não reduz) o ponto de ajuste, e a vasodilatação dissipa (não conserva) calor.",
+        "C": "Incorreta. A febre altera o ponto de ajuste, a vasodilatação aumenta a dissipação de calor e o metabolismo continua fornecendo energia.",
+        "D": "Correta. As respostas dependem da fase: na subida da febre podem ocorrer vasoconstrição e calafrios; na defervescência, quando o ponto de ajuste cai, vasodilatação e sudorese ajudam a perder calor. A taquicardia pode acompanhar maior demanda, e o metabolismo fornece energia e calor."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 15 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 15 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · OpenStax, Microbiology 17.5; Anatomy and Physiology 24.6",
+        "trechos_apoio": [
+          "As respostas dependem da fase: na subida da febre podem ocorrer vasoconstrição e calafrios; na defervescência, quando o ponto de ajuste cai, vasodilatação e sudorese ajudam a perder calor. A taquicardia pode acompanhar maior demanda, e o metabolismo fornece energia e calor."
+        ]
+      }
+    },
+    {
+      "id": "biofisica_simuladao_prova_q052",
+      "slide_id": "biofisica_simuladao_prova",
+      "slide_nome": "SIMULADÃO PROVA BIOFÍSICA",
+      "arquivo_origem": "Biofisica_52_Questoes_e_Gabarito.pdf",
+      "numero": 52,
+      "tema": "Questão Reflexiva",
+      "subtema": "Atuação biomédica segura, crítica e eficiente",
+      "enunciado": "A Biofísica fundamenta ultrassonografia, ressonância magnética, radiologia, laser e monitorização fisiológica. Como esse conhecimento contribui para uma atuação biomédica mais segura, crítica e eficiente?",
+      "alternativas": {
+        "A": "Permite relacionar cada técnica à interação física que gera o sinal ou efeito, ajustar parâmetros, reconhecer artefatos e limitações e adotar medidas de segurança específicas, como controle de exposição, cuidados com campos magnéticos, proteção óptica e qualidade dos registros.",
+        "B": "Permite interpretar os resultados independentemente das condições de aquisição, pois a calibração de fábrica elimina a influência de posicionamento, ajustes e interferências nos registros.",
+        "C": "Permite aplicar o mesmo protocolo de segurança a ultrassom, ressonância, raios X e laser, pois a diferença entre essas tecnologias está apenas na apresentação dos resultados.",
+        "D": "Permite priorizar a intensidade máxima dos equipamentos para obter sinais mais fortes, deixando a avaliação de riscos e artefatos a cargo exclusivo do fabricante."
+      },
+      "gabarito": "A",
+      "explicacoes": {
+        "A": "Correta. Uma atuação crítica relaciona princípio físico, qualidade do resultado e risco: acústica no ultrassom; campos e radiofrequência na ressonância; interação dos raios X na radiologia; luz no laser; transdução e processamento de sinais na monitorização.",
+        "B": "Incorreta. Posicionamento, ajustes e interferências afetam diretamente a qualidade e a interpretação dos registros mesmo em equipamentos calibrados.",
+        "C": "Incorreta. Cada tecnologia envolve agentes físicos e riscos específicos, exigindo protocolos de segurança distintos.",
+        "D": "Incorreta. Priorizar intensidade máxima desrespeita a segurança do paciente e a avaliação crítica de riscos e artefatos é responsabilidade do profissional."
+      },
+      "referencia": {
+        "apostila": "SIMULADÃO PROVA BIOFÍSICA (Biofísica — 52 Questões e Gabarito)",
+        "paginas": [
+          "p. 16 (enunciado)",
+          "p. 17 (gabarito)",
+          "p. 21 (comentário)"
+        ],
+        "fundamentacao": "Página 16 (enunciado), Página 17 (gabarito rápido) e Página 21 (gabarito comentado) · Roteiro-base: Estudo Dirigido de Biofísica (complemento Q52)",
+        "trechos_apoio": [
+          "Uma atuação crítica relaciona princípio físico, qualidade do resultado e risco: acústica no ultrassom; campos e radiofrequência na ressonância; interação dos raios X na radiologia; luz no laser; transdução e processamento de sinais na monitorização."
+        ]
+      }
+    }
+  ]
+}

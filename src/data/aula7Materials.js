@@ -12,6 +12,7 @@ import rawBiofisicaAula03 from '../../biofisica_aula_03.json' with { type: 'json
 import rawBiofisicaAula04 from '../../biofisica_aula_04.json' with { type: 'json' }
 import rawBiofisicaAula05 from '../../biofisica_aula_05.json' with { type: 'json' }
 import rawBiofisicaAula06 from '../../biofisica_aula_06.json' with { type: 'json' }
+import rawBiofisicaSimuladaoProva from '../../biofisica_simuladao_prova.json' with { type: 'json' }
 import rawBromatologiaAula02 from '../../bromatologia_aula_02.json' with { type: 'json' }
 import rawBromatologiaAula03 from '../../bromatologia_aula_03.json' with { type: 'json' }
 import rawBromatologiaAula04 from '../../bromatologia_aula_04.json' with { type: 'json' }
@@ -253,6 +254,18 @@ const JSON_MATERIAL_DEFINITIONS = [
     rawData: rawBiofisicaAula06,
     esperado: 40,
     ordem: 60,
+  },
+  {
+    file: 'biofisica_simuladao_prova.json',
+    arquivoOrigem: 'Biofisica_52_Questoes_e_Gabarito.pdf',
+    slide_id: 'biofisica_simuladao_prova',
+    nome: 'SIMULADÃO PROVA BIOFÍSICA',
+    disciplineId: 'biofisica',
+    disciplineNome: 'Biofísica',
+    blurb: 'Simuladão com 52 questões comentadas de Biofísica cobrindo Introdução à Biofísica, Bioenergética e Termodinâmica, Termorregulação, Termoterapia, Biofísica da Circulação Sanguínea, Fenômenos Ondulatórios, Princípios do Ultrassom, Questão Integrativa e Questão Reflexiva.',
+    rawData: rawBiofisicaSimuladaoProva,
+    esperado: 52,
+    ordem: 80,
   },
   {
     file: 'bromatologia_aula_02.json',

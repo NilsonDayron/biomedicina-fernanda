@@ -672,3 +672,1282 @@ input, select, textarea {
     font-size: 15px;
   }
 }
+
+/* ============================================================================
+   JOGO EDUCATIVO DE BROMATOLOGIA — MOBILE-FIRST, ACESSÍVEL E ZERO OVERFLOW
+   ============================================================================ */
+
+.brom-entry-cta-wrap {
+  margin-bottom: 16px;
+}
+
+.brom-entry-cta {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  text-align: left;
+  padding: 18px 20px;
+  min-height: 64px;
+  border-radius: 14px;
+  border: 1.5px solid #2dd4bf;
+  background: linear-gradient(135deg, #0d3a46 0%, #115e59 55%, #0f4c5c 100%);
+  color: #f0fdfa;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(13, 148, 136, 0.25);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.brom-entry-cta:hover {
+  transform: translateY(-1px);
+  border-color: #5eead4;
+  box-shadow: 0 10px 28px rgba(45, 212, 191, 0.32);
+}
+
+.brom-entry-cta:focus-visible {
+  outline: 3px solid #5eead4;
+  outline-offset: 2px;
+}
+
+.brom-entry-cta-title {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.brom-entry-cta-sub {
+  font-size: 13.5px;
+  color: #ccfbf1;
+  line-height: 1.4;
+}
+
+.brom-game-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 100%;
+  overflow-x: hidden;
+  color: #e6f7f8;
+}
+
+.brom-game-shell *,
+.brom-game-shell *::before,
+.brom-game-shell *::after {
+  box-sizing: border-box;
+}
+
+.brom-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.brom-topbar-left,
+.brom-topbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.brom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #245563;
+  background: #0d2b35;
+  color: #e6f7f8;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1.3;
+  text-align: center;
+  transition: background 0.14s ease, border-color 0.14s ease, transform 0.1s ease;
+}
+
+.brom-btn:hover:not(:disabled) {
+  background: #133c4a;
+  border-color: #38bdf8;
+}
+
+.brom-btn:focus-visible,
+.brom-timer-toggle:focus-visible,
+.brom-card-btn:focus-visible,
+.brom-chip-btn:focus-visible,
+.brom-move-btn:focus-visible,
+.brom-verdict-btn:focus-visible,
+.brom-bucket-header-btn:focus-visible,
+.brom-placed-chip:focus-visible,
+.brom-slide-img-btn:focus-visible,
+.brom-gaps-toggle:focus-visible {
+  outline: 3px solid #5eead4;
+  outline-offset: 2px;
+}
+
+.brom-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.brom-btn-primary {
+  background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+  border-color: #2dd4bf;
+  color: #042024;
+  font-weight: 800;
+}
+
+.brom-btn-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #14b8a6 0%, #2dd4bf 100%);
+  border-color: #99f6e4;
+}
+
+.brom-btn-secondary {
+  background: #10323e;
+  border-color: #2a6374;
+  color: #dff6f8;
+}
+
+.brom-btn-outline {
+  background: transparent;
+  border-color: #2dd4bf;
+  color: #99f6e4;
+}
+
+.brom-btn-ghost {
+  background: #081c22;
+  border-color: #1d444f;
+  color: #bfe7ea;
+  min-height: 44px;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.brom-btn-small {
+  min-height: 42px;
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.brom-btn-full {
+  width: 100%;
+  min-height: 52px;
+  font-size: 16px;
+}
+
+.brom-timer-toggle {
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #1d444f;
+  background: #081c22;
+  color: #9fc8cc;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.brom-timer-toggle.active {
+  border-color: #2dd4bf;
+  background: #0d333c;
+  color: #99f6e4;
+}
+
+.brom-hero-card,
+.brom-raiox-header,
+.brom-challenge-card,
+.brom-raiox-section {
+  background: #081c22;
+  border: 1px solid #1d444f;
+  border-radius: 16px;
+  padding: 20px;
+  max-width: 100%;
+}
+
+.brom-hero-eyebrow {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #5eead4;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.brom-hero-title {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.25;
+  color: #f0fdfa;
+}
+
+.brom-hero-desc {
+  margin: 0 0 16px;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #cbe7ea;
+}
+
+.brom-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brom-section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.brom-section-header h3,
+.brom-raiox-section h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #f0fdfa;
+}
+
+.brom-section-sub {
+  font-size: 14px;
+  color: #9fc8cc;
+  margin: 0;
+}
+
+.brom-phases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.brom-phase-card {
+  background: #0a222a;
+  border: 1px solid #1d444f;
+  border-left: 4px solid var(--phase-accent, #2dd4bf);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-phase-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brom-phase-icon {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.brom-phase-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brom-phase-num {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--phase-accent, #5eead4);
+  text-transform: uppercase;
+}
+
+.brom-phase-title {
+  margin: 0;
+  font-size: 16.5px;
+  color: #f0fdfa;
+}
+
+.brom-phase-sub {
+  margin: 0;
+  font-size: 14px;
+  color: #b4d8dc;
+  line-height: 1.45;
+  flex: 1;
+}
+
+.brom-phase-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.brom-phase-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: #8cc4ca;
+}
+
+.brom-gaps-box {
+  background: #091d24;
+  border: 1px solid #1d444f;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.brom-gaps-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  min-height: 48px;
+  background: transparent;
+  border: 0;
+  color: #bfe7ea;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.brom-gaps-content {
+  padding: 0 16px 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #cbe7ea;
+}
+
+.brom-gaps-content ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ---- Play Header ---- */
+.brom-play-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-play-phase-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.brom-play-phase-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #0d2e38;
+  border: 1px solid var(--phase-accent, #2dd4bf);
+  color: #f0fdfa;
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.brom-play-step {
+  font-size: 14px;
+  font-weight: 700;
+  color: #bfe7ea;
+}
+
+.brom-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #102b34;
+  overflow: hidden;
+}
+
+.brom-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.brom-inline-notice {
+  background: #16262f;
+  border: 1px solid #2b5566;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #cfe9ec;
+}
+
+/* ---- Challenge Card ---- */
+.brom-challenge-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.brom-mechanic-pill,
+.brom-topic-pill,
+.brom-unit-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.brom-mechanic-pill {
+  background: #103b46;
+  color: #5eead4;
+  border: 1px solid #1e6573;
+}
+
+.brom-topic-pill {
+  background: #112c38;
+  color: #cbd5e1;
+  border: 1px solid #234959;
+}
+
+.brom-unit-pill {
+  background: #1b2d3a;
+  color: #fde68a;
+  border: 1px solid #475569;
+}
+
+.brom-challenge-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 1.3;
+  color: #f8fafc;
+}
+
+.brom-challenge-prompt {
+  margin: 0 0 14px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: #d6eef0;
+}
+
+.brom-guide-box {
+  background: #0c2630;
+  border: 1px solid #1f4d5c;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #cde8eb;
+}
+
+.brom-guide-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.brom-guide-btn {
+  background: transparent;
+  border: 1px solid #2a5d6e;
+  border-radius: 8px;
+  color: #99f6e4;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.brom-guide-example {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #214e5d;
+  color: #9ed3d8;
+  font-size: 13.5px;
+}
+
+/* ---- Original Slide Figure + Zoom ---- */
+.brom-slide-figure {
+  margin: 0 0 16px;
+  background: #061419;
+  border: 1px solid #1d444f;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.brom-slide-img-btn {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.brom-slide-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.brom-slide-zoom-hint {
+  font-size: 13px;
+  font-weight: 700;
+  color: #5eead4;
+}
+
+.brom-slide-caption {
+  margin-top: 6px;
+  text-align: center;
+  font-size: 13px;
+  color: #9fc8cc;
+}
+
+.brom-zoom-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(2, 10, 14, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.brom-zoom-content {
+  width: min(1100px, 100%);
+  max-height: 92vh;
+  background: #081c22;
+  border: 1px solid #2dd4bf;
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-zoom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #e6f7f8;
+}
+
+.brom-zoom-img {
+  width: 100%;
+  max-height: calc(92vh - 90px);
+  object-fit: contain;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+/* ---- Interactive Cards & Mechanics ---- */
+.brom-step-hint {
+  background: #0e3440;
+  border: 1px solid #2dd4bf;
+  color: #ccfbf1;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.brom-col-label {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #8cc4ca;
+  margin-bottom: 8px;
+}
+
+.brom-match-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.brom-match-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brom-match-item-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brom-card-btn {
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #214e5d;
+  background: #0c2630;
+  color: #ecfeff;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.45;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.1s ease;
+}
+
+.brom-card-btn:hover:not(:disabled) {
+  border-color: #38bdf8;
+  background: #103240;
+}
+
+.brom-card-btn.selected {
+  border-color: #5eead4;
+  background: #124450;
+  box-shadow: 0 0 0 2px rgba(94, 234, 212, 0.25);
+}
+
+.brom-card-btn.ready {
+  border-style: dashed;
+  border-color: #38bdf8;
+}
+
+.brom-card-btn.linked {
+  border-color: var(--pair-color, #38bdf8);
+  background: #0f303c;
+}
+
+.brom-card-btn.result-ok,
+.brom-verdict-btn.result-ok,
+.brom-order-row.result-ok,
+.brom-placed-chip.result-ok {
+  border-color: #2dd4bf !important;
+  background: #0c3934 !important;
+  color: #ecfdf5 !important;
+}
+
+.brom-card-btn.result-err,
+.brom-verdict-btn.result-err,
+.brom-order-row.result-err,
+.brom-placed-chip.result-err {
+  border-color: #f87171 !important;
+  background: #3a1920 !important;
+  color: #fef2f2 !important;
+}
+
+.brom-pair-badge {
+  flex: 0 0 28px;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13.5px;
+  font-weight: 800;
+  background: #1d444f;
+  color: #042024;
+  margin-top: 1px;
+}
+
+.brom-card-btn:not(.linked):not(.selected) .brom-pair-badge {
+  color: #e6f7f8;
+}
+
+.brom-card-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.brom-unlink-btn {
+  align-self: flex-end;
+  background: transparent;
+  border: 0;
+  color: #fca5a5;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+/* ---- Classify ---- */
+.brom-tray-box {
+  background: #0a2129;
+  border: 1px solid #1d444f;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.brom-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brom-chip-btn {
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #2b6273;
+  background: #10323f;
+  color: #f0fdfa;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.brom-chip-btn.selected {
+  border-color: #5eead4;
+  background: #134e4a;
+  box-shadow: 0 0 0 2px rgba(94, 234, 212, 0.3);
+}
+
+.brom-tray-done {
+  font-size: 14px;
+  color: #5eead4;
+  font-weight: 700;
+}
+
+.brom-buckets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.brom-bucket-card {
+  background: #0b242d;
+  border: 1.5px solid #214e5d;
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-bucket-card.ready {
+  border-style: dashed;
+  border-color: #5eead4;
+  background: #0f323d;
+}
+
+.brom-bucket-header-btn {
+  width: 100%;
+  min-height: 54px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #1e4b59;
+  background: #081c22;
+  color: #f0fdfa;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  cursor: pointer;
+}
+
+.brom-bucket-header-btn strong {
+  font-size: 15px;
+}
+
+.brom-bucket-header-btn span {
+  font-size: 13px;
+  color: #9fc8cc;
+}
+
+.brom-bucket-cta {
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 800;
+  color: #5eead4;
+  margin-top: 2px;
+}
+
+.brom-bucket-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.brom-bucket-empty {
+  font-size: 13px;
+  color: #7eaab0;
+}
+
+.brom-placed-chip {
+  min-height: 42px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid #2dd4bf;
+  background: #103a45;
+  color: #f0fdfa;
+  font-size: 14.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.brom-placed-x {
+  color: #fda4af;
+  font-weight: 800;
+}
+
+/* ---- Order ---- */
+.brom-order-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-order-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1.5px solid #214e5d;
+  background: #0c2630;
+}
+
+.brom-order-num {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #144452;
+  color: #5eead4;
+  font-weight: 800;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brom-order-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.brom-order-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.brom-move-btn {
+  width: 44px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid #2b6273;
+  background: #103644;
+  color: #f0fdfa;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.brom-move-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.brom-order-status {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* ---- Judge ---- */
+.brom-statement-box {
+  margin: 0 0 16px;
+  padding: 16px;
+  border-left: 4px solid #38bdf8;
+  border-radius: 12px;
+  background: #0c2732;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #f8fafc;
+}
+
+.brom-judge-step {
+  margin-bottom: 16px;
+}
+
+.brom-verdict-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.brom-verdict-btn {
+  min-height: 54px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #245563;
+  background: #0c2630;
+  color: #f0fdfa;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.brom-verdict-btn.selected {
+  border-color: #5eead4;
+  background: #134e4a;
+}
+
+.brom-just-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ---- Confirm & Feedback ---- */
+.brom-confirm-bar {
+  margin-top: 18px;
+}
+
+.brom-feedback-panel {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #1d444f;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.brom-feedback-banner {
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.brom-feedback-banner.ok {
+  background: #0b3832;
+  border: 1px solid #2dd4bf;
+  color: #ecfdf5;
+}
+
+.brom-feedback-banner.partial {
+  background: #2f1f14;
+  border: 1px solid #f59e0b;
+  color: #fef3c7;
+}
+
+.brom-feedback-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.brom-feedback-item {
+  border-radius: 12px;
+  padding: 12px 14px;
+  border: 1px solid #1d444f;
+  background: #0a2028;
+}
+
+.brom-feedback-item.ok {
+  border-left: 4px solid #2dd4bf;
+}
+
+.brom-feedback-item.err {
+  border-left: 4px solid #f87171;
+}
+
+.brom-feedback-item-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.brom-feedback-diff {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.brom-diff-wrong {
+  color: #fca5a5;
+}
+
+.brom-diff-right {
+  color: #6ee7b7;
+  font-weight: 700;
+}
+
+.brom-feedback-exp {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cbe7ea;
+}
+
+.brom-ref-box {
+  background: #071920;
+  border: 1px solid #23505e;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d1ecef;
+}
+
+.brom-ref-local {
+  color: #7dd3fc;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.brom-ref-box p {
+  margin: 6px 0 0;
+  font-style: italic;
+  color: #b4d8dc;
+}
+
+/* ---- Raio-X ---- */
+.brom-raiox-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+  color: #9fc8cc;
+  margin-bottom: 12px;
+}
+
+.brom-counting-note {
+  background: #0c2630;
+  border: 1px solid #1f4d5c;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cbe7ea;
+  margin-bottom: 16px;
+}
+
+.brom-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.brom-kpi-card {
+  background: #0b242d;
+  border: 1px solid #214e5d;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brom-kpi-ok {
+  border-color: #1f7a6d;
+}
+
+.brom-kpi-err {
+  border-color: #7f3a3a;
+}
+
+.brom-kpi-label {
+  font-size: 13px;
+  color: #9fc8cc;
+}
+
+.brom-kpi-val {
+  font-size: 24px;
+  color: #f8fafc;
+}
+
+.brom-kpi-sub {
+  font-size: 13px;
+  color: #7dd3fc;
+}
+
+.brom-topic-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.brom-topic-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.brom-topic-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 14.5px;
+}
+
+.brom-topic-desc {
+  color: #9fc8cc;
+  font-size: 13.5px;
+}
+
+.brom-topic-stat {
+  font-weight: 800;
+  color: #5eead4;
+}
+
+.brom-empty-ok {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #0b3832;
+  border: 1px solid #2dd4bf;
+  color: #ecfdf5;
+  font-weight: 700;
+}
+
+.brom-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.brom-review-card {
+  background: #0a2129;
+  border: 1px solid #1d444f;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.brom-review-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.brom-review-badge {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #7dd3fc;
+}
+
+.brom-review-card h4 {
+  margin: 4px 0;
+  font-size: 16px;
+  color: #f8fafc;
+}
+
+.brom-review-score {
+  font-size: 14px;
+  color: #fde68a;
+}
+
+.brom-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.brom-review-detail {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #1d444f;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brom-retry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.brom-retry-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #0c2630;
+  border: 1px solid #214e5d;
+  font-size: 14px;
+}
+
+/* ---- Mobile Adaptations (<= 768px) ---- */
+@media (max-width: 768px) {
+  .brom-match-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brom-hero-card,
+  .brom-raiox-header,
+  .brom-challenge-card,
+  .brom-raiox-section {
+    padding: 14px;
+  }
+
+  .brom-hero-title {
+    font-size: 19px;
+  }
+
+  .brom-challenge-title {
+    font-size: 18px;
+  }
+
+  .brom-hero-actions .brom-btn,
+  .brom-review-actions .brom-btn {
+    width: 100%;
+  }
+
+  .brom-order-row {
+    align-items: flex-start;
+  }
+
+  .brom-order-controls {
+    flex-direction: row;
+  }
+}
